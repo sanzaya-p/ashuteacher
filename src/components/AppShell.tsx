@@ -473,6 +473,20 @@ export function AppShell({ children }: { children: React.ReactNode }) {
                   className="h-7 w-auto"
                 />
               </a>
+              <a
+                href="https://boostdomainrating.com/item/ashuteacher.vercel.app?utm_source=badge"
+                target="_blank"
+                rel="noopener noreferrer"
+                className="inline-flex items-center opacity-85 hover:opacity-100 transition"
+                title="AshuTeacher - Domain Rating"
+              >
+                {/* eslint-disable-next-line @next/next/no-img-element */}
+                <img
+                  src="https://boostdomainrating.com/api/badge/ashuteacher.vercel.app?style=tiny&color=dark"
+                  alt="AshuTeacher - Domain Rating"
+                  style={{ height: "20px", width: "auto" }}
+                />
+              </a>
             </div>
             <nav className="flex flex-wrap gap-3 text-slate-400">
               <Link href="/" className="hover:text-cyan-300">Dashboard</Link>
