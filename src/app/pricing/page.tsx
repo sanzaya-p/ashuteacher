@@ -334,8 +334,8 @@ export default function PricingPage() {
         </div>
       </section>
 
-      {/* 3 Credit Pack Cards */}
-      <section className="grid grid-cols-1 gap-6 lg:grid-cols-3">
+      {/* Credit Pack Cards */}
+      <section className="grid grid-cols-1 gap-5 sm:grid-cols-2 lg:grid-cols-4">
         {CREDIT_PACKS.map((pack) => {
           const isPopular = pack.badge === "MOST POPULAR";
           const loading = processingPack === pack.id;

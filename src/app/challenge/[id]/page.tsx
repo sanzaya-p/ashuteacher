@@ -78,6 +78,9 @@ export async function generateMetadata({
   return {
     title: `🏆 Beat ${quiz.creatorFirstName}'s Score: ${quiz.title} — AshuTeacher`,
     description: `${quiz.creatorFirstName} challenged you to a ${quiz.questions.length}-question ${quiz.level} quiz on "${quiz.topic}". Play free with zero login & see step-by-step LaTeX explanations!`,
+    alternates: {
+      canonical: `https://ashuteacher.vercel.app/challenge/${quiz.id}`,
+    },
     openGraph: {
       title: `🏆 Classmate Quiz Challenge: ${quiz.title}`,
       description: `Can you beat ${quiz.creatorFirstName}'s score on "${quiz.topic}" (${quiz.questions.length} MCQs)? Play free immediately—no login needed!`,

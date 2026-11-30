@@ -490,6 +490,7 @@ export function AppShell({ children }: { children: React.ReactNode }) {
             </div>
             <nav className="flex flex-wrap gap-3 text-slate-400">
               <Link href="/" className="hover:text-cyan-300">Dashboard</Link>
+              <Link href="/ignou" className="text-amber-300 hover:text-amber-200 font-semibold">IGNOU TEE Hub</Link>
               <Link href="/explore" className="hover:text-cyan-300">Global Study Hubs</Link>
               <Link href="/academy" className="hover:text-cyan-300">Syllabus Academy</Link>
               <Link href="/classroom" className="hover:text-cyan-300">AI Blackboard</Link>

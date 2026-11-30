@@ -7,6 +7,7 @@ export default function sitemap(): MetadataRoute.Sitemap {
 
   const coreRoutes = [
     "",
+    "/ignou",
     "/explore",
     "/academy",
     "/classroom",
@@ -20,8 +21,18 @@ export default function sitemap(): MetadataRoute.Sitemap {
 
   const coreEntries: MetadataRoute.Sitemap = coreRoutes.map((route) => ({
     url: `${baseUrl}${route}`,
-    changeFrequency: route === "" || route === "/explore" ? "daily" : "weekly",
-    priority: route === "" ? 1.0 : route === "/explore" ? 0.95 : 0.85,
+    changeFrequency:
+      route === "" || route === "/explore" || route === "/ignou"
+        ? "daily"
+        : "weekly",
+    priority:
+      route === ""
+        ? 1.0
+        : route === "/ignou"
+          ? 0.98
+          : route === "/explore"
+            ? 0.95
+            : 0.85,
   }));
 
   const seoEntries: MetadataRoute.Sitemap = SEO_LANDING_PAGES.map((page) => ({

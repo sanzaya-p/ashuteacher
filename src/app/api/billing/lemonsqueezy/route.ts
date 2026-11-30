@@ -12,6 +12,9 @@ export async function POST(req: NextRequest) {
     }
 
     const urlMap: Record<string, string | undefined> = {
+      night:
+        process.env.LEMONSQUEEZY_NIGHT_URL?.trim() ||
+        process.env.LEMONSQUEEZY_STARTER_URL?.trim(),
       starter: process.env.LEMONSQUEEZY_STARTER_URL?.trim(),
       cram: process.env.LEMONSQUEEZY_CRAM_URL?.trim(),
       scholar: process.env.LEMONSQUEEZY_SCHOLAR_URL?.trim(),

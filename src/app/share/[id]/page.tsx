@@ -71,6 +71,9 @@ export async function generateMetadata({
     description:
       cleanSnippet ||
       `Watch and listen to "${lesson.title}" on AshuTeacher's AI Voice Blackboard. Claim 35 Free Study Credits!`,
+    alternates: {
+      canonical: `https://ashuteacher.vercel.app/share/${lesson.id}`,
+    },
     openGraph: {
       title: `🎓 ${lesson.title} — AshuTeacher AI Voice Blackboard`,
       description: `Shared by ${lesson.sharerFirstName}: Watch & hear this ${lesson.subject} chalkboard lecture free, and claim 35 Free Study Credits!`,

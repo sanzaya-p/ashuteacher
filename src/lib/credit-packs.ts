@@ -14,7 +14,7 @@ export const CREDIT_COSTS = {
 } as const;
 
 export interface CreditPack {
-  id: "starter" | "cram" | "scholar";
+  id: "night" | "starter" | "cram" | "scholar";
   name: string;
   badge?: string;
   credits: number;
@@ -34,6 +34,7 @@ export interface WorldCurrencyConfig {
   flag: string;
   zeroDecimal?: boolean;
   prices: {
+    night?: { display: string; subunits: number };
     starter: { display: string; subunits: number };
     cram: { display: string; subunits: number };
     scholar: { display: string; subunits: number };
@@ -453,6 +454,30 @@ export function getPackPriceForCurrency(
   currencyCode?: string
 ): { currency: string; display: string; subunits: number } {
   const cfg = getWorldCurrency(currencyCode);
+  if (packId === "night") {
+    if (cfg.prices.night) {
+      return {
+        currency: cfg.code,
+        display: cfg.prices.night.display,
+        subunits: cfg.prices.night.subunits,
+      };
+    }
+    if (cfg.code === "INR") {
+      return { currency: "INR", display: "₹49", subunits: 4900 };
+    }
+    if (cfg.code === "USD") {
+      return { currency: "USD", display: "$1.49", subunits: 149 };
+    }
+    const halfSubunits = Math.max(100, Math.round(cfg.prices.starter.subunits * 0.5));
+    const displayVal = cfg.zeroDecimal
+      ? `${cfg.symbol}${halfSubunits.toLocaleString("en-US")}`
+      : `${cfg.symbol}${(halfSubunits / 100).toFixed(2)}`;
+    return {
+      currency: cfg.code,
+      display: displayVal,
+      subunits: halfSubunits,
+    };
+  }
   const key = (
     packId === "cram" || packId === "scholar" ? packId : "starter"
   ) as "starter" | "cram" | "scholar";
@@ -516,6 +541,24 @@ export function detectDefaultCurrencyCode(timeZone?: string): string {
 
 export const CREDIT_PACKS: CreditPack[] = [
   {
+    id: "night",
+    name: "Exam Night Pass",
+    badge: "QUICK UPI",
+    credits: 20,
+    priceInr: 49,
+    amountPaise: 4900,
+    priceUsd: 1.49,
+    amountCents: 149,
+    tagline: "Instant last-night revision for tomorrow's exam (cheaper than a printed guide)",
+    features: [
+      "20 Study Credits (Never expire)",
+      "Up to 10 Full Voice Blackboard Revisions or Cheat Sheets",
+      "Or 5 Complete Past Exam Papers Solved Step-by-Step",
+      "Instant UPI / Card unlock in 5 seconds",
+    ],
+    gradient: "from-amber-400 to-orange-500",
+  },
+  {
     id: "starter",
     name: "Starter Pack",
     credits: 50,
@@ -541,7 +584,7 @@ export const CREDIT_PACKS: CreditPack[] = [
     amountPaise: 29900,
     priceUsd: 7.99,
     amountCents: 799,
-    tagline: "Best for board exams, JEE/NEET, AP & midterms",
+    tagline: "Best for IGNOU TEE, board exams, JEE/NEET, AP & midterms",
     features: [
       "200 Study Credits (25% bonus value)",
       "Up to 100 Lessons or Quizzes",
@@ -563,7 +606,7 @@ export const CREDIT_PACKS: CreditPack[] = [
     features: [
       "600 Study Credits (Lowest cost per credit)",
       "Up to 300 Lessons or 150 Exam Papers",
-      "All 85+ Indian & World Languages + Voice Q&A",
+      "All 95 Indian & World Languages (+ Custom Dialects) + Voice Q&A",
       "Priority Model Selection (Gemini 3 Flash)",
     ],
     gradient: "from-emerald-500 to-teal-600",

@@ -1,0 +1,627 @@
+"use client";
+
+import React, { useState } from "react";
+import Link from "next/link";
+import { useRouter } from "next/navigation";
+import {
+  Flame,
+  Sparkles,
+  FileCheck2,
+  ListChecks,
+  BrainCircuit,
+  Video,
+  ArrowRight,
+  Share2,
+  Check,
+  Zap,
+  GraduationCap,
+  Volume2,
+  Compass,
+  ShieldCheck,
+  Clock,
+} from "lucide-react";
+import { LanguageSelector } from "@/components/LanguageSelector";
+import { promptAuthModal } from "@/lib/client-api";
+
+interface IgnouPaperItem {
+  code: string;
+  title: string;
+  focus: string;
+  programme: string;
+}
+
+const IGNOU_PROGRAMME_TABS = [
+  "MCA_NEW",
+  "BCA_NEW",
+  "MBA (MMPC)",
+  "BAG / B.Com / AECC",
+  "MA / M.Com",
+] as const;
+
+type IgnouTab = (typeof IGNOU_PROGRAMME_TABS)[number];
+
+const IGNOU_HOT_PAPERS: Record<IgnouTab, IgnouPaperItem[]> = {
+  MCA_NEW: [
+    {
+      code: "MCS-201",
+      title: "Programming in C and Python — Pointers, Recursion & Dynamic Programming",
+      focus: "High-yield TEE coding & asymptotic numericals",
+      programme: "IGNOU MCA_NEW",
+    },
+    {
+      code: "MCS-202",
+      title: "Computer Organisation — K-Maps, Pipelining, Cache Mapping & DMA",
+      focus: "Guaranteed 10-mark circuit & memory numericals",
+      programme: "IGNOU MCA_NEW",
+    },
+    {
+      code: "MCS-203",
+      title: "Operating Systems — CPU Scheduling, Banker's Deadlock & LRU Paging",
+      focus: "Step-by-step Gantt charts & page-fault tables",
+      programme: "IGNOU MCA_NEW",
+    },
+    {
+      code: "MCS-208",
+      title: "Data Structures & Algorithms — AVL Rotations, B-Trees, Dijkstra & MST",
+      focus: "Exact step-by-step tree diagrams & traversals",
+      programme: "IGNOU MCA_NEW",
+    },
+    {
+      code: "MCS-211",
+      title: "Design & Analysis of Algorithms — Master Theorem, Greedy, DP & NP-Completeness",
+      focus: "0/1 Knapsack, Huffman, Strassen & P vs NP",
+      programme: "IGNOU MCA_NEW",
+    },
+    {
+      code: "MCS-212",
+      title: "Discrete Mathematics — Propositional Logic, Recurrence Relations & Graph Theory",
+      focus: "Truth tables, Pigeonhole, Euler/Hamiltonian proofs",
+      programme: "IGNOU MCA_NEW",
+    },
+  ],
+  BCA_NEW: [
+    {
+      code: "BCS-011",
+      title: "Computer Basics & PC Software — Number Systems, Gates, OS & Networking",
+      focus: "Binary/Hex conversions & architecture blocks",
+      programme: "IGNOU BCA_NEW",
+    },
+    {
+      code: "BCS-012",
+      title: "Basic Mathematics — Matrices, Determinants, Calculus & Probability",
+      focus: "Cayley-Hamilton, Cramer's rule & integration steps",
+      programme: "IGNOU BCA_NEW",
+    },
+    {
+      code: "BCS-031",
+      title: "Programming in C++ — Classes, Inheritance, Polymorphism & File I/O",
+      focus: "Full syntax programs & OOP viva concepts",
+      programme: "IGNOU BCA_NEW",
+    },
+    {
+      code: "BCS-040",
+      title: "Statistical Techniques — Mean, Variance, Binomial/Poisson & Chi-Square Test",
+      focus: "Worked hypothesis testing tables for full marks",
+      programme: "IGNOU BCA_NEW",
+    },
+    {
+      code: "BCS-041",
+      title: "Fundamentals of Computer Networks — OSI, TCP/IP, Subnetting & Routing",
+      focus: "CIDR subnetting numericals & protocol diagrams",
+      programme: "IGNOU BCA_NEW",
+    },
+    {
+      code: "BCS-042",
+      title: "Introduction to Algorithm Design — Sorting, Recurrences & Graph Search",
+      focus: "Merge/Quick sort trace & Big-O derivations",
+      programme: "IGNOU BCA_NEW",
+    },
+  ],
+  "MBA (MMPC)": [
+    {
+      code: "MMPC-001",
+      title: "Management Functions & Organisational Processes — Planning, Decision Making & Structure",
+      focus: "20-mark structured TEE answer frameworks",
+      programme: "IGNOU MBA",
+    },
+    {
+      code: "MMPC-004",
+      title: "Accounting for Managers — Ratio Analysis, Cash Flow & Marginal Costing",
+      focus: "Step-by-step balance sheet & break-even numericals",
+      programme: "IGNOU MBA",
+    },
+    {
+      code: "MMPC-005",
+      title: "Quantitative Analysis for Managerial Applications — Z/t/Chi-Square & Regression",
+      focus: "Probability, sampling & forecasting worked problems",
+      programme: "IGNOU MBA",
+    },
+    {
+      code: "MMPC-012",
+      title: "Strategic Management — Porter's Five Forces, BCG Matrix & Corporate Strategy",
+      focus: "Case study templates & high-scoring diagrams",
+      programme: "IGNOU MBA",
+    },
+    {
+      code: "MMPC-014",
+      title: "Financial Management — NPV, IRR, WACC, Leverage & Working Capital",
+      focus: "Complete capital budgeting & cost-of-capital math",
+      programme: "IGNOU MBA",
+    },
+    {
+      code: "MMPC-006",
+      title: "Marketing Management — 4Ps, STP Segmentation, PLC & Consumer Behaviour",
+      focus: "Real Indian brand examples for TEE long answers",
+      programme: "IGNOU MBA",
+    },
+  ],
+  "BAG / B.Com / AECC": [
+    {
+      code: "BEVAE-181",
+      title: "Environmental Studies (AECC Compulsory) — Ecosystems, Biodiversity & Acts",
+      focus: "MCQ-pattern exam — top 100 high-frequency topics",
+      programme: "IGNOU Compulsory AECC",
+    },
+    {
+      code: "BCOC-131",
+      title: "Financial Accounting — Journal, Ledger, Depreciation, Consignment & Final Accounts",
+      focus: "Step-by-step accounting tables & adjustments",
+      programme: "IGNOU BCOMG",
+    },
+    {
+      code: "BCOC-132",
+      title: "Business Organisation & Management — Forms of Business, Leadership & Control",
+      focus: "Clean bullet frameworks for 15–20 mark answers",
+      programme: "IGNOU BCOMG",
+    },
+    {
+      code: "BHIC-131",
+      title: "History of India from Earliest Times up to c. 300 CE — Harappa, Vedic, Mauryan",
+      focus: "Chronological notes, maps & historiography points",
+      programme: "IGNOU BAG History",
+    },
+    {
+      code: "BPSC-131",
+      title: "Introduction to Political Theory — Liberty, Equality, Justice, Rights & Democracy",
+      focus: "Thinkers, quotes & structured essay outlines",
+      programme: "IGNOU BAG Political Science",
+    },
+    {
+      code: "BEGC-131",
+      title: "Individual and Society — Reading Comprehension, Grammar & Essay Composition",
+      focus: "High-scoring writing structure & solved exercises",
+      programme: "IGNOU BAG English",
+    },
+  ],
+  "MA / M.Com": [
+    {
+      code: "MEG-01",
+      title: "British Poetry — Chaucer, Donne, Milton, Romantic & Modernist Critical Analysis",
+      focus: "Reference-to-context & critical appreciation essays",
+      programme: "IGNOU MA English",
+    },
+    {
+      code: "MHI-01",
+      title: "Ancient & Medieval Societies — Bronze Age, Feudalism & Trade Networks",
+      focus: "500-word analytical historiography answers",
+      programme: "IGNOU MA History",
+    },
+    {
+      code: "MPS-001",
+      title: "Political Theory — Marxism, Liberalism, Feminism, Postmodernism & Rawls",
+      focus: "Comparative theorist tables for 20-mark essays",
+      programme: "IGNOU MA Political Science",
+    },
+    {
+      code: "MCO-01",
+      title: "Organisation Theory & Behaviour — Motivation, Culture, Stress & Change",
+      focus: "Diagrams & case frameworks for M.Com TEE",
+      programme: "IGNOU M.Com",
+    },
+    {
+      code: "MCO-05",
+      title: "Accounting for Managerial Decisions — Standard Costing, Variance & Budgeting",
+      focus: "Step-by-step variance & marginal costing problems",
+      programme: "IGNOU M.Com",
+    },
+    {
+      code: "MPC-001",
+      title: "Cognitive Psychology, Learning & Memory — Information Processing & Models",
+      focus: "Experiments, psychologists & flow diagrams",
+      programme: "IGNOU MA Psychology",
+    },
+  ],
+};
+
+export default function IgnouWarRoomPage() {
+  const router = useRouter();
+  const [courseCode, setCourseCode] = useState("");
+  const [topicFocus, setTopicFocus] = useState("");
+  const [language, setLanguage] = useState("en-IN");
+  const [activeTab, setActiveTab] = useState<IgnouTab>("MCA_NEW");
+  const [youtubeUrl, setYoutubeUrl] = useState("");
+  const [copied, setCopied] = useState(false);
+
+  function launchIgnouSession(
+    mode: "lesson" | "cheatsheet" | "solve",
+    overrideCode?: string,
+    overrideTitle?: string
+  ) {
+    const code = (overrideCode ?? courseCode).trim().toUpperCase();
+    const extra = (overrideTitle ?? topicFocus).trim();
+    const fullTopic = code
+      ? extra
+        ? `IGNOU TEE ${code}: ${extra}`
+        : `IGNOU TEE ${code}: Complete 1-Night Revision, Most Expected Questions & Worked Examples`
+      : extra || "IGNOU Term-End Exam High-Yield Revision";
+
+    if (mode === "solve" && !code && !extra) {
+      router.push(`/classroom?tab=upload&mode=solve&lang=${encodeURIComponent(language)}`);
+      return;
+    }
+
+    const params = new URLSearchParams({
+      topic: fullTopic,
+      subject: code ? `IGNOU ${code}` : "IGNOU TEE",
+      mode,
+      lang: language,
+      level: "Advanced",
+      curriculum: "IGNOU Term-End Examination (TEE) — Full-Marks University Answer Format",
+      autostart: "1",
+    });
+    router.push(`/classroom?${params.toString()}`);
+  }
+
+  function launchIgnouQuiz() {
+    const code = courseCode.trim().toUpperCase();
+    const extra = topicFocus.trim();
+    const qTopic = code
+      ? `IGNOU TEE ${code}${extra ? ` — ${extra}` : " Important Questions"}`
+      : extra || "IGNOU BEVAE-181 Environmental Studies TEE";
+    router.push(
+      `/practice?tab=quizzes&topic=${encodeURIComponent(qTopic)}&lang=${encodeURIComponent(language)}&level=Advanced`
+    );
+  }
+
+  function launchYoutubeRevision() {
+    const trimmed = youtubeUrl.trim();
+    if (!trimmed) {
+      router.push(`/classroom?tab=youtube&lang=${encodeURIComponent(language)}`);
+      return;
+    }
+    router.push(
+      `/classroom?tab=youtube&youtube=${encodeURIComponent(trimmed)}&lang=${encodeURIComponent(language)}`
+    );
+  }
+
+  function shareIgnouWhatsApp() {
+    const url = `${window.location.origin}/ignou`;
+    const msg = `🔥 IGNOU Term-End Exam (TEE) going on? Type ANY IGNOU course code (MCS-201, BCS-012, MMPC-004, BEVAE-181, BCOC-131, MEG-01...) or upload your previous-year question paper PDF on AshuTeacher to get instant voice-explained solutions, cheat sheets & mock quizzes in English, Hindi, Odia & 95 languages (30 Free Credits, no card): ${url}`;
+    window.open(
+      `https://wa.me/?text=${encodeURIComponent(msg)}`,
+      "_blank",
+      "noopener,noreferrer"
+    );
+  }
+
+  async function copyIgnouLink() {
+    await navigator.clipboard
+      .writeText(`${window.location.origin}/ignou`)
+      .catch(() => null);
+    setCopied(true);
+    setTimeout(() => setCopied(false), 2400);
+  }
+
+  return (
+    <div className="mx-auto max-w-7xl px-4 py-6 sm:px-8 sm:py-8 space-y-8">
+      {/* Urgent IGNOU TEE Hero */}
+      <section className="relative overflow-hidden rounded-3xl border border-amber-400/35 bg-gradient-to-br from-slate-900 via-[#1a1529] to-slate-950 p-6 sm:p-10 shadow-2xl">
+        <div className="pointer-events-none absolute -right-20 -top-20 h-72 w-72 rounded-full bg-amber-500/15 blur-3xl" />
+        <div className="pointer-events-none absolute -bottom-24 left-1/4 h-64 w-64 rounded-full bg-cyan-500/15 blur-3xl" />
+
+        <div className="relative z-10 space-y-5">
+          <div className="flex flex-wrap items-center justify-between gap-3">
+            <div className="inline-flex items-center gap-2 rounded-full border border-amber-400/40 bg-amber-500/15 px-3.5 py-1 text-xs font-extrabold text-amber-200">
+              <Flame className="h-3.5 w-3.5 text-amber-400" />
+              <span>IGNOU Term-End Exam (TEE) Live War Room • Free 30 Credits</span>
+            </div>
+            <div className="flex items-center gap-2">
+              <button
+                type="button"
+                onClick={shareIgnouWhatsApp}
+                className="inline-flex items-center gap-1.5 rounded-xl bg-emerald-500 px-3 py-1.5 text-xs font-extrabold text-slate-950 hover:bg-emerald-400 transition"
+              >
+                <Share2 className="h-3.5 w-3.5" />
+                <span>Share in IGNOU Group</span>
+              </button>
+              <button
+                type="button"
+                onClick={copyIgnouLink}
+                className="inline-flex items-center gap-1 rounded-xl border border-white/15 bg-white/5 px-3 py-1.5 text-xs font-semibold text-slate-200 hover:bg-white/10 transition"
+              >
+                {copied ? (
+                  <>
+                    <Check className="h-3.5 w-3.5 text-emerald-400" />
+                    <span>Copied</span>
+                  </>
+                ) : (
+                  <span>Copy Link</span>
+                )}
+              </button>
+            </div>
+          </div>
+
+          <div className="max-w-3xl space-y-2">
+            <h1 className="text-3xl sm:text-4xl font-extrabold tracking-tight text-white leading-tight">
+              Crack Tomorrow&apos;s{" "}
+              <span className="bg-gradient-to-r from-amber-300 via-orange-400 to-cyan-300 bg-clip-text text-transparent">
+                IGNOU Term-End Exam
+              </span>{" "}
+              in One Night.
+            </h1>
+            <p className="text-sm sm:text-base text-slate-300">
+              Enter any IGNOU course code, upload a previous-year TEE question paper PDF/photo, or paste a 2-hour YouTube revision video — get a live voice-narrated blackboard crash lecture, full-marks step-by-step solutions, and cheat sheets in{" "}
+              <strong className="text-white">English, हिन्दी, Hinglish, ଓଡ଼ିଆ &amp; 95 languages</strong>.
+            </p>
+          </div>
+
+          {/* Instant IGNOU Course Code Command Center */}
+          <div className="rounded-2xl border border-white/15 bg-slate-950/80 p-4 sm:p-5 space-y-4">
+            <div className="grid grid-cols-1 sm:grid-cols-12 gap-3">
+              <div className="sm:col-span-3">
+                <label className="block text-[11px] font-bold uppercase tracking-wider text-amber-300 mb-1">
+                  IGNOU Course Code
+                </label>
+                <input
+                  type="text"
+                  value={courseCode}
+                  onChange={(e) => setCourseCode(e.target.value)}
+                  onKeyDown={(e) => {
+                    if (e.key === "Enter") launchIgnouSession("lesson");
+                  }}
+                  placeholder="e.g. MCS-201, BCS-012, MMPC-004"
+                  className="w-full rounded-xl border border-white/15 bg-slate-900 px-3.5 py-2.5 text-sm font-semibold text-white placeholder-slate-500 focus:border-amber-400 focus:outline-none"
+                />
+              </div>
+              <div className="sm:col-span-5">
+                <label className="block text-[11px] font-bold uppercase tracking-wider text-slate-400 mb-1">
+                  Specific Unit / Block / Question (Optional)
+                </label>
+                <input
+                  type="text"
+                  value={topicFocus}
+                  onChange={(e) => setTopicFocus(e.target.value)}
+                  onKeyDown={(e) => {
+                    if (e.key === "Enter") launchIgnouSession("lesson");
+                  }}
+                  placeholder="Leave blank for Full 1-Night Important Questions & Revision"
+                  className="w-full rounded-xl border border-white/15 bg-slate-900 px-3.5 py-2.5 text-sm text-white placeholder-slate-500 focus:border-cyan-400 focus:outline-none"
+                />
+              </div>
+              <div className="sm:col-span-4">
+                <label className="block text-[11px] font-bold uppercase tracking-wider text-slate-400 mb-1">
+                  Explanation &amp; Voice Language (95+)
+                </label>
+                <LanguageSelector
+                  value={language}
+                  onChange={setLanguage}
+                  showBrowserFilter={false}
+                  showScriptPicker={false}
+                  selectClassName="w-full rounded-xl border border-white/15 bg-slate-900 px-3 py-2.5 text-sm text-white focus:border-cyan-400 focus:outline-none"
+                />
+              </div>
+            </div>
+
+            <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-2.5">
+              <button
+                type="button"
+                onClick={() => launchIgnouSession("lesson")}
+                className="inline-flex items-center justify-center gap-2 rounded-xl bg-gradient-to-r from-amber-400 to-orange-500 px-4 py-3 text-xs sm:text-sm font-extrabold text-slate-950 shadow-lg hover:brightness-110 transition"
+              >
+                <Flame className="h-4 w-4" />
+                <span>1-Night TEE Revision</span>
+              </button>
+
+              <button
+                type="button"
+                onClick={() =>
+                  router.push(
+                    `/classroom?tab=upload&mode=solve&lang=${encodeURIComponent(language)}${
+                      courseCode.trim()
+                        ? `&topic=${encodeURIComponent(`IGNOU TEE ${courseCode.trim().toUpperCase()} Solved Paper`)}`
+                        : ""
+                    }`
+                  )
+                }
+                className="inline-flex items-center justify-center gap-2 rounded-xl bg-gradient-to-r from-cyan-500 to-blue-600 px-4 py-3 text-xs sm:text-sm font-extrabold text-white shadow-lg hover:brightness-110 transition"
+              >
+                <FileCheck2 className="h-4 w-4" />
+                <span>Upload Past Paper PDF</span>
+              </button>
+
+              <button
+                type="button"
+                onClick={() => launchIgnouSession("cheatsheet")}
+                className="inline-flex items-center justify-center gap-2 rounded-xl border border-emerald-400/40 bg-emerald-500/15 px-4 py-3 text-xs sm:text-sm font-bold text-emerald-200 hover:bg-emerald-500/25 transition"
+              >
+                <ListChecks className="h-4 w-4" />
+                <span>Formula Cheat Sheet</span>
+              </button>
+
+              <button
+                type="button"
+                onClick={launchIgnouQuiz}
+                className="inline-flex items-center justify-center gap-2 rounded-xl border border-violet-400/40 bg-violet-500/15 px-4 py-3 text-xs sm:text-sm font-bold text-violet-200 hover:bg-violet-500/25 transition"
+              >
+                <BrainCircuit className="h-4 w-4" />
+                <span>TEE Mock Quiz</span>
+              </button>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      {/* Top 30 High-Demand IGNOU TEE Papers (1-Click Launch) */}
+      <section className="space-y-4">
+        <div className="flex flex-col sm:flex-row sm:items-center justify-between gap-3">
+          <div>
+            <h2 className="text-xl font-extrabold text-white flex items-center gap-2">
+              <GraduationCap className="h-5 w-5 text-cyan-400" />
+              1-Click IGNOU TEE Crash Lectures (Most Searched Papers)
+            </h2>
+            <p className="text-xs sm:text-sm text-slate-400 mt-0.5">
+              Tap any course code to launch a live Voice Blackboard revision session in your selected language.
+            </p>
+          </div>
+          <Link
+            href="/academy"
+            className="inline-flex items-center gap-1.5 text-xs font-bold text-cyan-400 hover:text-cyan-300 shrink-0"
+          >
+            <Compass className="h-3.5 w-3.5" />
+            <span>Browse All 200+ IGNOU Programmes →</span>
+          </Link>
+        </div>
+
+        {/* Programme Tabs */}
+        <div className="flex flex-wrap gap-2">
+          {IGNOU_PROGRAMME_TABS.map((tab) => (
+            <button
+              key={tab}
+              type="button"
+              onClick={() => setActiveTab(tab)}
+              className={`rounded-xl px-4 py-2 text-xs font-bold transition ${
+                activeTab === tab
+                  ? "bg-cyan-500 text-slate-950 shadow"
+                  : "border border-white/10 bg-slate-900/70 text-slate-300 hover:border-cyan-400/40 hover:text-white"
+              }`}
+            >
+              {tab}
+            </button>
+          ))}
+        </div>
+
+        <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-4">
+          {IGNOU_HOT_PAPERS[activeTab].map((paper) => (
+            <div
+              key={paper.code}
+              className="rounded-2xl border border-white/10 bg-slate-900/75 p-5 flex flex-col justify-between gap-4 hover:border-cyan-400/40 transition"
+            >
+              <div>
+                <div className="flex items-center justify-between gap-2">
+                  <span className="rounded-lg bg-amber-500/15 border border-amber-400/35 px-2.5 py-0.5 text-xs font-extrabold text-amber-300">
+                    {paper.code}
+                  </span>
+                  <span className="text-[11px] text-slate-400">
+                    {paper.programme}
+                  </span>
+                </div>
+                <h3 className="text-sm font-bold text-white mt-2.5 leading-snug">
+                  {paper.title}
+                </h3>
+                <p className="text-xs text-slate-400 mt-1">{paper.focus}</p>
+              </div>
+              <div className="flex items-center gap-2 pt-2 border-t border-white/5">
+                <button
+                  type="button"
+                  onClick={() =>
+                    launchIgnouSession("lesson", paper.code, paper.title)
+                  }
+                  className="flex-1 inline-flex items-center justify-center gap-1.5 rounded-xl bg-cyan-500/20 border border-cyan-400/35 px-3 py-2 text-xs font-bold text-cyan-200 hover:bg-cyan-500/30 transition"
+                >
+                  <Volume2 className="h-3.5 w-3.5" />
+                  <span>Voice Crash Lecture</span>
+                </button>
+                <button
+                  type="button"
+                  onClick={() =>
+                    launchIgnouSession("cheatsheet", paper.code, paper.title)
+                  }
+                  className="rounded-xl border border-white/10 bg-white/5 px-3 py-2 text-xs font-semibold text-slate-200 hover:bg-white/10 transition"
+                  title="Generate 1-page formula & definition cheat sheet"
+                >
+                  Cheat Sheet
+                </button>
+              </div>
+            </div>
+          ))}
+        </div>
+      </section>
+
+      {/* Two High-Conversion Exam-Night Tools: YouTube Marathon Converter + ₹49 UPI Pass */}
+      <section className="grid grid-cols-1 lg:grid-cols-12 gap-6">
+        <div className="lg:col-span-7 rounded-3xl border border-rose-400/30 bg-gradient-to-br from-rose-500/10 via-slate-900 to-slate-950 p-6 space-y-4">
+          <div className="inline-flex items-center gap-1.5 rounded-full bg-rose-500/20 border border-rose-400/35 px-3 py-0.5 text-[11px] font-bold text-rose-200">
+            <Video className="h-3.5 w-3.5" />
+            <span>ZERO-WAIT YOUTUBE MARATHON CONVERTER</span>
+          </div>
+          <h2 className="text-xl font-extrabold text-white">
+            Don&apos;t Have 3 Hours to Watch an IGNOU YouTube Revision Video?
+          </h2>
+          <p className="text-xs sm:text-sm text-slate-300 leading-relaxed">
+            Paste any IGNOU YouTube marathon or previous-year solved video link below. AshuTeacher extracts the full lecture transcript and converts it into a clean **Voice Blackboard summary, Cheat Sheet, MCQ Quiz, or 3D Flashcards** in seconds.
+          </p>
+          <div className="flex flex-col sm:flex-row gap-2.5">
+            <input
+              type="url"
+              value={youtubeUrl}
+              onChange={(e) => setYoutubeUrl(e.target.value)}
+              placeholder="Paste YouTube link (https://youtube.com/watch?v=... or youtu.be/...)"
+              className="flex-1 rounded-xl border border-white/15 bg-slate-950 px-4 py-3 text-xs sm:text-sm text-white placeholder-slate-500 focus:border-rose-400 focus:outline-none"
+            />
+            <button
+              type="button"
+              onClick={launchYoutubeRevision}
+              className="shrink-0 inline-flex items-center justify-center gap-1.5 rounded-xl bg-rose-500 px-5 py-3 text-xs sm:text-sm font-extrabold text-white hover:bg-rose-400 transition"
+            >
+              <span>Convert Video</span>
+              <ArrowRight className="h-4 w-4" />
+            </button>
+          </div>
+        </div>
+
+        {/* Exam Night Pass ₹49 Impulse UPI Conversion Card */}
+        <div className="lg:col-span-5 rounded-3xl border border-amber-400/40 bg-gradient-to-br from-amber-500/15 via-slate-900 to-cyan-950/30 p-6 flex flex-col justify-between gap-4">
+          <div className="space-y-2.5">
+            <div className="inline-flex items-center gap-1.5 rounded-full bg-amber-400 px-3 py-0.5 text-[10px] font-extrabold text-slate-950 uppercase">
+              <Zap className="h-3 w-3 fill-current" />
+              <span>Cheaper Than Any Printed IGNOU Guide Book</span>
+            </div>
+            <h2 className="text-xl font-extrabold text-white">
+              Start Free (30 Credits) • Exam Night UPI Pass ₹49
+            </h2>
+            <p className="text-xs text-slate-300 leading-relaxed">
+              Sign up in 10 seconds with <strong>30 Free Study Credits</strong> (no card required) — enough for 15 revision lectures or 7 solved TEE papers. Need more papers tonight? Unlock <strong>+20 Credits for just ₹49 via UPI</strong> (credits never expire, zero subscription).
+            </p>
+            <div className="flex flex-wrap gap-3 pt-1 text-[11px] text-slate-300">
+              <span className="inline-flex items-center gap-1">
+                <Clock className="h-3.5 w-3.5 text-amber-300" />
+                Credits never expire
+              </span>
+              <span className="inline-flex items-center gap-1">
+                <ShieldCheck className="h-3.5 w-3.5 text-emerald-400" />
+                Auto-refund if AI fails
+              </span>
+            </div>
+          </div>
+
+          <div className="flex flex-wrap gap-2.5">
+            <button
+              type="button"
+              onClick={promptAuthModal}
+              className="flex-1 inline-flex items-center justify-center gap-1.5 rounded-xl bg-gradient-to-r from-emerald-400 to-cyan-400 px-4 py-3 text-xs font-extrabold text-slate-950 shadow hover:brightness-110 transition"
+            >
+              <Sparkles className="h-4 w-4" />
+              <span>Claim 30 Free Credits</span>
+            </button>
+            <Link
+              href="/pricing"
+              className="inline-flex items-center justify-center gap-1.5 rounded-xl border border-amber-400/50 bg-amber-500/15 px-4 py-3 text-xs font-extrabold text-amber-200 hover:bg-amber-500/25 transition"
+            >
+              <span>₹49 UPI Pass →</span>
+            </Link>
+          </div>
+        </div>
+      </section>
+    </div>
+  );
+}

@@ -178,6 +178,35 @@ export default function DashboardPage() {
         </div>
       )}
 
+      {/* Live IGNOU Term-End Exam (TEE) War Room Ribbon */}
+      <Link
+        href="/ignou"
+        className="flex flex-col sm:flex-row items-start sm:items-center justify-between gap-3 rounded-2xl border border-amber-400/40 bg-gradient-to-r from-amber-500/20 via-orange-500/15 to-cyan-500/10 px-5 py-3.5 shadow-lg hover:border-amber-300/60 transition group"
+      >
+        <div className="flex items-center gap-3">
+          <div className="flex h-9 w-9 shrink-0 items-center justify-center rounded-xl bg-amber-400/20 text-amber-300">
+            <Flame className="h-5 w-5" />
+          </div>
+          <div>
+            <div className="flex flex-wrap items-center gap-2">
+              <span className="rounded-full bg-amber-400 px-2 py-0.5 text-[10px] font-extrabold text-slate-950 uppercase">
+                LIVE EXAM SEASON
+              </span>
+              <span className="text-xs sm:text-sm font-extrabold text-white group-hover:text-amber-200 transition">
+                IGNOU Term-End Exam (TEE) War Room — 1-Night Revision &amp; Past Paper Solver
+              </span>
+            </div>
+            <p className="text-[11px] sm:text-xs text-slate-300 mt-0.5">
+              Type any IGNOU course code (MCS-201, BCS-012, MMPC-004, BEVAE-181, BCOC-131, MEG-01...) or upload a TEE PDF • Exam Night UPI Pass from ₹49.
+            </p>
+          </div>
+        </div>
+        <span className="shrink-0 inline-flex items-center gap-1 rounded-xl bg-amber-400 px-3.5 py-2 text-xs font-extrabold text-slate-950 group-hover:bg-amber-300 transition">
+          Open IGNOU Hub
+          <ArrowRight className="h-3.5 w-3.5" />
+        </span>
+      </Link>
+
       {/* New Visitor Welcome Offer Strip */}
       {isNewVisitor && (
         <div className="flex flex-col md:flex-row items-start md:items-center justify-between gap-4 rounded-2xl border border-cyan-400/35 bg-gradient-to-r from-cyan-500/15 via-blue-600/10 to-emerald-500/10 p-5 shadow-lg">
@@ -598,9 +627,9 @@ export default function DashboardPage() {
             </div>
             <div>
               <div className="text-lg sm:text-xl font-extrabold text-white">
-                From ₹99 / $2.99
+                From ₹49 / $1.49
               </div>
-              <div className="text-xs text-slate-400">Pay-per-use • Never expires</div>
+              <div className="text-xs text-slate-400">Exam Night UPI Pass • Never expires</div>
             </div>
           </div>
 
@@ -922,7 +951,7 @@ export default function DashboardPage() {
               </Link>
             </div>
 
-            <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-4">
+            <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-5 gap-4">
               <div className="rounded-2xl border border-emerald-400/35 bg-emerald-500/10 p-5 flex flex-col justify-between">
                 <div>
                   <span className="text-[10px] font-extrabold uppercase tracking-wider text-emerald-300">
