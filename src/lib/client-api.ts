@@ -112,7 +112,19 @@ export async function apiFetch(
   }
 
   if (res.status === 401) {
-    promptApiKeyModal();
+    // Only prompt developer BYOK modal when backend explicitly reports MISSING_API_KEY.
+    // All user authentication walls must open the friendly 1-click Google Sign-In / Free Credits modal.
+    try {
+      const cloned = await res.clone().json();
+      const errText = `${cloned?.code || ""} ${cloned?.error || ""}`;
+      if (errText.includes("MISSING_API_KEY")) {
+        promptApiKeyModal();
+      } else {
+        promptAuthModal();
+      }
+    } catch {
+      promptAuthModal();
+    }
   } else if (res.status === 402) {
     promptPaywallModal();
   } else if (res.status === 403) {

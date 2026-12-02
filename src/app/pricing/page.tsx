@@ -334,6 +334,21 @@ export default function PricingPage() {
         </div>
       </section>
 
+      {/* Razorpay UPI & Student Trust Strip */}
+      <div className="flex flex-wrap items-center justify-between gap-3 rounded-2xl border border-cyan-400/25 bg-slate-900/90 px-5 py-3 text-xs text-slate-200">
+        <div className="flex flex-wrap items-center gap-x-4 gap-y-1.5 font-semibold">
+          <span className="inline-flex items-center gap-1.5 text-emerald-300">
+            <ShieldCheck className="h-4 w-4 text-emerald-400 shrink-0" />
+            Razorpay Verified UPI (GPay • PhonePe • Paytm • Cards)
+          </span>
+          <span className="text-slate-300">• Instant 2-second auto-credit</span>
+          <span className="text-slate-300">• Zero recurring subscription</span>
+        </div>
+        <span className="text-[11px] text-slate-400">
+          Independent AI platform by the creator of <strong className="text-white">NextGen Education</strong> (7,500+ IGNOU learners)
+        </span>
+      </div>
+
       {/* Credit Pack Cards */}
       <section className="grid grid-cols-1 gap-5 sm:grid-cols-2 lg:grid-cols-4">
         {CREDIT_PACKS.map((pack) => {

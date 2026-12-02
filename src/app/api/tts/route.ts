@@ -52,8 +52,12 @@ export async function POST(req: NextRequest) {
 
     if (!user && !headerKey) {
       return NextResponse.json(
-        { error: "AUTH_REQUIRED: Please sign in to use Gemini AI Neural Voice narration." },
-        { status: 401 }
+        {
+          error:
+            "AUTH_REQUIRED: Create your free account in 10 seconds to unlock 30 Free Study Credits and AI Neural Voice narration.",
+          code: "AUTH_REQUIRED",
+        },
+        { status: 403 }
       );
     }
 

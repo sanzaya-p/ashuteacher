@@ -157,6 +157,16 @@ export function PaywallModal() {
           </div>
         </div>
 
+        {/* Indian UPI & Global Payment Trust Strip */}
+        <div className="mt-3 flex flex-wrap items-center gap-x-4 gap-y-1.5 rounded-xl border border-emerald-400/25 bg-emerald-500/10 px-3.5 py-2 text-[11px] font-semibold text-emerald-200">
+          <span className="inline-flex items-center gap-1.5">
+            <ShieldCheck className="h-3.5 w-3.5 text-emerald-400 shrink-0" />
+            Razorpay Verified UPI (GPay • PhonePe • Paytm • Cards)
+          </span>
+          <span>• Instant 2-sec auto-credit</span>
+          <span>• Built by NextGen Education (7,500+ IGNOU learners)</span>
+        </div>
+
         {statusMsg && (
           <div
             className={`mt-3 rounded-xl border px-4 py-2.5 text-xs font-semibold ${

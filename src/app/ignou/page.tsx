@@ -19,9 +19,11 @@ import {
   Compass,
   ShieldCheck,
   Clock,
+  Printer,
+  Smartphone,
 } from "lucide-react";
 import { LanguageSelector } from "@/components/LanguageSelector";
-import { promptAuthModal } from "@/lib/client-api";
+import { promptAuthModal, promptPaywallModal } from "@/lib/client-api";
 
 interface IgnouPaperItem {
   code: string;
@@ -283,6 +285,23 @@ export default function IgnouWarRoomPage() {
     );
   }
 
+  function launchSurvivalKit() {
+    const code = courseCode.trim().toUpperCase();
+    const extra = topicFocus.trim();
+    const label = code || extra || "IGNOU TEE";
+    const dossierTopic = `IGNOU ${label} Complete Exam-Night Survival Dossier: All-Blocks Top 15 Repeated TEE Questions, Full-Marks 10-20 Mark Model Answer Frameworks, Must-Memorize Formulas/Diagrams & Printable Last-Minute Revision Checklist${extra && code ? ` (Focus: ${extra})` : ""}`;
+    const params = new URLSearchParams({
+      topic: dossierTopic,
+      subject: code ? `IGNOU ${code}` : "IGNOU TEE",
+      mode: "cheatsheet",
+      lang: language,
+      level: "Advanced",
+      curriculum: "IGNOU Term-End Examination (TEE) — Printable Full-Marks Survival Dossier",
+      autostart: "1",
+    });
+    router.push(`/classroom?${params.toString()}`);
+  }
+
   function launchYoutubeRevision() {
     const trimmed = youtubeUrl.trim();
     if (!trimmed) {
@@ -457,6 +476,37 @@ export default function IgnouWarRoomPage() {
                 <span>TEE Mock Quiz</span>
               </button>
             </div>
+
+            {/* Complete Printable Exam-Night Survival Kit + Instant ₹49 UPI Unlock */}
+            <div className="flex flex-col md:flex-row md:items-center justify-between gap-3 rounded-xl border border-amber-400/35 bg-gradient-to-r from-amber-500/10 via-slate-900/90 to-emerald-500/10 px-4 py-3">
+              <div className="space-y-0.5">
+                <div className="flex items-center gap-2 text-xs font-extrabold text-amber-200">
+                  <Printer className="h-3.5 w-3.5 text-amber-300" />
+                  <span>1-Click Printable Exam Survival Dossier (All Blocks + Top 15 Repeated TEE Qs)</span>
+                </div>
+                <p className="text-[11px] text-slate-300">
+                  Better than ₹100 guess-paper PDFs — generates full-marks frameworks &amp; exportable PDF notes in your chosen language.
+                </p>
+              </div>
+              <div className="flex flex-wrap items-center gap-2 shrink-0">
+                <button
+                  type="button"
+                  onClick={launchSurvivalKit}
+                  className="inline-flex items-center justify-center gap-1.5 rounded-xl bg-emerald-400 px-3.5 py-2 text-xs font-extrabold text-slate-950 hover:bg-emerald-300 transition"
+                >
+                  <Printer className="h-3.5 w-3.5" />
+                  <span>Generate Survival PDF</span>
+                </button>
+                <button
+                  type="button"
+                  onClick={promptPaywallModal}
+                  className="inline-flex items-center justify-center gap-1.5 rounded-xl border border-amber-400/50 bg-amber-400/15 px-3.5 py-2 text-xs font-extrabold text-amber-200 hover:bg-amber-400/25 transition"
+                >
+                  <Smartphone className="h-3.5 w-3.5" />
+                  <span>₹49 UPI Pass</span>
+                </button>
+              </div>
+            </div>
           </div>
         </div>
       </section>
@@ -594,14 +644,17 @@ export default function IgnouWarRoomPage() {
             </p>
             <div className="flex flex-wrap gap-3 pt-1 text-[11px] text-slate-300">
               <span className="inline-flex items-center gap-1">
-                <Clock className="h-3.5 w-3.5 text-amber-300" />
-                Credits never expire
+                <ShieldCheck className="h-3.5 w-3.5 text-emerald-400" />
+                Razorpay Verified UPI (GPay • PhonePe • Paytm)
               </span>
               <span className="inline-flex items-center gap-1">
-                <ShieldCheck className="h-3.5 w-3.5 text-emerald-400" />
-                Auto-refund if AI fails
+                <Clock className="h-3.5 w-3.5 text-amber-300" />
+                2-sec auto-credit • Never expires
               </span>
             </div>
+            <p className="text-[11px] text-slate-400">
+              Independent AI study tool built by the creator of <strong className="text-slate-200">NextGen Education</strong> (7,500+ IGNOU learners). Failed AI requests auto-refund credits instantly.
+            </p>
           </div>
 
           <div className="flex flex-wrap gap-2.5">
@@ -613,12 +666,14 @@ export default function IgnouWarRoomPage() {
               <Sparkles className="h-4 w-4" />
               <span>Claim 30 Free Credits</span>
             </button>
-            <Link
-              href="/pricing"
-              className="inline-flex items-center justify-center gap-1.5 rounded-xl border border-amber-400/50 bg-amber-500/15 px-4 py-3 text-xs font-extrabold text-amber-200 hover:bg-amber-500/25 transition"
+            <button
+              type="button"
+              onClick={promptPaywallModal}
+              className="inline-flex items-center justify-center gap-1.5 rounded-xl bg-amber-400 px-4 py-3 text-xs font-extrabold text-slate-950 shadow hover:bg-amber-300 transition"
             >
-              <span>₹49 UPI Pass →</span>
-            </Link>
+              <Smartphone className="h-3.5 w-3.5" />
+              <span>Pay ₹49 UPI Now</span>
+            </button>
           </div>
         </div>
       </section>
