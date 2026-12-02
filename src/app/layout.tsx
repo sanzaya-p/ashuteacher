@@ -89,6 +89,8 @@ export const metadata: Metadata = {
         "directree-verify=574526c9f2ca07cf31bf1e6535075a5e",
         "574526c9f2ca07cf31bf1e6535075a5e",
       ],
+      "saasrocket-verify":
+        "saasrocket-verify=0f814c03755306d3f89c025f40f419a88f0c9ee2293a05a2bf2ce709ce3914e7",
     },
   },
   alternates: {
