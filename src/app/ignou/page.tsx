@@ -677,6 +677,33 @@ export default function IgnouWarRoomPage() {
           </div>
         </div>
       </section>
+
+      {/* SEO Deep-Dive Paper-Code Study Guides */}
+      <section className="rounded-2xl border border-white/10 bg-slate-900/60 p-5 space-y-3">
+        <h2 className="text-sm font-extrabold text-white">
+          Dedicated IGNOU Paper-Code Revision Guides &amp; Solved Notes
+        </h2>
+        <div className="flex flex-wrap gap-2">
+          {[
+            { slug: "ignou-bevae-181-environmental-studies-important-questions-mcq", label: "BEVAE-181 MCQs & Notes" },
+            { slug: "ignou-meg-01-british-poetry-important-questions-notes", label: "MEG-01 British Poetry" },
+            { slug: "ignou-mcs-201-programming-c-python-solved-questions", label: "MCS-201 C & Python" },
+            { slug: "ignou-bcs-012-basic-mathematics-solved-numericals", label: "BCS-012 Basic Maths" },
+            { slug: "ignou-bcoc-131-financial-accounting-solved-problems", label: "BCOC-131 Accounting" },
+            { slug: "ignou-mmpc-004-accounting-for-managers-solved-numericals", label: "MMPC-004 MBA Accounting" },
+            { slug: "ignou-dece-01-child-care-important-questions-notes", label: "DECE-01 Child Care" },
+            { slug: "youtube-lecture-to-notes-quiz-flashcards-ai-free", label: "YouTube Lecture → Notes" },
+          ].map((g) => (
+            <Link
+              key={g.slug}
+              href={`/explore/${g.slug}`}
+              className="rounded-lg border border-white/10 bg-slate-950/80 px-3 py-1.5 text-xs font-semibold text-cyan-300 hover:border-cyan-400/50 hover:text-white transition"
+            >
+              {g.label} →
+            </Link>
+          ))}
+        </div>
+      </section>
     </div>
   );
 }

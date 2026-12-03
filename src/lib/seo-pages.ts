@@ -1045,7 +1045,232 @@ export const SEO_LANDING_PAGES: SeoLandingPage[] = [
       "Start free in 10 seconds with 30 Free Study Credits",
     ],
     faqs: [
-      { q: "How many languages and countries does AshuTeacher support?", a: "Over 100 global & regional languages and 195+ national school, university, and competitive exam systems worldwide." },
+      { q: "How many languages and countries does AshuTeacher support?", a: "95 preset Indian & world languages (plus any custom local dialect) and 195+ national school, university, and competitive exam systems worldwide." },
+    ],
+  },
+  {
+    slug: "ignou-bevae-181-environmental-studies-important-questions-mcq",
+    category: "IGNOU & Distance Learning",
+    title: "IGNOU BEVAE-181 Environmental Studies Important MCQ Questions, Notes & 1-Night TEE Revision",
+    metaDescription:
+      "Crack IGNOU BEVAE-181 (Compulsory AECC) OMR MCQ Term-End Exam in one night! Get top repeated BEVAE-181 MCQs, Voice Blackboard summaries, printable Survival PDF & mock tests in English, Hindi & Odia. 30 Free Credits.",
+    heroBadge: "IGNOU Compulsory AECC • OMR MCQ Paper",
+    h1: "IGNOU BEVAE-181 Important MCQs, Notes & 1-Night TEE Revision",
+    subtitle:
+      "BEVAE-181 is a compulsory MCQ paper for IGNOU BAG, BCOMG, and BSCG learners. Revise all 14 units, environmental acts, biodiversity hotspots, and top repeated MCQs with live voice narration and instant mock quizzes.",
+    defaultLanguage: "en-IN",
+    defaultLevel: "Advanced",
+    subjectLabel: "IGNOU BEVAE-181",
+    featuredChapters: [
+      { title: "BEVAE-181 Block 1: Our Environment, Ecosystems, Food Chains & Energy Flow (Top MCQs)", summary: "Biotic/abiotic components, 10% energy law, ecological pyramids, and nutrient cycles." },
+      { title: "BEVAE-181 Block 2: Natural Resources, Forests, Water & Biodiversity Hotspots of India", summary: "In-situ vs ex-situ conservation, Red Data Book, Western Ghats, and renewable energy." },
+      { title: "BEVAE-181 Block 3 & 4: Pollution, Climate Change, Kyoto/Montreal Protocols & Environmental Acts", summary: "EPA 1986, Wildlife Protection Act 1972, Chipko Movement, Ozone depletion, and solid waste." },
+    ],
+    highlights: [
+      "Tailored for IGNOU BEVAE-181 50-mark OMR objective MCQ Term-End Exam pattern",
+      "Switch instantly between English, Hindi, Hinglish, Odia, Bengali & 95+ languages",
+      "Generate a 1-Click Printable BEVAE-181 Survival Dossier PDF + 10-Q Mock Quiz",
+      "Starts free with 30 Study Credits (no credit card required)",
+    ],
+    faqs: [
+      { q: "Is IGNOU BEVAE-181 exam MCQ-based?", a: "Yes — BEVAE-181 is a 2-hour, 50-question OMR multiple-choice exam. AshuTeacher lets you revise all 4 blocks rapidly and practice timed BEVAE-181 MCQ drills." },
+      { q: "Can I revise BEVAE-181 in Hindi or Odia?", a: "Yes! Pick Hindi, Hinglish, Odia, or any of 95+ languages on the Voice Blackboard and Practice Arena." },
+    ],
+  },
+  {
+    slug: "ignou-meg-01-british-poetry-important-questions-notes",
+    category: "IGNOU & Distance Learning",
+    title: "IGNOU MEG-01 British Poetry Important Questions, RTC & Critical Appreciation Notes",
+    metaDescription:
+      "Master IGNOU MA English MEG-01 British Poetry for Term-End Exams! Reference-to-Context (RTC), Chaucer, Donne, Milton, Romantics & Modernists explained on a Voice Blackboard with full-marks essay frameworks.",
+    heroBadge: "IGNOU MA English • MEG-01 Core",
+    h1: "IGNOU MEG-01 British Poetry: RTC, Critical Appreciation & TEE Essays",
+    subtitle:
+      "Crack Reference-to-Context (RTC) passages and 20-mark critical essays across Chaucer, Spenser, Metaphysical Poets, Milton, Blake, Wordsworth, Eliot, and Larkin — explained clearly in English, Hindi, or Odia.",
+    defaultLanguage: "en-IN",
+    defaultLevel: "Advanced",
+    subjectLabel: "IGNOU MEG-01",
+    featuredChapters: [
+      { title: "MEG-01 Block 1 & 2: Chaucer's General Prologue, Spenser & Metaphysical Poetry (Donne, Marvell)", summary: "Satire, irony, metaphysical conceits, and high-scoring RTC identification keys." },
+      { title: "MEG-01 Block 3 & 4: Milton's Lycidas, Dryden's Mac Flecknoe & Romantic Poets (Wordsworth, Coleridge, Keats)", summary: "Mock-heroic satire, Romantic imagination, odes, and structured 20-mark essay outlines." },
+      { title: "MEG-01 Block 6–8: Victorian & Modernist Poetry (Browning, Yeats, T.S. Eliot's The Waste Land, Larkin)", summary: "Dramatic monologue, modernist fragmentation, allusions, and exam-night quotes." },
+    ],
+    highlights: [
+      "Ready-to-write 20-mark IGNOU essay structures with key textual quotes",
+      "Fast Reference-to-Context (RTC) practice for recurring MEG-01 stanzas",
+      "Upload any previous-year MEG-01 TEE question paper PDF for instant solved answers",
+      "30 Free Study Credits on signup — zero credit card required",
+    ],
+    faqs: [
+      { q: "How should I prepare MEG-01 in one night for IGNOU TEE?", a: "Focus on RTC passage clues for major poets (Chaucer, Donne, Milton, Wordsworth, Keats, Eliot) plus 5 repeatable 20-mark critical essays using AshuTeacher's Survival PDF." },
+    ],
+  },
+  {
+    slug: "ignou-mcs-201-programming-c-python-solved-questions",
+    category: "IGNOU & Distance Learning",
+    title: "IGNOU MCS-201 Programming in C and Python Solved Questions, Code & TEE Notes",
+    metaDescription:
+      "Pass IGNOU MCA_NEW MCS-201 Programming in C & Python! Worked C pointers, structures, file handling, Python recursion, OOP & previous-year TEE solutions on a live Voice Blackboard. 30 Free Credits.",
+    heroBadge: "IGNOU MCA_NEW • Semester 1 Core",
+    h1: "IGNOU MCS-201 Programming in C & Python: Worked Code & TEE Solver",
+    subtitle:
+      "Watch every tricky C pointer, dynamic memory allocation, file handling program, and Python OOP/recursion problem written line-by-line on an interactive blackboard with live voice narration.",
+    defaultLanguage: "en-IN",
+    defaultLevel: "Advanced",
+    subjectLabel: "IGNOU MCS-201",
+    featuredChapters: [
+      { title: "MCS-201 C Programming: Pointers, Call by Reference, Structures vs Unions & Dynamic Memory (malloc/calloc)", summary: "High-frequency 10-mark C coding questions with dry-run trace tables." },
+      { title: "MCS-201 C File Handling & Arrays: Matrix Multiplication, Recursion & File I/O Programs", summary: "Clean syntax programs using fopen, fprintf, fscanf, and pointer arithmetic." },
+      { title: "MCS-201 Python: Lists, Tuples, Dictionaries, Lambda/Map/Filter, Exceptions & OOP Classes", summary: "Must-know Python comparisons, inheritance programs, and TEE coding snippets." },
+    ],
+    highlights: [
+      "Clean, exam-ready C and Python programs explained step-by-step with dry runs",
+      "Upload any previous-year MCS-201 TEE paper PDF for complete worked solutions",
+      "Switch explanations to English, Hindi, Hinglish, or Odia voice narration",
+      "30 Free Study Credits on sign-in + Printable Survival Dossier PDF",
+    ],
+    faqs: [
+      { q: "What are the most repeated IGNOU MCS-201 exam questions?", a: "Pointers & pointer arithmetic, Structures vs Unions, malloc/calloc, C File I/O, Python Lists vs Tuples vs Dictionaries, Recursion, Exception Handling, and OOP Inheritance." },
+    ],
+  },
+  {
+    slug: "ignou-bcs-012-basic-mathematics-solved-numericals",
+    category: "IGNOU & Distance Learning",
+    title: "IGNOU BCS-012 Basic Mathematics Solved Numericals, Matrices, Calculus & TEE Guide",
+    metaDescription:
+      "Clear IGNOU BCA BCS-012 Basic Mathematics on your first attempt! Step-by-step LaTeX solutions for Determinants, Matrices, Cayley-Hamilton, Differentiation, Integration, Vectors & LPP. Free 30 Credits.",
+    heroBadge: "IGNOU BCA • High-Scoring Maths Solver",
+    h1: "IGNOU BCS-012 Basic Mathematics: Step-by-Step Solved Numericals",
+    subtitle:
+      "BCS-012 is the #1 backlog paper for IGNOU BCA learners. Master Matrices, Cramer's Rule, Mathematical Induction, Calculus, 3D Vectors, and Linear Programming (LPP) with crystal-clear voice-guided LaTeX steps.",
+    defaultLanguage: "en-IN",
+    defaultLevel: "Advanced",
+    subjectLabel: "IGNOU BCS-012",
+    featuredChapters: [
+      { title: "BCS-012 Block 1: Determinants, Cramer's Rule, Matrix Inverse & Cayley-Hamilton Theorem", summary: "Guaranteed 10–15 mark linear algebra numericals solved row-by-row." },
+      { title: "BCS-012 Block 2: Mathematical Induction, Complex Numbers (De Moivre's Theorem) & Quadratic Equations", summary: "Exact proof templates and polar-form numericals repeated every TEE." },
+      { title: "BCS-012 Block 3 & 4: Differentiation, Integration, 3D Vectors & Linear Programming (Graphical LPP)", summary: "Maxima/minima, integration by parts, dot/cross products, and feasible-region LPP." },
+    ],
+    highlights: [
+      "Every matrix row operation and calculus step rendered in crisp LaTeX math",
+      "Upload any BCS-012 past TEE question paper photo/PDF for instant worked steps",
+      "Learn difficult math concepts calmly in Hindi, Hinglish, Odia, or English",
+      "Start free with 30 Study Credits + Printable Formula Cheat Sheet PDF",
+    ],
+    faqs: [
+      { q: "How can I pass IGNOU BCS-012 easily if I have a non-maths background?", a: "Focus on guaranteed scoring blocks first — Determinants, Matrix Inverse, Mathematical Induction, De Moivre's Theorem, and Graphical LPP — using AshuTeacher's step-by-step voice blackboard." },
+    ],
+  },
+  {
+    slug: "ignou-bcoc-131-financial-accounting-solved-problems",
+    category: "IGNOU & Distance Learning",
+    title: "IGNOU BCOC-131 Financial Accounting Solved Numericals, Tables & TEE Notes",
+    metaDescription:
+      "Master IGNOU BCOMG BCOC-131 Financial Accounting! Step-by-step Journal, Ledger, Trial Balance, Depreciation, Consignment, Joint Venture & Final Accounts with Adjustments on an AI Voice Blackboard.",
+    heroBadge: "IGNOU BCOMG • Core Accounting Paper",
+    h1: "IGNOU BCOC-131 Financial Accounting: Solved Tables & TEE Guide",
+    subtitle:
+      "Learn every accounting entry, depreciation schedule, consignment account, hire-purchase calculation, and final-accounts adjustment clearly on a live voice blackboard.",
+    defaultLanguage: "en-IN",
+    defaultLevel: "Advanced",
+    subjectLabel: "IGNOU BCOC-131",
+    featuredChapters: [
+      { title: "BCOC-131 Block 1 & 2: Accounting Concepts, Journal, Ledger, Trial Balance & Rectification of Errors", summary: "Golden rules of accounting, suspense account entries, and bank reconciliation." },
+      { title: "BCOC-131 Block 3: Depreciation (SLM vs WDV) & Final Accounts with Adjustments", summary: "Trading, P&L Account, Balance Sheet formats, and closing/accrual adjustments." },
+      { title: "BCOC-131 Block 4 & 5: Consignment Accounts, Joint Ventures & Hire Purchase System", summary: "Abnormal loss valuation, invoice price loading, and interest calculation tables." },
+    ],
+    highlights: [
+      "Structured debit/credit journal tables and step-by-step numerical explanations",
+      "Upload previous-year BCOC-131 question papers for instant full-marks working notes",
+      "Available in English, Hindi, Hinglish, Odia, Bengali & 95+ languages",
+      "30 Free Study Credits on sign-in, no credit card needed",
+    ],
+    faqs: [
+      { q: "Does AshuTeacher show working notes for BCOC-131 accounting numericals?", a: "Yes! Every depreciation, consignment, and final accounts problem includes clear working notes and formatted accounting tables for full IGNOU TEE marks." },
+    ],
+  },
+  {
+    slug: "ignou-mmpc-004-accounting-for-managers-solved-numericals",
+    category: "IGNOU & Distance Learning",
+    title: "IGNOU MBA MMPC-004 Accounting for Managers Solved Numericals & TEE Notes",
+    metaDescription:
+      "Crack IGNOU MBA MMPC-004 Accounting for Managers! Ratio Analysis, Cash Flow Statement, Marginal Costing, Break-Even Point & Variance Analysis explained step-by-step with live voice narration.",
+    heroBadge: "IGNOU MBA • MMPC-004 Core",
+    h1: "IGNOU MBA MMPC-004 Accounting for Managers: Ratios, Cash Flow & Costing",
+    subtitle:
+      "Built for working MBA learners — revise Financial Statements, Ratio Analysis, Fund/Cash Flow, Marginal Costing, and Standard Costing Variance numericals in one evening.",
+    defaultLanguage: "en-IN",
+    defaultLevel: "Advanced",
+    subjectLabel: "IGNOU MMPC-004",
+    featuredChapters: [
+      { title: "MMPC-004 Block 1 & 2: Financial Statements, Balance Sheet Analysis & Accounting Ratios", summary: "Liquidity, solvency, profitability & turnover ratios with managerial interpretation." },
+      { title: "MMPC-004 Block 3: Cash Flow Statement (AS-3 Operating, Investing & Financing Activities)", summary: "Direct & indirect cash flow numericals formatted for full MBA TEE marks." },
+      { title: "MMPC-004 Block 4: Marginal Costing, Break-Even Analysis, Budgetary Control & Variance Analysis", summary: "P/V ratio, Margin of Safety, Material/Labour variances, and decision cases." },
+    ],
+    highlights: [
+      "Clear formula cheat sheets and worked numerical tables for non-commerce MBA students",
+      "Upload past MMPC-004 TEE PDFs for instant step-by-step worked solutions",
+      "Voice explanations in English, Hindi, Hinglish, Odia & 95+ languages",
+      "Starts free with 30 Study Credits (no credit card required)",
+    ],
+    faqs: [
+      { q: "Can non-commerce IGNOU MBA students easily learn MMPC-004 with AshuTeacher?", a: "Yes — switch on Socratic Guide Me Mode or Hindi/Hinglish voice narration to understand every ratio and costing formula from scratch." },
+    ],
+  },
+  {
+    slug: "ignou-dece-01-child-care-important-questions-notes",
+    category: "IGNOU & Distance Learning",
+    title: "IGNOU DECE-01 Organizing Child Care Services Important Questions & Notes (English/Hindi/Odia)",
+    metaDescription:
+      "Revise IGNOU DECE-01 Organizing Child Care Services fast! Child development stages, Piaget, play activities, preschool curriculum & top repeated TEE answers in English, Hindi & Odia. 30 Free Credits.",
+    heroBadge: "IGNOU Diploma • DECE-01 Core",
+    h1: "IGNOU DECE-01 Child Care Services: Important Questions & Revision Notes",
+    subtitle:
+      "Master infancy, toddlerhood, preschooler cognitive/language development, and play-based curriculum planning with crystal-clear point-wise TEE answers in English, Hindi, or Odia.",
+    defaultLanguage: "en-IN",
+    defaultLevel: "Advanced",
+    subjectLabel: "IGNOU DECE-01",
+    featuredChapters: [
+      { title: "DECE-01 Block 1 & 2: Principles of Child Development, Infancy Milestones & Attachment", summary: "Physical, motor, socio-emotional development and early stimulation activities." },
+      { title: "DECE-01 Block 3 & 4: Toddlerhood & Preschoolers — Piaget's Stages, Language & Play Activities", summary: "Pre-operational stage, egocentrism, conservation, and creative play plans." },
+      { title: "DECE-01 Block 5–7: Planning Preschool Curriculum, Daily Schedules & DECE-04 Project Tips", summary: "Exam-ready activity tables, indoor/outdoor play setups, and viva preparation." },
+    ],
+    highlights: [
+      "Easy-to-remember bullet frameworks for 10-mark and 20-mark DECE-01 answers",
+      "Listen in clear Hindi, Odia, Hinglish, or English while revising on mobile",
+      "1-Click Printable DECE-01 Exam Survival PDF + Mock Quiz",
+      "30 Free Study Credits on sign-in, no card required",
+    ],
+    faqs: [
+      { q: "Can I get DECE-01 answers in Hindi or Odia?", a: "Yes! Select Hindi or Odia in the language picker to get full DECE-01 revision notes and explanations in your preferred language." },
+    ],
+  },
+  {
+    slug: "youtube-lecture-to-notes-quiz-flashcards-ai-free",
+    category: "Research & Exam Tools",
+    title: "Free YouTube Lecture to Notes, Voice Blackboard, 3D Flashcards & Quiz AI Converter",
+    metaDescription:
+      "Paste any 2–3 hour YouTube lecture or revision video URL and instantly convert it into structured study notes, a Voice Blackboard summary, Cheat Sheet, 3D Flashcards & Mock Quiz in 95+ languages.",
+    heroBadge: "YouTube Study Hack • 95+ Languages",
+    h1: "Turn Any 3-Hour YouTube Lecture Into 5-Minute Notes, Flashcards & Quiz",
+    subtitle:
+      "Don't waste 3 hours scrubbing through marathon exam videos at 1 AM. Paste any YouTube lecture URL into AshuTeacher to extract the transcript and generate clean multilingual notes, cheat sheets, and active-recall quizzes.",
+    defaultLanguage: "en-US",
+    defaultLevel: "Intermediate",
+    subjectLabel: "YouTube Lecture Studio",
+    featuredChapters: [
+      { title: "Convert Long University & IGNOU YouTube Lectures Into 1-Page Printable Cheat Sheets", summary: "Extract definitions, formulas, dates, and high-yield exam takeaways in seconds." },
+      { title: "Translate Any English YouTube Lecture Into Hindi, Odia, Spanish, Arabic or 95+ Languages", summary: "Watch and listen to complex English lectures explained in your mother tongue." },
+      { title: "Auto-Build 3D Spaced-Repetition Flashcards & Shareable Classmate Quiz Challenges", summary: "Turn passive video watching into active recall and challenge friends on WhatsApp." },
+    ],
+    highlights: [
+      "Works on English, Hindi, and regional educational YouTube videos",
+      "Switch between Lesson, Story, Solver, Formula Cheat Sheet & Socratic Guide Mode",
+      "Includes Live Lecture Mic Note-Taker for real-time classroom dictation",
+      "Starts free with 30 Study Credits (no credit card required)",
+    ],
+    faqs: [
+      { q: "Can AshuTeacher summarize a 2-hour YouTube revision video in Hindi or Odia?", a: "Yes! Paste the YouTube URL in /classroom?tab=youtube, select Hindi, Odia, or any of 95+ languages, and generate a clean summary, cheat sheet, flashcards, or 10-Q quiz." },
     ],
   },
 ];
