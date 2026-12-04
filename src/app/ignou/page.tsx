@@ -21,6 +21,7 @@ import {
   Clock,
   Printer,
   Smartphone,
+  ClipboardCheck,
 } from "lucide-react";
 import { LanguageSelector } from "@/components/LanguageSelector";
 import { promptAuthModal, promptPaywallModal } from "@/lib/client-api";
@@ -496,6 +497,22 @@ export default function IgnouWarRoomPage() {
                 >
                   <Printer className="h-3.5 w-3.5" />
                   <span>Generate Survival PDF</span>
+                </button>
+                <button
+                  type="button"
+                  onClick={() =>
+                    router.push(
+                      `/classroom?tab=upload&mode=evaluate&lang=${encodeURIComponent(language)}${
+                        courseCode.trim()
+                          ? `&topic=${encodeURIComponent(`IGNOU TEE ${courseCode.trim().toUpperCase()} Answer Sheet Evaluation`)}`
+                          : ""
+                      }`
+                    )
+                  }
+                  className="inline-flex items-center justify-center gap-1.5 rounded-xl bg-rose-500/20 border border-rose-400/50 px-3.5 py-2 text-xs font-extrabold text-rose-100 hover:bg-rose-500/30 transition"
+                >
+                  <ClipboardCheck className="h-3.5 w-3.5" />
+                  <span>Grade My Answer (/20)</span>
                 </button>
                 <button
                   type="button"

@@ -22,6 +22,7 @@ import {
   BookOpen,
   FileCheck2,
   ListChecks,
+  ClipboardCheck,
   Hand,
   StickyNote,
   Maximize2,
@@ -1945,6 +1946,7 @@ function ClassroomInner() {
             <div className="grid grid-cols-2 gap-2">
               {TEACHING_MODES.map((m) => {
                 const active = mode === m.id;
+                const isExaminer = m.id === "evaluate";
                 const Icon =
                   m.id === "story"
                     ? BookOpen
@@ -1952,27 +1954,58 @@ function ClassroomInner() {
                       ? FileCheck2
                       : m.id === "cheatsheet"
                         ? ListChecks
-                        : Sparkles;
+                        : m.id === "evaluate"
+                          ? ClipboardCheck
+                          : Sparkles;
                 return (
                   <button
                     key={m.id}
-                    onClick={() => setMode(m.id)}
-                    className={`flex items-center gap-2 rounded-xl border p-2.5 text-left text-xs font-semibold transition ${
+                    onClick={() => {
+                      setMode(m.id);
+                      if (m.id === "evaluate" && sourceTab === "topic" && !topic.trim()) {
+                        setSourceTab("upload");
+                      }
+                    }}
+                    className={`flex items-center justify-between gap-2 rounded-xl border p-2.5 text-left text-xs font-semibold transition ${
+                      isExaminer ? "col-span-2" : ""
+                    } ${
                       active
-                        ? "border-cyan-400 bg-cyan-500/15 text-white shadow-sm"
-                        : "border-white/10 bg-slate-950/50 text-slate-400 hover:border-white/20 hover:text-slate-200"
+                        ? isExaminer
+                          ? "border-rose-400 bg-rose-500/20 text-white shadow-sm"
+                          : "border-cyan-400 bg-cyan-500/15 text-white shadow-sm"
+                        : isExaminer
+                          ? "border-rose-400/30 bg-rose-500/10 text-rose-100 hover:border-rose-400/60"
+                          : "border-white/10 bg-slate-950/50 text-slate-400 hover:border-white/20 hover:text-slate-200"
                     }`}
                   >
-                    <Icon
-                      className={`h-4 w-4 shrink-0 ${
-                        active ? "text-cyan-400" : "text-slate-500"
-                      }`}
-                    />
-                    <span className="truncate">{m.shortLabel}</span>
+                    <span className="flex items-center gap-2 min-w-0">
+                      <Icon
+                        className={`h-4 w-4 shrink-0 ${
+                          active
+                            ? isExaminer
+                              ? "text-rose-300"
+                              : "text-cyan-400"
+                            : isExaminer
+                              ? "text-rose-400"
+                              : "text-slate-500"
+                        }`}
+                      />
+                      <span className="truncate">{m.shortLabel}</span>
+                    </span>
+                    {isExaminer && (
+                      <span className="shrink-0 rounded-full bg-rose-500 px-1.5 py-0.5 text-[9px] font-extrabold text-white uppercase">
+                        AI Examiner
+                      </span>
+                    )}
                   </button>
                 );
               })}
             </div>
+            {mode === "evaluate" && (
+              <p className="rounded-xl border border-rose-400/25 bg-rose-500/10 px-3 py-2 text-[11px] text-rose-100 leading-relaxed">
+                Snap &amp; upload a photo/PDF of your handwritten answer (or paste your draft) — AshuTeacher grades it strictly out of <strong>20 marks</strong>, shows missing rubric points &amp; writes an <strong>18/20 topper rewrite</strong>.
+              </p>
+            )}
           </div>
 
           {/* Socratic "Guide Me" Tutor Mode Toggle */}
@@ -2036,17 +2069,19 @@ function ClassroomInner() {
                 className="flex w-full items-center justify-center gap-2 rounded-xl bg-gradient-to-r from-cyan-500 to-blue-600 py-3.5 px-4 text-sm font-bold text-white shadow-lg shadow-cyan-500/25 hover:brightness-110 transition"
               >
                 <Play className="h-4 w-4 fill-current" />
-                {socraticMode
-                  ? mode === "solve"
-                    ? "Coach Me Step-by-Step (Hints)"
-                    : "Start Socratic Guided Lesson"
-                  : mode === "solve"
-                    ? "Solve Paper Step-by-Step"
-                    : mode === "story"
-                      ? "Tell Educational Story"
-                      : mode === "cheatsheet"
-                        ? "Build Formula Cheat Sheet"
-                        : "Start Interactive Lesson"}
+                {mode === "evaluate"
+                  ? "Grade My Answer Like an Examiner"
+                  : socraticMode
+                    ? mode === "solve"
+                      ? "Coach Me Step-by-Step (Hints)"
+                      : "Start Socratic Guided Lesson"
+                    : mode === "solve"
+                      ? "Solve Paper Step-by-Step"
+                      : mode === "story"
+                        ? "Tell Educational Story"
+                        : mode === "cheatsheet"
+                          ? "Build Formula Cheat Sheet"
+                          : "Start Interactive Lesson"}
               </button>
             )}
           </div>
@@ -2516,12 +2551,41 @@ function ClassroomInner() {
             ) : (
               <>
                 {boardMarkdown ? (
-                  <MarkdownRenderer
-                    content={boardMarkdown}
-                    activeSpeechSnippet={
-                      isSpeaking ? speechSegments[speechIndex] : undefined
-                    }
-                  />
+                  <>
+                    {/* Branded Print-Only Header for Exported Revision & Exam Survival PDFs */}
+                    <div className="hidden print:flex items-center justify-between border-b-2 border-slate-800 pb-3 mb-5 font-sans text-slate-900">
+                      <div>
+                        <div className="text-base font-extrabold tracking-tight">
+                          AshuTeacher — AI Voice Blackboard &amp; Exam Revision Sheet
+                        </div>
+                        <div className="text-xs text-slate-600 mt-0.5">
+                          {lessonTitle || topic || "Interactive Study Notes"}
+                          {subject ? ` • ${subject}` : ""}
+                        </div>
+                      </div>
+                      <div className="text-right text-[11px] font-semibold text-slate-700">
+                        <div>ashuteacher.vercel.app/ignou</div>
+                        <div className="text-slate-500">95+ Languages • 30 Free Credits</div>
+                      </div>
+                    </div>
+
+                    <MarkdownRenderer
+                      content={boardMarkdown}
+                      activeSpeechSnippet={
+                        isSpeaking ? speechSegments[speechIndex] : undefined
+                      }
+                    />
+
+                    {/* Viral Print-Only Footer Banner — every forwarded WhatsApp/Telegram PDF brings new signups */}
+                    <div className="hidden print:block mt-8 pt-3 border-t-2 border-slate-300 font-sans text-[11px] text-slate-700">
+                      <div className="font-bold text-slate-900">
+                        Need live voice narration, past-paper PDF solving, or AI Examiner (/20) grading for your next exam?
+                      </div>
+                      <div className="mt-0.5">
+                        Visit <strong>https://ashuteacher.vercel.app/ignou</strong> — Claim <strong>30 Free Study Credits</strong> (no credit card required) in English, Hindi, Hinglish, Odia &amp; 95+ languages. Independent AI study companion.
+                      </div>
+                    </div>
+                  </>
                 ) : (
                   <div className="flex items-center gap-3 py-12 text-cyan-300 font-sans text-sm">
                     <Loader2 className="h-5 w-5 animate-spin" />

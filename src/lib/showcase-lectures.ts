@@ -486,6 +486,116 @@ $$a^c = b \\iff \\log_a b = c$$
 
 **Jawaban:** **$p(2 + q)$**!`,
   },
+  {
+    slug: "ignou-bevae-181-environmental-studies",
+    title: "IGNOU BEVAE-181: Environmental Studies — Top Repeated TEE MCQs & 1-Night Revision",
+    subject: "IGNOU BEVAE-181",
+    language: "en-US",
+    languageBadge: "English",
+    level: "Advanced",
+    badge: "IGNOU Compulsory AECC",
+    content: `# IGNOU BEVAE-181: 1-Night TEE Revision & Top Repeated MCQs
+
+Welcome to your rapid **IGNOU Compulsory AECC (BEVAE-181)** revision! Because BEVAE-181 is a **50-question OMR MCQ exam (2 hours)**, mastering these high-frequency facts across Blocks 1–4 covers over 70% of recurring TEE questions.
+
+---
+
+## 1. Ecosystems, Energy Flow & The 10% Law (Block 1)
+
+- **Ecosystem** (coined by **A.G. Tansley, 1935**) consists of **Biotic** (producers, consumers, decomposers) and **Abiotic** (sunlight, temperature, soil, water) components.
+- **Lindeman's 10% Law:** Only **10%** of energy transfers from one trophic level to the next; 90% is lost as metabolic heat.
+  $$E_{\\text{next}} = 0.10 \\times E_{\\text{previous}}$$
+- **Pyramid of Energy** is **always upright** (never inverted), whereas the Pyramid of Biomass in a pond ecosystem can be inverted.
+
+\`\`\`mermaid
+flowchart LR
+  A["Sun (100% Solar)"] --> B["Producers / Plants (10,000 J)"]
+  B --> C["Primary Consumers (1,000 J)"]
+  C --> D["Secondary Consumers (100 J)"]
+  D --> E["Tertiary Consumers (10 J)"]
+\`\`\`
+
+---
+
+## 2. Biodiversity Hotspots & Conservation (Block 2)
+
+| Conservation Type | Definition | High-Frequency IGNOU Examples |
+|---|---|---|
+| **In-situ** | Protected inside natural habitat | National Parks, Wildlife Sanctuaries, Biosphere Reserves, Sacred Groves |
+| **Ex-situ** | Protected outside natural habitat | Seed Banks, Botanical Gardens, Zoos, Cryopreservation ($-196^\\circ\\text{C}$ liquid $N_2$) |
+
+- **4 Biodiversity Hotspots touching India:** **Western Ghats**, **Eastern Himalayas**, **Indo-Burma**, and **Sundaland** (Nicobar Islands).
+- **IUCN Red Data Book** classifies threatened species (*Extinct, Critically Endangered, Endangered, Vulnerable*).
+
+---
+
+## 3. Must-Memorize Environmental Acts & Global Treaties (Block 3 & 4)
+
+- **Wildlife Protection Act:** **1972** (Project Tiger launched **1973**)
+- **Water (Prevention & Control of Pollution) Act:** **1974**
+- **Air (Prevention & Control of Pollution) Act:** **1981**
+- **Environment Protection Act (EPA — Umbrella Act):** **1986** (after the 1984 Bhopal Gas Tragedy — **Methyl Isocyanate, MIC**)
+- **Montreal Protocol (1987):** Phase out **Ozone-depleting CFCs**
+- **Kyoto Protocol (1997) & Paris Agreement (2015):** Reduce **Greenhouse Gases ($CO_2, CH_4, N_2O$)**
+- **Chipko Movement (1973, Uttarakhand):** Led by **Sunderlal Bahuguna** & **Chandi Prasad Bhatt** to hug trees and stop deforestation.
+
+---
+
+## 4. Quick 5-Question Rapid OMR Self-Check
+
+1. **Which ecological pyramid is ALWAYS upright?** → **Pyramid of Energy**
+2. **Which gas caused the 1984 Bhopal Gas Tragedy?** → **Methyl Isocyanate (MIC)**
+3. **Silent Valley Movement took place in which state?** → **Kerala**
+4. **Main cause of Acid Rain?** → **$SO_2$ and $NO_x$** forming $H_2SO_4$ and $HNO_3$
+5. **World Environment Day is celebrated on?** → **June 5**`,
+  },
+  {
+    slug: "ignou-meg-01-british-poetry",
+    title: "IGNOU MEG-01: British Poetry — High-Scoring RTC Keys & 20-Mark Essay Blueprint",
+    subject: "IGNOU MEG-01",
+    language: "en-US",
+    languageBadge: "English",
+    level: "Advanced",
+    badge: "IGNOU MA English",
+    content: `# IGNOU MEG-01: British Poetry — 1-Night TEE Revision & RTC Guide
+
+To score **70%+ in IGNOU MA English (MEG-01)**, focus on two pillars: fast **Reference-to-Context (RTC)** stanza recognition and clean **20-mark critical appreciation frameworks** backed by short textual quotes.
+
+---
+
+## 1. Instant Reference-to-Context (RTC) Identification Matrix
+
+| Poet & Poem | Signature Clues / Imagery | Core Exam Theme |
+|---|---|---|
+| **Geoffrey Chaucer** (*General Prologue*) | April showers, Tabard Inn, Wife of Bath, Prioress, Monk | Gentle medieval estate satire & vivid human realism |
+| **John Donne** (*The Sun Rising, Valediction*) | Twin compasses, flea, busy old fool sun, alchemy | **Metaphysical conceits** fusing wit, intellect & passion |
+| **John Milton** (*Lycidas*) | Pastoral elegy, Edward King, Camus, St. Peter's two-handed engine | Grief transformed into Christian consolation & critique of corrupt clergy |
+| **John Dryden** (*Mac Flecknoe*) | Shadwell, Realm of Nonsense, Augustus, dullness | **Mock-heroic satire** using epic tone to ridicule literary mediocrity |
+| **Wordsworth / Keats** (*Tintern Abbey / Odes*) | Wye valley, Autumn ripeness, Grecian Urn, Nightingale | **Romantic imagination**, memory, transience vs timeless art |
+| **T.S. Eliot** (*The Waste Land*) | *April is the cruellest month*, Tiresias, Unreal City, *Shantih* | **Modernist fragmentation**, post-WWI spiritual sterility & mythical method |
+
+---
+
+## 2. How to Write a Guaranteed 16–18/20 Critical Essay (IGNOU Structure)
+
+\`\`\`mermaid
+flowchart TD
+  A["1. Contextual Intro (4-5 lines): Poet, Era & Literary Movement"] --> B["2. Central Thesis: Direct Answer to Question Prompt"]
+  B --> C["3. Three Thematic Subheadings + 1 Short Quote Each"]
+  C --> D["4. Poetic Craft: Meter, Conceits, Symbolism & Tone"]
+  D --> E["5. Crisp Conclusion: Literary Legacy & Relevance"]
+\`\`\`
+
+### High-Yield Exam Quotes Worth Memorizing Tonight
+- **Donne (*A Valediction*):** *"If they be two, they are two so / As stiff twin compasses are two."*
+- **Keats (*Ode on a Grecian Urn*):** *"Beauty is truth, truth beauty,—that is all / Ye know on earth, and all ye need to know."*
+- **Eliot (*The Waste Land*):** *"These fragments I have shored against my ruins."*
+
+---
+
+## 3. Examiner Tip for MEG-01 RTC Questions
+Always split every **10-mark RTC answer** into 4 visible headings: **Reference** (poet + poem + era), **Context** (speaker + situation), **Explanation** (line-by-line meaning), and **Critical Note** (meter, figure of speech, or historical resonance).`,
+  },
 ];
 
 export function findShowcaseLecture(
@@ -496,6 +606,19 @@ export function findShowcaseLecture(
     .trim()
     .toLowerCase();
   if (!normTopic) return null;
+
+  const isEnglishLang =
+    !language || language.toLowerCase().startsWith("en");
+
+  // Fast paper-code match for high-demand IGNOU English guest previews
+  if (isEnglishLang) {
+    if (normTopic.includes("bevae-181") || normTopic.includes("bevae 181")) {
+      return SHOWCASE_LECTURES.find((s) => s.slug === "ignou-bevae-181-environmental-studies") || null;
+    }
+    if (normTopic.includes("meg-01") || normTopic.includes("meg 01")) {
+      return SHOWCASE_LECTURES.find((s) => s.slug === "ignou-meg-01-british-poetry") || null;
+    }
+  }
 
   for (const item of SHOWCASE_LECTURES) {
     const itemTitle = item.title.toLowerCase();

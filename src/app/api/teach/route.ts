@@ -170,12 +170,15 @@ export async function POST(req: NextRequest) {
     const effectiveTitle = (topic || "Untitled Session").slice(0, 140);
     const model = resolveModelName(requestedModel || user?.preferredModel);
     const cost =
-      mode === "solve" ? CREDIT_COSTS.SOLVE_PAPER : CREDIT_COSTS.LESSON;
+      mode === "solve" || mode === "evaluate"
+        ? CREDIT_COSTS.SOLVE_PAPER
+        : CREDIT_COSTS.LESSON;
 
     const isCacheable = Boolean(
       !attachment?.base64Data &&
         !String(sourceContent || "").trim() &&
         mode !== "solve" &&
+        mode !== "evaluate" &&
         effectiveTitle.trim().length >= 3 &&
         req.headers.get("x-no-cache") !== "1"
     );
@@ -268,7 +271,13 @@ export async function POST(req: NextRequest) {
       const spendRes = await spendCredits({
         userId: user.id,
         cost,
-        description: `${mode === "solve" ? "Solved Paper" : "Lesson"}: ${effectiveTitle}`,
+        description: `${
+          mode === "solve"
+            ? "Solved Paper"
+            : mode === "evaluate"
+              ? "AI Examiner Grading"
+              : "Lesson"
+        }: ${effectiveTitle}`,
         metadata: { mode, model, cached: isCacheHit },
       });
       remainingCredits = spendRes.remainingCredits;
@@ -388,6 +397,14 @@ export async function POST(req: NextRequest) {
         subject ? ` (${subject})` : ""
       }${sourceHintBlock}${socraticNote}${chapterSyllabusBlock}\n\n${
         sourceContent ? `Source Material:\n${sourceContent}` : ""
+      }`;
+    } else if (mode === "evaluate") {
+      userPrompt = `Evaluate and grade the student's exam answer sheet strictly like a senior university/board examiner (award realistic marks out of 20, list exact rubric gaps, and write an 18/20 topper model rewrite).\nQuestion / Exam Paper Context: ${effectiveTitle}${
+        subject ? ` (${subject})` : ""
+      }${sourceHintBlock}${socraticNote}\n\n${
+        sourceContent
+          ? `Student's Written Answer:\n${sourceContent}`
+          : "Carefully transcribe and evaluate the student's handwritten answer sheet in the attached image/PDF."
       }`;
     } else {
       userPrompt = `Teach an engaging, comprehensive ${

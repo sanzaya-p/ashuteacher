@@ -376,6 +376,13 @@ export const TEACHING_MODES = [
     description: "High-yield laws, equations, definitions & quick-revision sheet",
     gradient: "from-emerald-500 to-teal-600",
   },
+  {
+    id: "evaluate",
+    label: "AI Examiner Grader",
+    shortLabel: "Grade Answer (/20)",
+    description: "Upload a photo of your handwritten answer for strict examiner marking & topper rewrite",
+    gradient: "from-rose-500 to-pink-600",
+  },
 ] as const;
 
 export const GEMINI_MODELS = [
