@@ -1273,6 +1273,678 @@ export const SEO_LANDING_PAGES: SeoLandingPage[] = [
       { q: "Can AshuTeacher summarize a 2-hour YouTube revision video in Hindi or Odia?", a: "Yes! Paste the YouTube URL in /classroom?tab=youtube, select Hindi, Odia, or any of 95+ languages, and generate a clean summary, cheat sheet, flashcards, or 10-Q quiz." },
     ],
   },
+  {
+    slug: "ignou-begc-131-individual-and-society-important-questions-notes",
+    category: "IGNOU & Distance Learning",
+    title: "IGNOU BEGC-131 Individual and Society Important Questions, Grammar & Solved Notes",
+    metaDescription:
+      "Prepare IGNOU BAG BEGC-131 Individual and Society for Term-End Exams! Reading comprehension strategies, formal letters, essays, grammar drills & top repeated TEE questions in English, Hindi & Odia.",
+    heroBadge: "IGNOU BAG English • BEGC-131 Core",
+    h1: "IGNOU BEGC-131 Individual and Society: Important Questions & Exam Notes",
+    subtitle:
+      "Score high in IGNOU BEGC-131 with step-by-step passage comprehension techniques, essay & dialogue templates, grammar practice, and 1-night revision summaries on an AI Voice Blackboard.",
+    defaultLanguage: "en-IN",
+    defaultLevel: "Intermediate",
+    subjectLabel: "IGNOU BEGC-131",
+    featuredChapters: [
+      { title: "BEGC-131 Block 1 & 2: Animal World, Nature & Environment — Reading Passages & Vocabulary", summary: "Key themes, inference questions, vocabulary-in-context, and structured short answers." },
+      { title: "BEGC-131 Block 3 & 4: Media, Culture, Globalisation & Social Issues — High-Scoring Essays", summary: "Ready-to-adapt 250-word essay frameworks, report writing, and dialogue composition." },
+      { title: "BEGC-131 Grammar Booster: Active/Passive Voice, Modals, Tenses & Direct/Indirect Speech", summary: "Most repeated IGNOU BEGC-131 grammar transformations solved with clear rules." },
+    ],
+    highlights: [
+      "Covers comprehension, grammar rules, formal writing & thematic essays for BEGC-131",
+      "Upload any previous-year BEGC-131 TEE question paper PDF for full solved answers",
+      "Understand tricky English grammar clearly with Hindi, Hinglish, or Odia voice explanations",
+      "30 Free Study Credits on sign-in — no credit card required",
+    ],
+    faqs: [
+      { q: "What is the best strategy to score 70+ in IGNOU BEGC-131?", a: "Master unseen passage inference, practice recurring grammar rules (tenses, modals, voice), and keep 4 structured formats ready for letters, reports, dialogues, and essays using AshuTeacher." },
+    ],
+  },
+  {
+    slug: "ignou-begc-132-selections-from-indian-writing-important-questions",
+    category: "IGNOU & Distance Learning",
+    title: "IGNOU BEGC-132 Selections from Indian Writing Important Questions, RTC & Notes",
+    metaDescription:
+      "Crack IGNOU BEGC-132 Selections from Indian Writing! Bhakti poetry, Tagore, Premchand, Manto, Mahasweta Devi & Dalit writing explained with RTC keys and 20-mark TEE essay outlines.",
+    heroBadge: "IGNOU BAG English • BEGC-132 Core",
+    h1: "IGNOU BEGC-132 Selections from Indian Writing: RTC & Solved TEE Notes",
+    subtitle:
+      "Revise Kabir, Mirabai, Rabindranath Tagore, Premchand, Sadat Hasan Manto, and modern Indian poets in one evening with crisp Reference-to-Context clues and full-marks critical essays.",
+    defaultLanguage: "en-IN",
+    defaultLevel: "Intermediate",
+    subjectLabel: "IGNOU BEGC-132",
+    featuredChapters: [
+      { title: "BEGC-132 Block 1: Bhakti & Sufi Poetry (Kabir, Mirabai, Lal Ded, Bulleh Shah)", summary: "Devotional themes, social critique, symbolism, and recurring RTC passage identifiers." },
+      { title: "BEGC-132 Block 2 & 3: Indian Short Fiction & Prose (Premchand, Tagore, Manto, Mahasweta Devi)", summary: "Partition trauma, social realism, gender critique, and structured 20-mark essays." },
+      { title: "BEGC-132 Block 4: Modern Indian Poetry & Dalit Writing — Critical Appreciation", summary: "Key literary themes, historical context, and exam-ready textual references." },
+    ],
+    highlights: [
+      "Full-marks 10-mark & 20-mark answer structures tailored to IGNOU BEGC-132 rubrics",
+      "Fast Reference-to-Context (RTC) identification guides for Bhakti & modern poems",
+      "Listen to explanations in English, Hindi, Odia, Bengali & 95+ languages",
+      "AI Examiner mode grades your handwritten BEGC-132 practice answers out of /20",
+    ],
+    faqs: [
+      { q: "How do I handle Reference-to-Context (RTC) questions in BEGC-132?", a: "AshuTeacher maps each poet's signature imagery, tone, and themes so you can identify passages quickly and write structured Context + Explanation + Critical Comment answers." },
+    ],
+  },
+  {
+    slug: "ignou-begla-135-english-in-daily-life-important-questions-solved",
+    category: "IGNOU & Distance Learning",
+    title: "IGNOU BEGLA-135 English in Daily Life Important Questions, Grammar & Solved Papers",
+    metaDescription:
+      "Pass IGNOU BEGLA-135 English in Daily Life easily! Solved comprehension, conversation dialogues, paragraph writing, vocabulary & grammar exercises on an AI Voice Blackboard in Hindi, Odia & English.",
+    heroBadge: "IGNOU Compulsory English • BEGLA-135",
+    h1: "IGNOU BEGLA-135 English in Daily Life: Solved Questions & Grammar Guide",
+    subtitle:
+      "One of IGNOU's highest-enrolled undergraduate English papers. Practice daily-life dialogues, comprehension passages, phrasal verbs, and grammar exercises with calm step-by-step voice guidance.",
+    defaultLanguage: "en-IN",
+    defaultLevel: "Intermediate",
+    subjectLabel: "IGNOU BEGLA-135",
+    featuredChapters: [
+      { title: "BEGLA-135 Block 1 & 2: Greetings, Social Conversations, Workplace Dialogues & Reading Skills", summary: "Real-life conversation formats, polite requests, interviews, and passage summaries." },
+      { title: "BEGLA-135 Block 3 & 4: Paragraph Writing, Informal/Formal Letters, Notices & Reports", summary: "Exact scoring templates for 10-mark and 15-mark writing tasks." },
+      { title: "BEGLA-135 Core Grammar: Prepositions, Articles, Subject-Verb Agreement & Phrasal Verbs", summary: "High-frequency fill-in-the-blanks and error-correction drills from past TEEs." },
+    ],
+    highlights: [
+      "Step-by-step Hindi, Odia, or Hinglish voice explanations for every English grammar rule",
+      "Upload any previous-year BEGLA-135 question paper photo/PDF for instant solved answers",
+      "Generate a 1-Click Printable BEGLA-135 Survival PDF before your exam",
+      "Start free with 30 Study Credits (no credit card required)",
+    ],
+    faqs: [
+      { q: "Is BEGLA-135 easy to clear with one night of revision?", a: "Yes! Practice 2 past TEE papers, memorize the formal letter/dialogue templates, and drill prepositions, tenses, and modals on AshuTeacher." },
+    ],
+  },
+  {
+    slug: "ignou-bhic-131-history-of-india-ancient-important-questions-notes",
+    category: "IGNOU & Distance Learning",
+    title: "IGNOU BHIC-131 History of India (Earliest Times to 300 CE) Important Questions & Notes",
+    metaDescription:
+      "Master IGNOU BAG BHIC-131 Ancient Indian History! Harappan Civilization, Vedic Age, Buddhism, Jainism, Mauryan Empire, Ashoka's Dhamma & Sangam Age notes in English, Hindi & Odia.",
+    heroBadge: "IGNOU BAG History • BHIC-131 Core",
+    h1: "IGNOU BHIC-131 History of India (up to 300 CE): Important Questions & Notes",
+    subtitle:
+      "Revise archaeological sources, Indus Valley town planning, Vedic polity, Mauryan administration, and Sangam society with timeline tables and 500-word TEE essay frameworks.",
+    defaultLanguage: "en-IN",
+    defaultLevel: "Intermediate",
+    subjectLabel: "IGNOU BHIC-131",
+    featuredChapters: [
+      { title: "BHIC-131 Sources, Palaeolithic/Neolithic Cultures & Harappan Civilization Town Planning", summary: "Literary vs archaeological sources, Indus trade, urban drainage, and decline debates." },
+      { title: "BHIC-131 Early & Later Vedic Period, Mahajanapadas, Buddhism & Jainism", summary: "Varna evolution, iron technology, Magadhan rise, and heterodox philosophical shifts." },
+      { title: "BHIC-131 Mauryan Empire, Ashoka's Dhamma, Post-Mauryan Polities & Sangam Age", summary: "Arthashastra administration, Kushanas, Satavahanas, Indo-Roman trade, and Tamil Sangam." },
+    ],
+    highlights: [
+      "Point-wise 20-mark and 10-mark historiography essays ready for IGNOU TEE",
+      "Switch instantly between Hindi (हिन्दी), Odia (ଓଡ଼ିଆ), English & 95+ languages",
+      "Snap a photo of your handwritten practice answer for instant AI Examiner /20 grading",
+      "30 Free Study Credits on sign-in, zero credit card required",
+    ],
+    faqs: [
+      { q: "Can I study IGNOU BHIC-131 completely in Hindi or Odia?", a: "Yes! Choose Hindi or Odia in AshuTeacher to get complete BHIC-131 timelines, model answers, and voice explanations in native script." },
+    ],
+  },
+  {
+    slug: "ignou-bhic-132-history-of-india-300-1206-important-questions",
+    category: "IGNOU & Distance Learning",
+    title: "IGNOU BHIC-132 History of India (c. 300 CE to 1206) Important Questions & TEE Notes",
+    metaDescription:
+      "Crack IGNOU BHIC-132 History of India (300–1206 CE)! Gupta Empire, Harsha, Pallavas, Chalukyas, Cholas, Tripartite Struggle, Indian Feudalism & Bhakti Movement notes in Hindi, English & Odia.",
+    heroBadge: "IGNOU BAG History • BHIC-132 Core",
+    h1: "IGNOU BHIC-132 History of India (300–1206 CE): Important Questions & Notes",
+    subtitle:
+      "Cover Gupta polity & economy, Early Medieval land grants, Indian Feudalism debate, Chola local self-government, and temple architecture in clean exam-ready structures.",
+    defaultLanguage: "en-IN",
+    defaultLevel: "Intermediate",
+    subjectLabel: "IGNOU BHIC-132",
+    featuredChapters: [
+      { title: "BHIC-132 Gupta Empire, Vakatakas & Harshavardhana — Polity, Economy & Golden Age Debate", summary: "Samudragupta's campaigns, land grants, trade patterns, science, and art." },
+      { title: "BHIC-132 Pallavas, Chalukyas, Rashtrakutas, Palas, Pratiharas & Chola Administration", summary: "Tripartite Struggle, Chola Sabha/Ur village assemblies, and maritime expansion." },
+      { title: "BHIC-132 Early Medieval Society: Indian Feudalism Debate, Agrarian Expansion & Bhakti", summary: "R.S. Sharma vs integrative polity models, Alvars/Nayanars, and Nagara/Dravida temples." },
+    ],
+    highlights: [
+      "Covers both factual dynasties and historiographical debates required for high TEE scores",
+      "1-Click Printable BHIC-132 Exam Survival PDF + 10-Q Mock Quiz",
+      "Available in English, Hindi, Hinglish, Odia & 95+ languages",
+      "30 Free Study Credits on signup — no card needed",
+    ],
+    faqs: [
+      { q: "What are the most repeated questions in IGNOU BHIC-132?", a: "Gupta administration & economy, Indian Feudalism debate, Chola local self-government, Tripartite Struggle, Pallava/Chola art & architecture, and Early Medieval Bhakti." },
+    ],
+  },
+  {
+    slug: "ignou-bpsc-131-introduction-to-political-theory-important-questions",
+    category: "IGNOU & Distance Learning",
+    title: "IGNOU BPSC-131 Introduction to Political Theory Important Questions & Notes",
+    metaDescription:
+      "Ace IGNOU BAG BPSC-131 Introduction to Political Theory! Liberty, Equality, Justice, Rights, Democracy, Citizenship, Gender & Censorship notes with key thinker quotes in Hindi, English & Odia.",
+    heroBadge: "IGNOU BAG Political Science • BPSC-131",
+    h1: "IGNOU BPSC-131 Introduction to Political Theory: Important Questions & Notes",
+    subtitle:
+      "Master Isaiah Berlin's two concepts of liberty, John Rawls' Theory of Justice, human rights, democracy, and gender debates with concise theorist tables built for 20-mark TEE answers.",
+    defaultLanguage: "en-IN",
+    defaultLevel: "Intermediate",
+    subjectLabel: "IGNOU BPSC-131",
+    featuredChapters: [
+      { title: "BPSC-131 Block 1: What is Political Theory? Normative, Empirical & Contemporary Approaches", summary: "Nature, scope, decline & resurgence of political theory with key thinkers." },
+      { title: "BPSC-131 Block 2: Core Concepts — Liberty (Negative vs Positive), Equality, Justice & Rights", summary: "J.S. Mill, Isaiah Berlin, Amartya Sen, John Rawls, and Laski's theory of rights." },
+      { title: "BPSC-131 Block 3: Democracy, Citizenship, Gender, Civil Society & Protective Discrimination", summary: "Deliberative democracy, T.H. Marshall's citizenship, feminist critique, and affirmative action." },
+    ],
+    highlights: [
+      "Includes must-cite political philosophers and crisp comparative tables for full marks",
+      "Revise in clear Hindi, English, Odia, Bengali, or Hinglish voice narration",
+      "Upload past BPSC-131 question papers for structured 500-word model answers",
+      "Starts free with 30 Study Credits (no credit card required)",
+    ],
+    faqs: [
+      { q: "How do I write 20-mark answers in IGNOU BPSC-131?", a: "Start with a clear definition, contrast 2–3 key thinkers (e.g., Berlin, Rawls, Mill), add an Indian constitutional/contemporary example, and close with a balanced evaluation." },
+    ],
+  },
+  {
+    slug: "ignou-bsoc-131-introduction-to-sociology-important-questions-notes",
+    category: "IGNOU & Distance Learning",
+    title: "IGNOU BSOC-131 Introduction to Sociology Important Questions & TEE Notes",
+    metaDescription:
+      "Revise IGNOU BAG BSOC-131 Introduction to Sociology fast! Emergence of Sociology, Socialisation, Culture, Social Institutions, Functionalism, Conflict & Interactionism notes in English, Hindi & Odia.",
+    heroBadge: "IGNOU BAG Sociology • BSOC-131 Core",
+    h1: "IGNOU BSOC-131 Introduction to Sociology: Important Questions & Notes",
+    subtitle:
+      "Understand Comte, Durkheim, Weber, Marx, culture, social groups, status/role, and sociological perspectives in crystal-clear point-wise notes ready for Term-End Exams.",
+    defaultLanguage: "en-IN",
+    defaultLevel: "Intermediate",
+    subjectLabel: "IGNOU BSOC-131",
+    featuredChapters: [
+      { title: "BSOC-131 Block 1: Emergence of Sociology & Relationship with Anthropology, History & Economics", summary: "Enlightenment, French & Industrial Revolutions, and sociological imagination (C. Wright Mills)." },
+      { title: "BSOC-131 Block 2: Basic Concepts — Culture, Socialisation, Status & Role, Social Groups & Institutions", summary: "Primary vs secondary groups, Mead/Cooley self theories, and norms vs values." },
+      { title: "BSOC-131 Block 3: Sociological Perspectives — Functionalism, Conflict Theory & Symbolic Interactionism", summary: "Durkheim, Parsons, Merton, Marx, and Weber compared for 20-mark TEE questions." },
+    ],
+    highlights: [
+      "Structured thinker comparisons and real-world Indian sociological examples",
+      "Switch seamlessly between Hindi, English, Odia & 95+ languages",
+      "1-Click Printable BSOC-131 Survival Dossier PDF + 10-Q Revision Quiz",
+      "30 Free Study Credits on signup — zero card required",
+    ],
+    faqs: [
+      { q: "What are the highest-yield chapters in IGNOU BSOC-131?", a: "Emergence of Sociology, Sociology vs Social Anthropology, Culture & Socialisation, Status & Role, Social Control, and Functionalism vs Conflict perspectives." },
+    ],
+  },
+  {
+    slug: "ignou-bcoc-132-business-organisation-management-important-questions",
+    category: "IGNOU & Distance Learning",
+    title: "IGNOU BCOC-132 Business Organisation and Management Important Questions & Notes",
+    metaDescription:
+      "Score top marks in IGNOU BCOMG BCOC-132 Business Organisation & Management! Sole Proprietorship, Partnership, Joint Stock Company, E-Commerce, Planning, Leadership & Control notes.",
+    heroBadge: "IGNOU BCOMG • BCOC-132 Core",
+    h1: "IGNOU BCOC-132 Business Organisation & Management: Important Questions & Notes",
+    subtitle:
+      "Revise all 5 blocks of BCOC-132 — forms of business ownership, MSMEs, Taylor & Fayol principles, motivation theories (Maslow/Herzberg), leadership, and modern e-business in one night.",
+    defaultLanguage: "en-IN",
+    defaultLevel: "Intermediate",
+    subjectLabel: "IGNOU BCOC-132",
+    featuredChapters: [
+      { title: "BCOC-132 Block 1 & 2: Forms of Business Ownership — Sole Proprietorship, Partnership, LLP & Company", summary: "Comparison tables, memorandum/articles, cooperatives, and startup/MSME ecosystem." },
+      { title: "BCOC-132 Block 3 & 4: Management Principles (Fayol & Taylor), Planning, Organising & Delegation", summary: "Line vs staff structures, span of control, centralization vs decentralization." },
+      { title: "BCOC-132 Block 5: Motivation (Maslow, Herzberg, McGregor), Leadership Styles & Controlling", summary: "High-frequency 20-mark case & diagram questions repeated every IGNOU TEE." },
+    ],
+    highlights: [
+      "Clean distinction tables and neat organizational diagrams that examiners reward",
+      "Voice explanations in English, Hindi, Hinglish, Odia & 95+ languages",
+      "Upload past BCOC-132 TEE papers for instant full-marks answers",
+      "30 Free Study Credits on sign-in, no credit card needed",
+    ],
+    faqs: [
+      { q: "What are the most repeated questions in IGNOU BCOC-132?", a: "Comparison of forms of business ownership, Fayol's 14 Principles, Delegation vs Decentralization, Maslow's & Herzberg's Motivation Theories, Leadership styles, and E-Commerce models." },
+    ],
+  },
+  {
+    slug: "ignou-bcoc-133-business-law-important-questions-notes",
+    category: "IGNOU & Distance Learning",
+    title: "IGNOU BCOC-133 Business Law Important Questions, Case Laws & TEE Notes",
+    metaDescription:
+      "Crack IGNOU BCOMG BCOC-133 Business Law! Indian Contract Act 1872, Sale of Goods Act 1930, Partnership Act, LLP Act 2008 & Negotiable Instruments Act with landmark case laws.",
+    heroBadge: "IGNOU BCOMG • BCOC-133 Core",
+    h1: "IGNOU BCOC-133 Business Law: Key Sections, Landmark Cases & TEE Notes",
+    subtitle:
+      "Master valid contracts, offer & acceptance, free consent, breach remedies, Caveat Emptor, unpaid seller rights, and promissory notes vs bills of exchange with crisp case-law citations.",
+    defaultLanguage: "en-IN",
+    defaultLevel: "Intermediate",
+    subjectLabel: "IGNOU BCOC-133",
+    featuredChapters: [
+      { title: "BCOC-133 Block 1 & 2: Indian Contract Act 1872 — Essentials, Consideration, Free Consent & Breach", summary: "Balfour v. Balfour, Carlill v. Carbolic Smoke Ball, Mohori Bibee, and damages rules." },
+      { title: "BCOC-133 Block 3: Special Contracts (Indemnity, Guarantee, Bailment, Pledge & Agency) & Partnership", summary: "Surety liability, finder of lost goods, partner rights, and LLP Act 2008 features." },
+      { title: "BCOC-133 Block 4 & 5: Sale of Goods Act 1930 (Conditions vs Warranties, Caveat Emptor) & Negotiable Instruments", summary: "Unpaid seller rights, crossing of cheques, holder in due course, and dishonour." },
+    ],
+    highlights: [
+      "Includes section numbers and landmark case names that boost IGNOU Business Law scores",
+      "Plain-language explanations in Hindi, Hinglish, Odia, or English",
+      "Instant Printable BCOC-133 Exam Survival PDF + Case-Law Flashcards",
+      "Start free with 30 Study Credits (no card required)",
+    ],
+    faqs: [
+      { q: "Do I need to quote case laws in IGNOU BCOC-133 exams?", a: "Quoting 1–2 short landmark cases per answer (like Carlill v. Carbolic Smoke Ball or Mohori Bibee) significantly raises your marks. AshuTeacher gives you an easy cheat sheet of must-know cases." },
+    ],
+  },
+  {
+    slug: "ignou-bcs-011-computer-basics-pc-software-important-questions",
+    category: "IGNOU & Distance Learning",
+    title: "IGNOU BCS-011 Computer Basics & PC Software Important Questions, Conversions & Notes",
+    metaDescription:
+      "Pass IGNOU BCA BCS-011 Computer Basics & PC Software! Number system conversions, Von Neumann architecture, memory hierarchy, OS, networking topologies & flowcharts explained live.",
+    heroBadge: "IGNOU BCA • Semester 1 Core",
+    h1: "IGNOU BCS-011 Computer Basics & PC Software: Solved Notes & Conversions",
+    subtitle:
+      "Master binary/octal/hexadecimal conversions, CPU & memory hierarchy, operating system functions, OSI/TCP-IP networking, and flowcharts with interactive voice blackboard walkthroughs.",
+    defaultLanguage: "en-IN",
+    defaultLevel: "Intermediate",
+    subjectLabel: "IGNOU BCS-011",
+    featuredChapters: [
+      { title: "BCS-011 Block 1: Von Neumann Architecture, Number Systems (Binary/Octal/Hex), Memory & I/O Devices", summary: "Step-by-step base conversions, RAM/ROM/Cache hierarchy, and RAID/storage concepts." },
+      { title: "BCS-011 Block 2: System Software, Operating Systems, Algorithms, Flowcharts & Open-Source Software", summary: "Compilers vs interpreters, OS scheduling basics, and exam-ready flowchart logic." },
+      { title: "BCS-011 Block 3: Networking, Topologies, OSI Model, Internet Protocols, E-Learning & Cyber Security", summary: "LAN/MAN/WAN, TCP/IP vs OSI layers, DNS, HTTP, firewalls, and cloud basics." },
+    ],
+    highlights: [
+      "Step-by-step binary, octal & hexadecimal conversion drills solved in real time",
+      "Upload any previous-year BCS-011 question paper for complete worked answers",
+      "Switch to Hindi, Hinglish, Odia, or English narration instantly",
+      "30 Free Study Credits on sign-in, no credit card required",
+    ],
+    faqs: [
+      { q: "What numericals appear in IGNOU BCS-011?", a: "Number system conversions (Decimal, Binary, Octal, Hexadecimal), 2's complement representation, memory capacity calculations, and ASCII/Unicode basics — all solved step-by-step on AshuTeacher." },
+    ],
+  },
+  {
+    slug: "ignou-bcs-040-statistical-techniques-solved-numericals-notes",
+    category: "IGNOU & Distance Learning",
+    title: "IGNOU BCA BCS-040 Statistical Techniques Solved Numericals, Formulas & TEE Guide",
+    metaDescription:
+      "Clear IGNOU BCA BCS-040 Statistical Techniques! Step-by-step LaTeX solutions for Probability, Binomial/Poisson/Normal distributions, t-test, Chi-Square, ANOVA, Correlation & Regression.",
+    heroBadge: "IGNOU BCA • High-Backlog Stats Solver",
+    h1: "IGNOU BCS-040 Statistical Techniques: Step-by-Step Solved Numericals",
+    subtitle:
+      "BCS-040 is one of BCA's toughest numerical papers. Watch every probability distribution, hypothesis test (Z, t, Chi-Square, ANOVA), regression line, and control chart solved line-by-line in LaTeX.",
+    defaultLanguage: "en-IN",
+    defaultLevel: "Advanced",
+    subjectLabel: "IGNOU BCS-040",
+    featuredChapters: [
+      { title: "BCS-040 Block 1: Probability, Bayes' Theorem & Binomial, Poisson, Normal Distributions", summary: "Mean, variance, standard deviation, and Z-score table lookups solved clearly." },
+      { title: "BCS-040 Block 2: Sampling, Confidence Intervals & Hypothesis Testing (Z-test, t-test, Chi-Square)", summary: "Exact 5-step hypothesis testing structure that guarantees full IGNOU marks." },
+      { title: "BCS-040 Block 3 & 4: One-Way ANOVA, Karl Pearson Correlation, Linear Regression & Time Series", summary: "Worked ANOVA tables, regression equations, moving averages, and SQC control charts." },
+    ],
+    highlights: [
+      "Clean LaTeX statistical formulas and worked calculation tables on a live blackboard",
+      "Upload any previous-year BCS-040 question paper PDF for complete numerical solutions",
+      "1-Click Printable BCS-040 All-Formulas Survival Cheat Sheet",
+      "Starts free with 30 Study Credits (no card needed)",
+    ],
+    faqs: [
+      { q: "How can I pass IGNOU BCS-040 quickly?", a: "Focus on guaranteed numerical types: Mean/SD, Binomial/Poisson/Normal probability, Chi-Square test of independence, Karl Pearson Correlation & Regression, and One-Way ANOVA." },
+    ],
+  },
+  {
+    slug: "ignou-mcs-011-problem-solving-programming-c-solved-questions",
+    category: "IGNOU & Distance Learning",
+    title: "IGNOU MCS-011 Problem Solving and Programming in C Solved Programs & TEE Notes",
+    metaDescription:
+      "Master IGNOU BCA/MCA MCS-011 C Programming! Flowcharts, arrays, strings, functions, recursion, pointers, structures, file handling & past TEE coding questions with dry runs.",
+    heroBadge: "IGNOU BCA / MCA • MCS-011 C Core",
+    h1: "IGNOU MCS-011 Problem Solving & Programming (C): Worked Code & TEE Guide",
+    subtitle:
+      "Watch every repeated IGNOU MCS-011 C program — matrix multiplication, string palindrome without library functions, recursion, pointers, and file I/O — written and dry-run live on the blackboard.",
+    defaultLanguage: "en-IN",
+    defaultLevel: "Intermediate",
+    subjectLabel: "IGNOU MCS-011",
+    featuredChapters: [
+      { title: "MCS-011 Block 1: Algorithms, Flowcharts, Data Types, Operators, Loops & Switch-Case Programs", summary: "Prime, Fibonacci, Armstrong, factorial, and pattern programs with flowcharts." },
+      { title: "MCS-011 Block 2: 1D/2D Arrays, Strings, User-Defined Functions, Storage Classes & Recursion", summary: "Matrix addition/multiplication, string operations, and call-by-value vs reference." },
+      { title: "MCS-011 Block 3: Pointers, Structures vs Unions, Dynamic Memory (malloc/calloc) & File Handling", summary: "Employee/student record structures, pointer arrays, and fopen/fprintf/fscanf." },
+    ],
+    highlights: [
+      "Syntax-accurate C programs with step-by-step memory & variable dry-run traces",
+      "Upload past MCS-011 TEE papers for full worked code & flowcharts",
+      "Explained clearly in English, Hindi, Hinglish, or Odia voice narration",
+      "30 Free Study Credits on sign-in, no card required",
+    ],
+    faqs: [
+      { q: "What C programs are repeated most in IGNOU MCS-011?", a: "Matrix multiplication, recursive factorial/Fibonacci, string reverse/palindrome, pointer swapping, structure of N students/employees, and copying/counting characters in a file." },
+    ],
+  },
+  {
+    slug: "ignou-mcs-012-computer-organisation-assembly-language-solved",
+    category: "IGNOU & Distance Learning",
+    title: "IGNOU MCS-012 Computer Organisation & Assembly Language Solved Numericals & Notes",
+    metaDescription:
+      "Clear IGNOU BCA/MCA MCS-012! K-Maps, Flip-Flops, IEEE-754 Floating Point, Booth's Algorithm, Cache Mapping, Instruction Pipelining & 8086 Assembly programs solved step-by-step.",
+    heroBadge: "IGNOU BCA / MCA • High-Backlog Core",
+    h1: "IGNOU MCS-012 Computer Organisation & 8086 Assembly: Step-by-Step Solver",
+    subtitle:
+      "MCS-012 is notorious for K-Maps, IEEE-754 conversions, Hamming Code, Cache Mapping, and 8086 Assembly programs. Master every single numerical cleanly on a voice-narrated blackboard.",
+    defaultLanguage: "en-IN",
+    defaultLevel: "Advanced",
+    subjectLabel: "IGNOU MCS-012",
+    featuredChapters: [
+      { title: "MCS-012 Block 1: Digital Logic — K-Maps (4-Variable), Multiplexers, Flip-Flops & IEEE-754 Floating Point", summary: "Hamming error-correcting codes, 2's complement arithmetic, and sequential counters." },
+      { title: "MCS-012 Block 2 & 3: Cache Mapping (Direct/Associative/Set), DMA, Interrupts & RISC vs CISC Pipelining", summary: "Guaranteed 10-mark cache address split numericals and micro-operation cycles." },
+      { title: "MCS-012 Block 4: 8086 Microprocessor Architecture, Addressing Modes & Repeated 8086 Assembly Programs", summary: "Array sum, largest number, string reverse, and packed/unpacked BCD assembly code." },
+    ],
+    highlights: [
+      "Step-by-step K-Map groupings, Hamming parity bits & IEEE-754 binary layouts",
+      "Clean, commented 8086 assembly programs formatted for IGNOU TEE examiners",
+      "Upload any past MCS-012 TEE PDF for complete worked solutions",
+      "Start free with 30 Study Credits + Printable Survival PDF",
+    ],
+    faqs: [
+      { q: "How do I pass IGNOU MCS-012 without getting stuck on Assembly?", a: "Nail the guaranteed digital logic & architecture numericals first (K-Maps, Hamming Code, IEEE-754, Cache Mapping, Interrupts/DMA), then memorize 5 standard 8086 assembly loop templates." },
+    ],
+  },
+  {
+    slug: "ignou-mcs-208-data-structures-algorithms-solved-questions",
+    category: "IGNOU & Distance Learning",
+    title: "IGNOU MCA_NEW MCS-208 Data Structures and Algorithms Solved Questions & Trees/Graphs",
+    metaDescription:
+      "Master IGNOU MCA_NEW MCS-208 Data Structures & Algorithms! Linked Lists, Stacks/Queues, AVL & B-Tree rotations, Dijkstra, Prim/Kruskal MST, Quicksort, Mergesort & Hashing.",
+    heroBadge: "IGNOU MCA_NEW • MCS-208 Core",
+    h1: "IGNOU MCS-208 Data Structures & Algorithms: Trees, Graphs & Sorting Solved",
+    subtitle:
+      "Watch every AVL rotation (LL/RR/LR/RL), B-Tree insertion, Dijkstra shortest-path table, Heap Sort trace, and C/Python implementation explained step-by-step on an AI Voice Blackboard.",
+    defaultLanguage: "en-IN",
+    defaultLevel: "Advanced",
+    subjectLabel: "IGNOU MCS-208",
+    featuredChapters: [
+      { title: "MCS-208 Block 1 & 2: Complexity (Big-O), Sparse Matrices, Linked Lists, Stacks & Circular Queues", summary: "Infix-to-postfix conversion, doubly/circular linked list C code, and asymptotic analysis." },
+      { title: "MCS-208 Block 3: Binary Search Trees, AVL Tree Rotations, B-Trees & Red-Black Trees", summary: "Step-by-step balance factor updates, node splits, and tree traversal algorithms." },
+      { title: "MCS-208 Block 4: Graph Algorithms (BFS/DFS, Dijkstra, Prim, Kruskal), Sorting & Hashing", summary: "Quick Sort, Merge Sort, Heap Sort traces, and linear probing/chaining collision fixes." },
+    ],
+    highlights: [
+      "Visual step-by-step tree rotations and Dijkstra/MST trace tables for full TEE marks",
+      "Upload any past MCS-208 question paper for complete algorithm + dry-run answers",
+      "Voice explanations in English, Hindi, Hinglish, or Odia",
+      "30 Free Study Credits on sign-in, no credit card required",
+    ],
+    faqs: [
+      { q: "What are the highest-weightage topics in IGNOU MCS-208?", a: "AVL Tree insertions & rotations, B-Tree construction, Dijkstra's & Prim's/Kruskal's MST algorithms, Quick/Merge/Heap Sort step traces, and Hash collision resolution." },
+    ],
+  },
+  {
+    slug: "ignou-mmpc-001-management-functions-organisational-processes-notes",
+    category: "IGNOU & Distance Learning",
+    title: "IGNOU MBA MMPC-001 Management Functions & Organisational Processes Important Questions",
+    metaDescription:
+      "Ace IGNOU MBA MMPC-001 Management Functions & Organisational Processes! Planning, Decision Making, Organising, Leadership, Communication, Control & Change Management TEE notes.",
+    heroBadge: "IGNOU MBA • MMPC-001 Sem 1 Core",
+    h1: "IGNOU MBA MMPC-001 Management Functions & Organisational Processes: TEE Notes",
+    subtitle:
+      "Designed for busy IGNOU MBA professionals — revise Mintzberg's roles, MBO, organizational structures, decision models, leadership theories, and change management in clean executive frameworks.",
+    defaultLanguage: "en-IN",
+    defaultLevel: "Advanced",
+    subjectLabel: "IGNOU MMPC-001",
+    featuredChapters: [
+      { title: "MMPC-001 Block 1 & 2: Management Roles, Planning, MBO & Rational/Bounded Decision Making", summary: "Evolution of management thought, strategic vs operational planning, and decision trees." },
+      { title: "MMPC-001 Block 3: Organising — Matrix/Network Structures, Delegation, Span of Control & Culture", summary: "Organizational design charts, authority vs responsibility, and cultural change." },
+      { title: "MMPC-001 Block 4: Leadership, Motivation, Communication Barriers, Controlling & Lewin's Change Model", summary: "Transformational vs transactional leadership, Balanced Scorecard, and corporate cases." },
+    ],
+    highlights: [
+      "Structured MBA-level 20-mark essays with corporate Indian examples & neat diagrams",
+      "Listen in English, Hindi, or Odia while commuting or revising at night",
+      "AI Examiner mode scores your handwritten MMPC-001 answers out of /20",
+      "30 Free Study Credits on signup — zero credit card required",
+    ],
+    faqs: [
+      { q: "How should working professionals revise IGNOU MMPC-001 in one weekend?", a: "Generate an MMPC-001 Exam Survival Dossier PDF on AshuTeacher covering the top 15 repeated management frameworks, memorize key diagrams, and practice 2 past TEE papers." },
+    ],
+  },
+  {
+    slug: "ignou-mmpc-005-quantitative-analysis-managerial-applications-solved",
+    category: "IGNOU & Distance Learning",
+    title: "IGNOU MBA MMPC-005 Quantitative Analysis Solved Numericals, Formulas & TEE Guide",
+    metaDescription:
+      "Clear IGNOU MBA MMPC-005 Quantitative Analysis for Managerial Applications! Probability, Normal/Poisson distributions, Sampling, Hypothesis Testing, Regression, Forecasting & Decision Theory.",
+    heroBadge: "IGNOU MBA • High-Backlog Quant Solver",
+    h1: "IGNOU MBA MMPC-005 Quantitative Analysis: Step-by-Step Solved Numericals",
+    subtitle:
+      "Overcome math anxiety in IGNOU MBA MMPC-005. Every probability tree, Bayes' theorem, Z/t/Chi-square test, correlation/regression, and time-series forecast is solved step-by-step in crisp LaTeX.",
+    defaultLanguage: "en-IN",
+    defaultLevel: "Advanced",
+    subjectLabel: "IGNOU MMPC-005",
+    featuredChapters: [
+      { title: "MMPC-005 Block 1 & 2: Measures of Dispersion, Probability, Bayes' Theorem & Theoretical Distributions", summary: "Binomial, Poisson, Normal curves, and expected monetary value (EMV) decision trees." },
+      { title: "MMPC-005 Block 3: Sampling Distributions, Estimation & Hypothesis Testing (Z, t, Chi-Square)", summary: "Step-by-step null/alternative hypotheses, critical values, and managerial conclusions." },
+      { title: "MMPC-005 Block 4: Correlation, Multiple Regression, Time Series Forecasting & Index Numbers", summary: "Least squares trend line, seasonal indices, and managerial interpretation." },
+    ],
+    highlights: [
+      "Built for non-math MBA students — every single calculation step explained calmly",
+      "Upload previous-year MMPC-005 TEE PDFs for instant worked numericals",
+      "1-Click Printable MMPC-005 Formula & Decision-Tree Cheat Sheet",
+      "Start free with 30 Study Credits (no card required)",
+    ],
+    faqs: [
+      { q: "Is MMPC-005 mostly numerical or theory?", a: "MMPC-005 blends conceptual questions with high-scoring statistical numericals (Probability, Normal/Poisson, Hypothesis Testing, Correlation/Regression, Time Series). AshuTeacher solves both cleanly." },
+    ],
+  },
+  {
+    slug: "ignou-mmpc-014-financial-management-solved-numericals-notes",
+    category: "IGNOU & Distance Learning",
+    title: "IGNOU MBA MMPC-014 Financial Management Solved Numericals (NPV, IRR, WACC & Capital)",
+    metaDescription:
+      "Master IGNOU MBA MMPC-014 Financial Management! Time Value of Money, Capital Budgeting (NPV, IRR, Payback), Cost of Capital (WACC), Leverage, Dividend Theories & Working Capital numericals.",
+    heroBadge: "IGNOU MBA • MMPC-014 Core Finance",
+    h1: "IGNOU MBA MMPC-014 Financial Management: NPV, IRR, WACC & Capital Numericals",
+    subtitle:
+      "Revise every high-weightage MBA finance numerical — NPV/IRR tables, CAPM & WACC derivations, EBIT-EPS indifference, Walter/Gordon/MM dividend models, and EOQ/working capital — on a live Voice Blackboard.",
+    defaultLanguage: "en-IN",
+    defaultLevel: "Advanced",
+    subjectLabel: "IGNOU MMPC-014",
+    featuredChapters: [
+      { title: "MMPC-014 Block 1 & 2: Time Value of Money, Valuation of Bonds/Shares & Capital Budgeting (NPV, IRR, PI)", summary: "Present value annuity tables, mutually exclusive project evaluation, and sensitivity analysis." },
+      { title: "MMPC-014 Block 3: Cost of Capital (Kd, Kp, Ke, CAPM, WACC) & Operating/Financial Leverage", summary: "Worked WACC tables, Net Income vs MM capital structure theories, and EBIT-EPS charts." },
+      { title: "MMPC-014 Block 4: Dividend Policy (Walter, Gordon, MM) & Working Capital Management (EOQ, Cash)", summary: "Operating cycle calculation, receivables management, and inventory EOQ numericals." },
+    ],
+    highlights: [
+      "Step-by-step PV factor tables, WACC breakdowns, and clear LaTeX financial formulas",
+      "Upload past MMPC-014 TEE question papers for complete worked solutions",
+      "Voice narration in English, Hindi, Hinglish, or Odia",
+      "30 Free Study Credits on sign-in — no credit card required",
+    ],
+    faqs: [
+      { q: "Which numericals are guaranteed in IGNOU MMPC-014?", a: "Capital Budgeting (NPV/IRR/Payback), Weighted Average Cost of Capital (WACC), Operating/Financial Leverage, Walter/Gordon Dividend valuation, and Working Capital Requirement." },
+    ],
+  },
+  {
+    slug: "ignou-mco-01-organisation-theory-behaviour-important-questions",
+    category: "IGNOU & Distance Learning",
+    title: "IGNOU M.Com MCO-01 Organisation Theory & Behaviour Important Questions & Notes",
+    metaDescription:
+      "Score 70+ in IGNOU M.Com MCO-01 Organisation Theory & Behaviour! Perception, Learning, Motivation, Group Dynamics, Conflict, Organisational Culture, Stress & Change Management notes.",
+    heroBadge: "IGNOU M.Com • MCO-01 Core",
+    h1: "IGNOU M.Com MCO-01 Organisation Theory & Behaviour: Important Questions & Notes",
+    subtitle:
+      "Master classical & modern organisation theory, perception, personality, motivation models, team dynamics, power & politics, and organizational development with ready-to-write M.Com TEE structures.",
+    defaultLanguage: "en-IN",
+    defaultLevel: "Advanced",
+    subjectLabel: "IGNOU MCO-01",
+    featuredChapters: [
+      { title: "MCO-01 Block 1 & 2: Organisation Theory, Structure, Individual Behaviour, Perception & Learning", summary: "Classical vs neoclassical vs systems theory, Big Five traits, and operant conditioning." },
+      { title: "MCO-01 Block 3: Motivation (Maslow, Herzberg, Vroom, Equity), Job Design & Group Dynamics", summary: "Stages of group development, team effectiveness, and transactional analysis." },
+      { title: "MCO-01 Block 4 & 5: Leadership, Power & Politics, Conflict Resolution, Work Stress & OD Interventions", summary: "Blake-Mouton Grid, conflict stages, stress coping strategies, and change models." },
+    ],
+    highlights: [
+      "Includes neat models, comparison tables & corporate examples examiners expect in M.Com",
+      "Revise in Hindi, English, Odia, or Hinglish voice narration",
+      "1-Click Printable MCO-01 Exam Survival PDF + 10-Q Mock Quiz",
+      "30 Free Study Credits on signup — no credit card required",
+    ],
+    faqs: [
+      { q: "Can I get IGNOU MCO-01 answers in Hindi medium?", a: "Yes! Select Hindi in AshuTeacher to generate full MCO-01 notes, comparative tables, and voice lessons in Hindi." },
+    ],
+  },
+  {
+    slug: "ignou-mco-05-accounting-managerial-decisions-solved-numericals",
+    category: "IGNOU & Distance Learning",
+    title: "IGNOU M.Com MCO-05 Accounting for Managerial Decisions Solved Numericals & Notes",
+    metaDescription:
+      "Clear IGNOU M.Com MCO-05 Accounting for Managerial Decisions! Ratio Analysis, Cash Flow, Fund Flow, Budgetary Control, Standard Costing Variances, Marginal Costing & ABC solved step-by-step.",
+    heroBadge: "IGNOU M.Com • MCO-05 Numericals",
+    h1: "IGNOU M.Com MCO-05 Accounting for Managerial Decisions: Solved Numericals",
+    subtitle:
+      "Master every M.Com MCO-05 practical numerical — Material/Labour/Overhead variances, Break-Even & Make-or-Buy decisions, Flexible Budgets, and Ratio/Cash Flow statements — on a live Voice Blackboard.",
+    defaultLanguage: "en-IN",
+    defaultLevel: "Advanced",
+    subjectLabel: "IGNOU MCO-05",
+    featuredChapters: [
+      { title: "MCO-05 Block 1 & 2: Financial Statement Analysis, Accounting Ratios, Fund Flow & Cash Flow (AS-3)", summary: "Complete statement formats with clear working notes and managerial interpretations." },
+      { title: "MCO-05 Block 3: Budgetary Control (Cash Budget, Flexible Budget, Zero-Based Budgeting) & Responsibility", summary: "Step-by-step flexible budget tables across 60%, 80%, and 100% capacity levels." },
+      { title: "MCO-05 Block 4 & 5: Standard Costing (Material/Labour/Sales Variances), Marginal Costing & ABC", summary: "P/V ratio, limiting factor decisions, make-or-buy problems, and Activity-Based Costing." },
+    ],
+    highlights: [
+      "Full working notes, variance formula sheets, and neatly aligned accounting tables",
+      "Upload any previous-year MCO-05 TEE question paper PDF for complete worked steps",
+      "Switch narration between English, Hindi, Hinglish, and Odia",
+      "Starts free with 30 Study Credits (no card needed)",
+    ],
+    faqs: [
+      { q: "What are the top scoring numericals in IGNOU MCO-05?", a: "Standard Costing Variances (Material & Labour), Marginal Costing (BEP, P/V Ratio, Make-or-Buy), Flexible & Cash Budgets, and Ratio/Cash Flow Analysis." },
+    ],
+  },
+  {
+    slug: "ignou-meg-05-literary-criticism-theory-important-questions-notes",
+    category: "IGNOU & Distance Learning",
+    title: "IGNOU MA English MEG-05 Literary Criticism & Theory Important Questions & Notes",
+    metaDescription:
+      "Crack IGNOU MA English MEG-05 Literary Criticism and Theory (Compulsory)! Aristotle, Plato, Wordsworth, Eliot, New Criticism, Marxism, Feminism, Structuralism, Deconstruction & Postcolonialism.",
+    heroBadge: "IGNOU MA English • MEG-05 Compulsory",
+    h1: "IGNOU MEG-05 Literary Criticism & Theory: Thinkers, Concepts & 20-Mark Essays",
+    subtitle:
+      "MEG-05 is compulsory for every IGNOU MA English student and the most conceptual paper in the degree. Simplify Aristotle, Derrida, Foucault, Barthes, Said, and Feminist theory with crystal-clear voice explanations.",
+    defaultLanguage: "en-IN",
+    defaultLevel: "Advanced",
+    subjectLabel: "IGNOU MEG-05",
+    featuredChapters: [
+      { title: "MEG-05 Block 1 & 2: Classical & Romantic Criticism — Plato, Aristotle's Poetics, Longinus, Wordsworth & Coleridge", summary: "Mimesis, Catharsis, Hamartia, Fancy vs Imagination, and Poetic Diction essays." },
+      { title: "MEG-05 Block 3–5: New Criticism (T.S. Eliot, I.A. Richards), Marxist Theory (Althusser, Gramsci) & Feminism", summary: "Objective Correlative, Hegemony, Showalter's Gynocriticism, and Beauvoir/Woolf." },
+      { title: "MEG-05 Block 6–8: Structuralism, Deconstruction (Derrida), Postmodernism & Postcolonial Theory (Said, Spivak)", summary: "Différance, Death of the Author, Orientalism, Hybridity, and Subaltern studies." },
+    ],
+    highlights: [
+      "Turns dense literary theory jargon into crisp, memorable 20-mark IGNOU essays",
+      "Understand Derrida, Gramsci & Foucault effortlessly in Hindi, Odia, or plain English",
+      "AI Examiner mode grades your handwritten MEG-05 essays out of /20",
+      "30 Free Study Credits on sign-in, no credit card required",
+    ],
+    faqs: [
+      { q: "Why do students find IGNOU MEG-05 hard and how does AshuTeacher help?", a: "Post-structuralism, Deconstruction, and Marxist theory use heavy jargon. AshuTeacher breaks every theorist down with everyday analogies, clear definitions, and structured 20-mark essay outlines." },
+    ],
+  },
+  {
+    slug: "ignou-mhi-01-ancient-medieval-societies-important-questions-notes",
+    category: "IGNOU & Distance Learning",
+    title: "IGNOU MA History MHI-01 Ancient and Medieval Societies Important Questions & Notes",
+    metaDescription:
+      "Master IGNOU MAH MHI-01 Ancient & Medieval Societies! Bronze Age Civilizations, Greco-Roman Slavery, Feudalism in Europe, Arab World, Medieval Trade, Urbanization & Transition to Capitalism.",
+    heroBadge: "IGNOU MA History • MHI-01 Core",
+    h1: "IGNOU MHI-01 Ancient & Medieval Societies: Historiography & 20-Mark Notes",
+    subtitle:
+      "Prepare structured 500-word analytical MA History essays on Mesopotamia & Egypt, Greco-Roman slavery, European Feudalism debates, Islamic world trade, and medieval guilds in English, Hindi, or Odia.",
+    defaultLanguage: "en-IN",
+    defaultLevel: "Advanced",
+    subjectLabel: "IGNOU MHI-01",
+    featuredChapters: [
+      { title: "MHI-01 Block 1 & 2: Neolithic Revolution, Bronze Age Civilizations (Mesopotamia, Egypt, Shang) & Nomadic Empires", summary: "Urban revolution (V. Gordon Childe), state formation, writing, and Bronze Age trade." },
+      { title: "MHI-01 Block 3 & 4: Classical Greece & Rome (Slavery), Ancient Persia, China & Islamic Caliphates", summary: "Athenian democracy vs Roman agrarian slavery, Silk Road, and Abbasid socio-economy." },
+      { title: "MHI-01 Block 5–8: European Feudalism, Manorialism, Medieval Trade/Guilds, Religion & Transition to Capitalism", summary: "Pirenne Thesis, Dobb-Sweezy debate, Black Death, and early modern science/printing." },
+    ],
+    highlights: [
+      "Scholarly historiography citations (Childe, Finley, Bloch, Pirenne, Dobb) for MA-level marks",
+      "Switch smoothly between English, Hindi, and Odia explanations",
+      "Upload past MHI-01 TEE question papers for complete 500-word model answers",
+      "30 Free Study Credits on signup — zero credit card required",
+    ],
+    faqs: [
+      { q: "What are the most repeated questions in IGNOU MHI-01?", a: "Neolithic & Bronze Age urban revolutions, Slavery in Ancient Greece & Rome, Features & Decline of European Feudalism, Medieval Guilds & Trade, and the Transition to Capitalism debate." },
+    ],
+  },
+  {
+    slug: "ignou-mps-001-political-theory-important-questions-notes",
+    category: "IGNOU & Distance Learning",
+    title: "IGNOU MA Political Science MPS-001 Political Theory Important Questions & Notes",
+    metaDescription:
+      "Ace IGNOU MPS-001 Political Theory! Democracy, Rights, Liberty, Equality, Justice, Welfare State, Marxism, Liberalism, Conservatism, Feminism, Postmodernism & Multiculturalism TEE notes.",
+    heroBadge: "IGNOU MA Political Science • MPS-001",
+    h1: "IGNOU MPS-001 Political Theory: Ideologies, Thinkers & 20-Mark TEE Essays",
+    subtitle:
+      "Cover all 29 units of IGNOU MPS-001 fast — from Classical Liberalism, Marxism, and Gandhism to Rawls, Nozick, Feminism, Communitarianism, and Multiculturalism — in crisp comparative frameworks.",
+    defaultLanguage: "en-IN",
+    defaultLevel: "Advanced",
+    subjectLabel: "IGNOU MPS-001",
+    featuredChapters: [
+      { title: "MPS-001 Core Concepts: Democracy, Rights, Liberty, Equality, Justice (Rawls vs Nozick) & Duty", summary: "Distributive justice, procedural vs substantive democracy, and Dworkin/Sen debates." },
+      { title: "MPS-001 Major Ideologies: Liberalism, Welfare State, Marxism, Gramsci, Fascism & Conservatism", summary: "Key ideological shifts, hegemony, alienation, and neo-liberal critiques." },
+      { title: "MPS-001 Contemporary Theories: Feminism, Communitarianism, Multiculturalism & Postmodernism", summary: "Kymlicka, Charles Taylor, Foucault, environmentalism, and Gandhian Swaraj/Satyagraha." },
+    ],
+    highlights: [
+      "Comparative thinker matrices designed specifically for IGNOU MA 20-mark essays",
+      "Study effortlessly in Hindi (हिन्दी), English, Odia, or Hinglish",
+      "AI Examiner mode scores your handwritten practice answers out of /20",
+      "30 Free Study Credits on sign-in, no card needed",
+    ],
+    faqs: [
+      { q: "How many units should I cover for IGNOU MPS-001?", a: "MPS-001 requires answering 5 questions out of 10 across two sections. Mastering 12 high-frequency core concepts and ideologies on AshuTeacher comfortably covers the entire exam." },
+    ],
+  },
+  {
+    slug: "ignou-mso-001-sociological-theories-concepts-important-questions",
+    category: "IGNOU & Distance Learning",
+    title: "IGNOU MA Sociology MSO-001 Sociological Theories and Concepts Important Questions & Notes",
+    metaDescription:
+      "Master IGNOU MSO-001 Sociological Theories & Concepts! Functionalism, Structuralism, Levi-Strauss, Giddens' Structuration, Bourdieu, Habermas, Foucault, Power & Social Stratification notes.",
+    heroBadge: "IGNOU MA Sociology • MSO-001 Core",
+    h1: "IGNOU MSO-001 Sociological Theories & Concepts: Thinkers & 20-Mark Notes",
+    subtitle:
+      "Decode Talcott Parsons, Robert Merton, Claude Lévi-Strauss, Anthony Giddens, Pierre Bourdieu, and Jürgen Habermas with clear everyday illustrations and structured MA TEE answers.",
+    defaultLanguage: "en-IN",
+    defaultLevel: "Advanced",
+    subjectLabel: "IGNOU MSO-001",
+    featuredChapters: [
+      { title: "MSO-001 Block 1–3: Social Structure, Functionalism (Radcliffe-Brown, Parsons, Merton) & Structuralism", summary: "AGIL paradigm, manifest vs latent functions, anomie, and Lévi-Strauss binary structures." },
+      { title: "MSO-001 Block 4 & 5: Power, Authority, Elites (Pareto, Mosca, Mills), Citizenship & Civil Society", summary: "Weberian legitimacy, Lukes' three faces of power, and Bourdieu's cultural capital/habitus." },
+      { title: "MSO-001 Block 6–8: Modernity, Structuration (Giddens), Critical Theory (Habermas) & Postmodernism", summary: "Communicative action, reflexivity, Foucault's discourse/power, and globalization." },
+    ],
+    highlights: [
+      "Simplifies complex sociological theorists into clear 20-mark IGNOU exam structures",
+      "Available in Hindi, English, Odia, Bengali & 95+ languages",
+      "1-Click Printable MSO-001 Exam Survival PDF + Thinker Flashcards",
+      "Start free with 30 Study Credits (no credit card required)",
+    ],
+    faqs: [
+      { q: "Which theorists are most important for IGNOU MSO-001?", a: "Parsons & Merton (Functionalism), Lévi-Strauss (Structuralism), Bourdieu (Habitus & Capital), Giddens (Structuration), Habermas (Public Sphere), Weber/Mills (Power & Elites), and Foucault." },
+    ],
+  },
+  {
+    slug: "ignou-mpc-001-cognitive-psychology-learning-memory-notes",
+    category: "IGNOU & Distance Learning",
+    title: "IGNOU MA Psychology MPC-001 Cognitive Psychology, Learning & Memory Important Questions",
+    metaDescription:
+      "Ace IGNOU MAPC MPC-001 Cognitive Psychology, Learning & Memory! Information Processing, Atkinson-Shiffrin & Baddeley Memory Models, Intelligence Theories (Gardner, Sternberg), Problem Solving & Language.",
+    heroBadge: "IGNOU MA Psychology • MPC-001 Core",
+    h1: "IGNOU MPC-001 Cognitive Psychology, Learning & Memory: Models & TEE Notes",
+    subtitle:
+      "Revise memory models, Spearman/Thurstone/Sternberg/Gardner intelligence theories, language acquisition (Chomsky vs Skinner), and problem-solving heuristics with neat flowcharts and experiments.",
+    defaultLanguage: "en-IN",
+    defaultLevel: "Advanced",
+    subjectLabel: "IGNOU MPC-001",
+    featuredChapters: [
+      { title: "MPC-001 Block 1: Cognitive Psychology, Information Processing & Memory Models (Atkinson-Shiffrin, Baddeley, Tulving)", summary: "Working memory components, levels of processing, forgetting theories, and amnesia." },
+      { title: "MPC-001 Block 2: Intelligence Theories — Spearman, Thurstone, Guilford SOI, Cattell, Sternberg & Gardner", summary: "Triarchic theory, Multiple Intelligences, PASS model, and creativity stages." },
+      { title: "MPC-001 Block 3 & 4: Language Acquisition (Chomsky, Piaget), Speech Disorders & Problem-Solving Heuristics", summary: "Broca's/Wernicke's aphasia, algorithms vs heuristics, functional fixedness, and decision making." },
+    ],
+    highlights: [
+      "Clean cognitive flowcharts, classic experiment citations & 10-mark/6-mark TEE structures",
+      "Voice narration in English, Hindi, Hinglish, or Odia",
+      "Upload past MPC-001 TEE papers for complete model answers",
+      "30 Free Study Credits on sign-in, no credit card required",
+    ],
+    faqs: [
+      { q: "How is IGNOU MPC-001 paper structured?", a: "MPC-001 is a 50-mark paper (2 hours) split into 10-mark long answers, 6-mark medium answers, and 3-mark short notes. AshuTeacher formats answers to match exact IGNOU word limits." },
+    ],
+  },
 ];
 
 export function getSeoLandingPageBySlug(slug: string): SeoLandingPage | undefined {

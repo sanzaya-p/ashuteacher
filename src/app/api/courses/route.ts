@@ -47,9 +47,19 @@ export async function POST(req: NextRequest) {
       model: requestedModel,
     } = body;
 
-    if (!goal || typeof goal !== "string") {
+    const trimmedGoal =
+      typeof goal === "string" ? goal.trim().replace(/\s+/g, " ") : "";
+    if (
+      !trimmedGoal ||
+      trimmedGoal.length < 3 ||
+      !/[\p{L}\p{N}]/u.test(trimmedGoal) ||
+      /^(.)\1+$/u.test(trimmedGoal)
+    ) {
       return NextResponse.json(
-        { error: "Course topic or learning goal is required" },
+        {
+          error:
+            "Please enter a clear course topic (at least 3 characters, e.g., 'IGNOU MCS-201' or 'Python for Beginners') so your 4 credits aren't wasted.",
+        },
         { status: 400 }
       );
     }
@@ -66,14 +76,14 @@ export async function POST(req: NextRequest) {
     const { remainingCredits } = await spendCredits({
       userId: user.id,
       cost: CREDIT_COSTS.COURSE,
-      description: `Course Syllabus: ${goal.slice(0, 80)}`,
+      description: `Course Syllabus: ${trimmedGoal.slice(0, 80)}`,
     });
     chargedUserId = user.id;
 
     const response = await ai.models.generateContent({
       model,
       contents: `Design a structured, progressive ${moduleCount}-module course curriculum (with 3–4 chapters per module) for a ${level}-level learner in ${languageName}.
-Learning Goal / Topic: "${goal}"${subject ? `\nSubject Area: ${subject}` : ""}
+Learning Goal / Topic: "${trimmedGoal}"${subject ? `\nSubject Area: ${subject}` : ""}
 Ensure module IDs are mod-1, mod-2... and chapter IDs are unique like ch-1-1, ch-1-2, etc.
 
 ${languageDirective}`,
@@ -90,9 +100,10 @@ ${languageDirective}`,
     const created = await prisma.course.create({
       data: {
         userId: user.id,
-        title: parsed.title || goal,
+        title: parsed.title || trimmedGoal,
         subject: parsed.subject || subject || "General",
-        description: parsed.description || `Structured learning path for ${goal}`,
+        description:
+          parsed.description || `Structured learning path for ${trimmedGoal}`,
         level,
         language,
         coverGradient,

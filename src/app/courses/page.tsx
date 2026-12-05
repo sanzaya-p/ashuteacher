@@ -79,7 +79,17 @@ function CoursesInner() {
 
   async function handleCreateCourse(e: React.FormEvent) {
     e.preventDefault();
-    if (!goal.trim()) return;
+    const cleanedGoal = goal.trim().replace(/\s+/g, " ");
+    if (
+      cleanedGoal.length < 3 ||
+      !/[\p{L}\p{N}]/u.test(cleanedGoal) ||
+      /^(.)\1+$/u.test(cleanedGoal)
+    ) {
+      setError(
+        "Please enter a clear course topic (at least 3 characters, e.g., 'IGNOU MCS-201' or 'Python for Beginners')."
+      );
+      return;
+    }
     setCreating(true);
     setError("");
     try {
@@ -87,7 +97,7 @@ function CoursesInner() {
         method: "POST",
         headers: { "Content-Type": "application/json" },
         body: JSON.stringify({
-          goal: goal.trim(),
+          goal: cleanedGoal,
           subject: subject.trim(),
           level,
           language,

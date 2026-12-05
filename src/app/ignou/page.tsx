@@ -697,17 +697,49 @@ export default function IgnouWarRoomPage() {
 
       {/* SEO Deep-Dive Paper-Code Study Guides */}
       <section className="rounded-2xl border border-white/10 bg-slate-900/60 p-5 space-y-3">
-        <h2 className="text-sm font-extrabold text-white">
-          Dedicated IGNOU Paper-Code Revision Guides &amp; Solved Notes
-        </h2>
+        <div className="flex flex-wrap items-center justify-between gap-2">
+          <h2 className="text-sm font-extrabold text-white">
+            Dedicated IGNOU Paper-Code Revision Guides &amp; Solved Notes (31 Live Hubs)
+          </h2>
+          <Link
+            href="/explore"
+            className="text-xs font-semibold text-cyan-300 hover:text-cyan-200"
+          >
+            View all 65+ Global Hubs →
+          </Link>
+        </div>
         <div className="flex flex-wrap gap-2">
           {[
-            { slug: "ignou-bevae-181-environmental-studies-important-questions-mcq", label: "BEVAE-181 MCQs & Notes" },
-            { slug: "ignou-meg-01-british-poetry-important-questions-notes", label: "MEG-01 British Poetry" },
-            { slug: "ignou-mcs-201-programming-c-python-solved-questions", label: "MCS-201 C & Python" },
-            { slug: "ignou-bcs-012-basic-mathematics-solved-numericals", label: "BCS-012 Basic Maths" },
+            { slug: "ignou-bevae-181-environmental-studies-important-questions-mcq", label: "BEVAE-181 MCQs" },
+            { slug: "ignou-begla-135-english-in-daily-life-important-questions-solved", label: "BEGLA-135 English" },
+            { slug: "ignou-begc-131-individual-and-society-important-questions-notes", label: "BEGC-131 Society" },
+            { slug: "ignou-begc-132-selections-from-indian-writing-important-questions", label: "BEGC-132 Indian Writing" },
+            { slug: "ignou-bhic-131-history-of-india-ancient-important-questions-notes", label: "BHIC-131 Ancient History" },
+            { slug: "ignou-bhic-132-history-of-india-300-1206-important-questions", label: "BHIC-132 300–1206 CE" },
+            { slug: "ignou-bpsc-131-introduction-to-political-theory-important-questions", label: "BPSC-131 Pol Theory" },
+            { slug: "ignou-bsoc-131-introduction-to-sociology-important-questions-notes", label: "BSOC-131 Sociology" },
             { slug: "ignou-bcoc-131-financial-accounting-solved-problems", label: "BCOC-131 Accounting" },
+            { slug: "ignou-bcoc-132-business-organisation-management-important-questions", label: "BCOC-132 Business Org" },
+            { slug: "ignou-bcoc-133-business-law-important-questions-notes", label: "BCOC-133 Business Law" },
+            { slug: "ignou-bcs-011-computer-basics-pc-software-important-questions", label: "BCS-011 Computer Basics" },
+            { slug: "ignou-bcs-012-basic-mathematics-solved-numericals", label: "BCS-012 Basic Maths" },
+            { slug: "ignou-bcs-040-statistical-techniques-solved-numericals-notes", label: "BCS-040 Statistics" },
+            { slug: "ignou-mcs-011-problem-solving-programming-c-solved-questions", label: "MCS-011 C Prog" },
+            { slug: "ignou-mcs-012-computer-organisation-assembly-language-solved", label: "MCS-012 8086 & COA" },
+            { slug: "ignou-mcs-201-programming-c-python-solved-questions", label: "MCS-201 C & Python" },
+            { slug: "ignou-mcs-208-data-structures-algorithms-solved-questions", label: "MCS-208 Data Structures" },
+            { slug: "ignou-mmpc-001-management-functions-organisational-processes-notes", label: "MMPC-001 MBA Mgmt" },
             { slug: "ignou-mmpc-004-accounting-for-managers-solved-numericals", label: "MMPC-004 MBA Accounting" },
+            { slug: "ignou-mmpc-005-quantitative-analysis-managerial-applications-solved", label: "MMPC-005 MBA Quant" },
+            { slug: "ignou-mmpc-014-financial-management-solved-numericals-notes", label: "MMPC-014 MBA Finance" },
+            { slug: "ignou-mco-01-organisation-theory-behaviour-important-questions", label: "MCO-01 Org Behaviour" },
+            { slug: "ignou-mco-05-accounting-managerial-decisions-solved-numericals", label: "MCO-05 M.Com Costing" },
+            { slug: "ignou-meg-01-british-poetry-important-questions-notes", label: "MEG-01 British Poetry" },
+            { slug: "ignou-meg-05-literary-criticism-theory-important-questions-notes", label: "MEG-05 Literary Theory" },
+            { slug: "ignou-mhi-01-ancient-medieval-societies-important-questions-notes", label: "MHI-01 MA History" },
+            { slug: "ignou-mps-001-political-theory-important-questions-notes", label: "MPS-001 MA Pol Science" },
+            { slug: "ignou-mso-001-sociological-theories-concepts-important-questions", label: "MSO-001 MA Sociology" },
+            { slug: "ignou-mpc-001-cognitive-psychology-learning-memory-notes", label: "MPC-001 MA Psychology" },
             { slug: "ignou-dece-01-child-care-important-questions-notes", label: "DECE-01 Child Care" },
             { slug: "youtube-lecture-to-notes-quiz-flashcards-ai-free", label: "YouTube Lecture → Notes" },
           ].map((g) => (
