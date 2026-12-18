@@ -8,6 +8,13 @@ export const metadata: Metadata = {
     "Terms and Conditions, Privacy Policy, Cancellation & Refund Policy, Digital Delivery Policy, and Contact Details for AshuTeacher EdTech platform.",
 };
 
+const SITE_URL = (
+  process.env.NEXT_PUBLIC_APP_URL?.trim() || "https://ashuteacher.vercel.app"
+).replace(/\/+$/, "");
+const SITE_HOST = SITE_URL.replace(/^https?:\/\//, "");
+const SUPPORT_EMAIL =
+  process.env.NEXT_PUBLIC_SUPPORT_EMAIL?.trim() || "sanzaya@msn.com";
+
 export default function LegalPoliciesPage() {
   return (
     <div className="mx-auto max-w-4xl px-4 py-8 sm:px-8 sm:py-12 space-y-10 text-slate-200">
@@ -21,10 +28,10 @@ export default function LegalPoliciesPage() {
         <p className="mt-2 text-sm text-slate-400">
           Category: Education &amp; E-Learning Digital Platform • Website:{" "}
           <a
-            href="https://ashuteacher.vercel.app"
+            href={SITE_URL}
             className="text-cyan-400 underline"
           >
-            https://ashuteacher.vercel.app
+            {SITE_URL}
           </a>
         </p>
         <div className="mt-4 flex flex-wrap gap-3 text-xs font-semibold">
@@ -49,7 +56,7 @@ export default function LegalPoliciesPage() {
       <section id="terms" className="space-y-3 rounded-2xl border border-white/10 bg-slate-900/60 p-6">
         <h2 className="text-xl font-bold text-white">1. Terms &amp; Conditions</h2>
         <p className="text-sm text-slate-300 leading-relaxed">
-          AshuTeacher operates an online educational learning studio (&ldquo;Education / E-Learning&rdquo;) offering interactive AI-assisted blackboard lessons, exam preparation practice quizzes, syllabus builders, and digital study flashcards. By creating an account or purchasing prepaid digital Study Credit packs (INR 99, INR 299, or INR 699), you agree to use the platform solely for lawful personal academic learning and study preparation.
+          AshuTeacher operates an online educational learning studio (&ldquo;Education / E-Learning&rdquo;) offering interactive AI-assisted blackboard lessons, exam preparation practice quizzes, syllabus builders, Master Guess Paper PDFs, and digital study flashcards. By creating an account or purchasing prepaid digital Study Credit packs (INR 29 / $0.99, INR 49 / $1.99, INR 199 / $5.99, or INR 499 / $14.99), you agree to use the platform solely for lawful personal academic learning and study preparation.
         </p>
         <p className="text-sm text-slate-300 leading-relaxed">
           Purchased Study Credits are credited directly to your registered AshuTeacher account, do not expire, and are non-transferable between accounts. If an automated lesson generation encounters a technical upstream error before output is delivered, our system automatically refunds the deducted credit back to your Study Wallet.
@@ -86,7 +93,7 @@ export default function LegalPoliciesPage() {
         <p className="text-sm text-slate-300 leading-relaxed">
           AshuTeacher provides <strong>100% digital educational software services</strong>. No physical goods are shipped. Upon successful payment verification via Razorpay or global checkout, your purchased Study Credits are delivered <strong>instantly (within seconds)</strong> to your online Study Wallet on{" "}
           <Link href="/pricing" className="text-cyan-400 underline">
-            ashuteacher.vercel.app/pricing
+            {SITE_HOST}/pricing
           </Link>
           .
         </p>
@@ -103,8 +110,8 @@ export default function LegalPoliciesPage() {
           </p>
           <p>
             <strong>Support Email:</strong>{" "}
-            <a href="mailto:sanzaya@msn.com" className="text-cyan-400 underline">
-              sanzaya@msn.com
+            <a href={`mailto:${SUPPORT_EMAIL}`} className="text-cyan-400 underline">
+              {SUPPORT_EMAIL}
             </a>
           </p>
           <p>

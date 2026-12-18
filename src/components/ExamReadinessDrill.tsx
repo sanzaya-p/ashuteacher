@@ -68,10 +68,13 @@ export function ExamReadinessDrill({
         ? { label: "Pass Track — Boost Weak Topics ⚡", color: "text-amber-300", border: "border-amber-400/40 bg-amber-500/15" }
         : { label: "Needs 1-Night Rescue Pack 🔥", color: "text-rose-300", border: "border-rose-400/40 bg-rose-500/15" };
 
+  const fallbackOrigin = (
+    process.env.NEXT_PUBLIC_APP_URL?.trim() || "https://ashuteacher.vercel.app"
+  ).replace(/\/+$/, "");
   const shareUrl =
     typeof window !== "undefined"
       ? `${window.location.origin}/explore/${exam.seoSlug}`
-      : `https://ashuteacher.vercel.app/explore/${exam.seoSlug}`;
+      : `${fallbackOrigin}/explore/${exam.seoSlug}`;
 
   const shareText = `🔥 ${exam.shareHook}: ${score}/${total} (${pct}% — ${band.label})! Can you beat my score before ${exam.examWindowLabel}? Free zero-login drill + AI Voice Blackboard in ${exam.languageLabel}: ${shareUrl}`;
 

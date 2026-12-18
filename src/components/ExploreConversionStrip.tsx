@@ -57,10 +57,13 @@ export function ExploreConversionStrip({
   )}&level=${encodeURIComponent(defaultLevel)}&autostart=1`;
 
   function handleShareWhatsApp() {
+    const fallbackOrigin = (
+      process.env.NEXT_PUBLIC_APP_URL?.trim() || "https://ashuteacher.vercel.app"
+    ).replace(/\/+$/, "");
     const url =
       typeof window !== "undefined"
         ? `${window.location.origin}/explore/${slug}`
-        : `https://ashuteacher.vercel.app/explore/${slug}`;
+        : `${fallbackOrigin}/explore/${slug}`;
     const msg = `🔥 Preparing for ${subjectLabel}? Check out this free AI Voice Blackboard + Complete Solved Guess Paper PDF in 100 languages (30 Free Credits, no card): ${url}`;
     window.open(
       `https://wa.me/?text=${encodeURIComponent(msg)}`,

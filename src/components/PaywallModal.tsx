@@ -78,10 +78,13 @@ export function PaywallModal() {
   }, []);
 
   function handleWhatsAppReferralUnlock() {
+    const fallbackOrigin = (
+      process.env.NEXT_PUBLIC_APP_URL?.trim() || "https://ashuteacher.vercel.app"
+    ).replace(/\/+$/, "");
     const base =
       typeof window !== "undefined"
         ? window.location.origin
-        : "https://ashuteacher.vercel.app";
+        : fallbackOrigin;
     const refUrl = userId ? `${base}/ignou?ref=${encodeURIComponent(userId)}` : `${base}/ignou`;
     const msg = `🔥 Preparing for exams? Try AshuTeacher AI Voice Blackboard — type any IGNOU/Board course code or upload past question papers for instant voice-explained solutions & printable Master Guess Paper PDFs in English, Hindi, Odia & 95 languages. Sign up free with my link so we BOTH get bonus credits (40 total free!): ${refUrl}`;
     window.open(
