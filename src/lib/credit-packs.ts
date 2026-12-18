@@ -11,6 +11,7 @@ export const CREDIT_COSTS = {
   SOLVE_PAPER: 4,
   COURSE: 4,
   PROGRAM: 4,
+  MASTER_PAPER: 35,
 } as const;
 
 export interface CreditPack {
@@ -48,9 +49,10 @@ export const WORLD_CURRENCIES: WorldCurrencyConfig[] = [
     symbol: "₹",
     flag: "🇮🇳",
     prices: {
-      starter: { display: "₹99", subunits: 9900 },
-      cram: { display: "₹299", subunits: 29900 },
-      scholar: { display: "₹699", subunits: 69900 },
+      night: { display: "₹29", subunits: 2900 },
+      starter: { display: "₹49", subunits: 4900 },
+      cram: { display: "₹199", subunits: 19900 },
+      scholar: { display: "₹499", subunits: 49900 },
     },
   },
   {
@@ -59,9 +61,10 @@ export const WORLD_CURRENCIES: WorldCurrencyConfig[] = [
     symbol: "$",
     flag: "🌎",
     prices: {
-      starter: { display: "$2.99", subunits: 299 },
-      cram: { display: "$7.99", subunits: 799 },
-      scholar: { display: "$19.99", subunits: 1999 },
+      night: { display: "$0.99", subunits: 99 },
+      starter: { display: "$1.99", subunits: 199 },
+      cram: { display: "$5.99", subunits: 599 },
+      scholar: { display: "$14.99", subunits: 1499 },
     },
   },
   {
@@ -463,10 +466,10 @@ export function getPackPriceForCurrency(
       };
     }
     if (cfg.code === "INR") {
-      return { currency: "INR", display: "₹49", subunits: 4900 };
+      return { currency: "INR", display: "₹29", subunits: 2900 };
     }
     if (cfg.code === "USD") {
-      return { currency: "USD", display: "$1.49", subunits: 149 };
+      return { currency: "USD", display: "$0.99", subunits: 99 };
     }
     const halfSubunits = Math.max(100, Math.round(cfg.prices.starter.subunits * 0.5));
     const displayVal = cfg.zeroDecimal
@@ -542,72 +545,73 @@ export function detectDefaultCurrencyCode(timeZone?: string): string {
 export const CREDIT_PACKS: CreditPack[] = [
   {
     id: "night",
-    name: "Exam Night Pass",
-    badge: "QUICK UPI",
-    credits: 20,
-    priceInr: 49,
-    amountPaise: 4900,
-    priceUsd: 1.49,
-    amountCents: 149,
-    tagline: "Solve 5 Full Past Papers, Grade 5 Answers, OR Print 10 Survival PDFs (cheaper than any ₹150 guess paper)",
+    name: "Exam Night Quick Pass",
+    badge: "₹29 UPI IMPULSE",
+    credits: 15,
+    priceInr: 29,
+    amountPaise: 2900,
+    priceUsd: 0.99,
+    amountCents: 99,
+    tagline: "Cheaper than 1 cup of chai — unlocks your 35-Credit Complete Master Guess Paper PDF + 5 lessons instantly!",
     features: [
-      "Solve 5 Full Past Exam Papers OR Grade 5 Handwritten Answers (/20)",
-      "Or Generate 10 Printable Survival PDFs / Voice Crash Lectures",
-      "+20 Study Credits — Never expire, zero subscription",
+      "Unlocks Complete All-Blocks Master Guess Paper PDF (with your 30 free cr)",
+      "Or Solve 3 Full Past Exam Papers + Grade 1 Handwritten Answer (/20)",
+      "+15 Study Credits — Never expire, zero subscription",
       "Instant Razorpay UPI (GPay / PhonePe / Paytm) in 2 seconds",
     ],
     gradient: "from-amber-400 to-orange-500",
   },
   {
     id: "starter",
-    name: "Starter Pack",
-    credits: 50,
-    priceInr: 99,
-    amountPaise: 9900,
-    priceUsd: 2.99,
-    amountCents: 299,
-    tagline: "Perfect for weekly homework & quick revision",
+    name: "Exam Week Pass",
+    badge: "MOST POPULAR",
+    credits: 35,
+    priceInr: 49,
+    amountPaise: 4900,
+    priceUsd: 1.99,
+    amountCents: 199,
+    tagline: "2.3× more credits for just ₹20 extra — covers an entire exam week (cheaper than 1 ₹150 guess paper!)",
     features: [
-      "50 Study Credits (Never expire)",
-      "Up to 25 Interactive Blackboard Lessons",
-      "Or 12 Full Exam Papers Solved Step-by-Step",
-      "Multilingual Voice Narration & PDF Export",
+      "1 Complete Master Guess Paper PDF (35 cr) OR 17 Full Voice Lessons",
+      "Or 8 Past Exam Papers Solved + AI Examiner (/20) Answer Grading",
+      "+35 Study Credits — Never expire, zero subscription",
+      "Instant Razorpay UPI + Multilingual Voice & Printable PDFs",
     ],
     gradient: "from-cyan-500 to-blue-600",
   },
   {
     id: "cram",
-    name: "Exam Cram Pack",
-    badge: "MOST POPULAR",
-    credits: 200,
-    priceInr: 299,
-    amountPaise: 29900,
-    priceUsd: 7.99,
-    amountCents: 799,
-    tagline: "Best for IGNOU TEE, board exams, JEE/NEET, AP & midterms",
+    name: "Semester Cram Pack",
+    badge: "25% BONUS",
+    credits: 180,
+    priceInr: 199,
+    amountPaise: 19900,
+    priceUsd: 5.99,
+    amountCents: 599,
+    tagline: "Best for full IGNOU TEE (5–8 papers), CBSE/ICSE Boards, JEE/NEET & University semesters",
     features: [
-      "200 Study Credits (25% bonus value)",
-      "Up to 100 Lessons or Quizzes",
-      "Up to 50 Scanned Exam Papers Solved",
-      "Full Course Syllabus Builder + 3D Flashcards",
+      "Up to 5 Complete Master Guess Paper PDFs + 45 Full Lessons",
+      "Or 45 Scanned Past Exam Papers Solved Step-by-Step",
+      "Full Course Syllabus Builder + 3D Active-Recall Flashcards",
+      "+180 Study Credits — Never expire across semesters",
     ],
     gradient: "from-violet-500 to-purple-600",
   },
   {
     id: "scholar",
-    name: "Scholar Semester Pack",
+    name: "Annual Scholar Pro",
     badge: "BEST VALUE",
-    credits: 600,
-    priceInr: 699,
-    amountPaise: 69900,
-    priceUsd: 19.99,
-    amountCents: 1999,
-    tagline: "Complete semester mastery for power learners",
+    credits: 550,
+    priceInr: 499,
+    amountPaise: 49900,
+    priceUsd: 14.99,
+    amountCents: 1499,
+    tagline: "Complete year-round degree & competitive exam mastery at ₹0.90/credit",
     features: [
-      "600 Study Credits (Lowest cost per credit)",
-      "Up to 300 Lessons or 150 Exam Papers",
+      "550 Study Credits (Lowest cost per credit — never expire)",
+      "Up to 15 Complete Master Guess Paper PDFs or 275 Full Lessons",
       "All 95 Indian & World Languages (+ Custom Dialects) + Voice Q&A",
-      "Priority Model Selection (Gemini 3 Flash)",
+      "Priority Model Selection (Gemini 3 Flash) + Viva Defense Studio",
     ],
     gradient: "from-emerald-500 to-teal-600",
   },

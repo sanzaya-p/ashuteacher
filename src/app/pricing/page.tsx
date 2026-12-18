@@ -542,6 +542,14 @@ export default function PricingPage() {
                 {CREDIT_COSTS.COURSE} Credits
               </span>
             </div>
+            <div className="flex justify-between py-2.5">
+              <span className="text-amber-200 font-semibold">
+                🔥 Complete Master Guess Paper PDF (All Blocks + 18 Solved Qs)
+              </span>
+              <span className="font-bold text-amber-300">
+                {CREDIT_COSTS.MASTER_PAPER} Credits
+              </span>
+            </div>
           </div>
           <p className="text-[11px] text-slate-400 pt-1">
             Voice narration, revisiting saved lessons, practicing existing quizzes, and exporting PDFs are 100% free! If an AI request ever fails, credits are refunded automatically.

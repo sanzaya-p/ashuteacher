@@ -290,14 +290,14 @@ export default function IgnouWarRoomPage() {
     const code = courseCode.trim().toUpperCase();
     const extra = topicFocus.trim();
     const label = code || extra || "IGNOU TEE";
-    const dossierTopic = `IGNOU ${label} Complete Exam-Night Survival Dossier: All-Blocks Top 15 Repeated TEE Questions, Full-Marks 10-20 Mark Model Answer Frameworks, Must-Memorize Formulas/Diagrams & Printable Last-Minute Revision Checklist${extra && code ? ` (Focus: ${extra})` : ""}`;
+    const dossierTopic = `IGNOU ${label} Complete Exam-Night Master Guess Paper PDF: All-Blocks Top 8 Long Answers (10-20 Marks) + Top 10 Short Notes/MCQs + Formula/Quote Memory Bank${extra && code ? ` (Focus: ${extra})` : ""}`;
     const params = new URLSearchParams({
       topic: dossierTopic,
       subject: code ? `IGNOU ${code}` : "IGNOU TEE",
-      mode: "cheatsheet",
+      mode: "master_paper",
       lang: language,
       level: "Advanced",
-      curriculum: "IGNOU Term-End Examination (TEE) — Printable Full-Marks Survival Dossier",
+      curriculum: "IGNOU Term-End Examination (TEE) — Printable Full-Marks Master Guess Paper Dossier",
       autostart: "1",
     });
     router.push(`/classroom?${params.toString()}`);
@@ -478,15 +478,15 @@ export default function IgnouWarRoomPage() {
               </button>
             </div>
 
-            {/* Complete Printable Exam-Night Survival Kit + Instant ₹49 UPI Unlock */}
+            {/* Complete Printable Exam-Night Survival Kit + Instant ₹29 UPI Unlock */}
             <div className="flex flex-col md:flex-row md:items-center justify-between gap-3 rounded-xl border border-amber-400/35 bg-gradient-to-r from-amber-500/10 via-slate-900/90 to-emerald-500/10 px-4 py-3">
               <div className="space-y-0.5">
                 <div className="flex items-center gap-2 text-xs font-extrabold text-amber-200">
                   <Printer className="h-3.5 w-3.5 text-amber-300" />
-                  <span>1-Click Printable Exam Survival Dossier (All Blocks + Top 15 Repeated TEE Qs)</span>
+                  <span>🔥 Complete Master Guess Paper PDF (All Blocks + Top 18 Repeated TEE Qs)</span>
                 </div>
                 <p className="text-[11px] text-slate-300">
-                  Better than ₹100 guess-paper PDFs — generates full-marks frameworks &amp; exportable PDF notes in your chosen language.
+                  Replaces ₹150 guess books — generates Top 8 Long Answers (10–20 Marks) + Top 10 Short Notes &amp; printable PDF (35 cr: unlock via <strong>₹29 UPI</strong> or share with 1 friend!).
                 </p>
               </div>
               <div className="flex flex-wrap items-center gap-2 shrink-0">
@@ -496,7 +496,7 @@ export default function IgnouWarRoomPage() {
                   className="inline-flex items-center justify-center gap-1.5 rounded-xl bg-emerald-400 px-3.5 py-2 text-xs font-extrabold text-slate-950 hover:bg-emerald-300 transition"
                 >
                   <Printer className="h-3.5 w-3.5" />
-                  <span>Generate Survival PDF</span>
+                  <span>Master Guess Paper PDF</span>
                 </button>
                 <button
                   type="button"
@@ -520,7 +520,7 @@ export default function IgnouWarRoomPage() {
                   className="inline-flex items-center justify-center gap-1.5 rounded-xl border border-amber-400/50 bg-amber-400/15 px-3.5 py-2 text-xs font-extrabold text-amber-200 hover:bg-amber-400/25 transition"
                 >
                   <Smartphone className="h-3.5 w-3.5" />
-                  <span>₹49 UPI Pass</span>
+                  <span>₹29 UPI Pass</span>
                 </button>
               </div>
             </div>
@@ -646,18 +646,18 @@ export default function IgnouWarRoomPage() {
           </div>
         </div>
 
-        {/* Exam Night Pass ₹49 Impulse UPI Conversion Card */}
+        {/* Exam Night Pass ₹29 Impulse UPI Conversion Card */}
         <div className="lg:col-span-5 rounded-3xl border border-amber-400/40 bg-gradient-to-br from-amber-500/15 via-slate-900 to-cyan-950/30 p-6 flex flex-col justify-between gap-4">
           <div className="space-y-2.5">
             <div className="inline-flex items-center gap-1.5 rounded-full bg-amber-400 px-3 py-0.5 text-[10px] font-extrabold text-slate-950 uppercase">
               <Zap className="h-3 w-3 fill-current" />
-              <span>Cheaper Than Any Printed IGNOU Guide Book</span>
+              <span>Cheaper Than 1 Cup of Chai • Zero Subscriptions</span>
             </div>
             <h2 className="text-xl font-extrabold text-white">
-              Start Free (30 Credits) • Exam Night UPI Pass ₹49
+              Start Free (30 Credits) • Quick UPI Pass ₹29 / ₹49
             </h2>
             <p className="text-xs text-slate-300 leading-relaxed">
-              Sign up in 10 seconds with <strong>30 Free Study Credits</strong> (no card required) — enough for 15 revision lectures or 7 solved TEE papers. Need more papers tonight? Unlock <strong>+20 Credits for just ₹49 via UPI</strong> (credits never expire, zero subscription).
+              Sign up in 10 seconds with <strong>30 Free Study Credits</strong> (no card required) — enough for 15 revision lectures or 7 solved TEE papers. Want the complete All-Blocks Master Guess Paper PDF tonight? Unlock <strong>+15 Credits for ₹29 UPI</strong> or <strong>+35 Credits for ₹49 UPI</strong> (never expires).
             </p>
             <div className="flex flex-wrap gap-3 pt-1 text-[11px] text-slate-300">
               <span className="inline-flex items-center gap-1">
@@ -689,7 +689,7 @@ export default function IgnouWarRoomPage() {
               className="inline-flex items-center justify-center gap-1.5 rounded-xl bg-amber-400 px-4 py-3 text-xs font-extrabold text-slate-950 shadow hover:bg-amber-300 transition"
             >
               <Smartphone className="h-3.5 w-3.5" />
-              <span>Pay ₹49 UPI Now</span>
+              <span>Pay ₹29 UPI Now</span>
             </button>
           </div>
         </div>
@@ -699,25 +699,30 @@ export default function IgnouWarRoomPage() {
       <section className="rounded-2xl border border-white/10 bg-slate-900/60 p-5 space-y-3">
         <div className="flex flex-wrap items-center justify-between gap-2">
           <h2 className="text-sm font-extrabold text-white">
-            Dedicated IGNOU Paper-Code Revision Guides &amp; Solved Notes (31 Live Hubs)
+            Dedicated IGNOU Paper-Code Revision Guides &amp; Solved Notes (51 Live Hubs)
           </h2>
           <Link
             href="/explore"
             className="text-xs font-semibold text-cyan-300 hover:text-cyan-200"
           >
-            View all 65+ Global Hubs →
+            View all 90+ Global &amp; Board Hubs →
           </Link>
         </div>
         <div className="flex flex-wrap gap-2">
           {[
             { slug: "ignou-bevae-181-environmental-studies-important-questions-mcq", label: "BEVAE-181 MCQs" },
+            { slug: "ignou-begae-182-english-communication-skills-important-questions", label: "BEGAE-182 English Comm" },
+            { slug: "ignou-bhdae-182-hindi-bhasha-sampreshan-important-questions", label: "BHDAE-182 Hindi AECC" },
             { slug: "ignou-begla-135-english-in-daily-life-important-questions-solved", label: "BEGLA-135 English" },
+            { slug: "ignou-begla-136-english-at-the-workplace-important-questions", label: "BEGLA-136 Workplace" },
             { slug: "ignou-begc-131-individual-and-society-important-questions-notes", label: "BEGC-131 Society" },
             { slug: "ignou-begc-132-selections-from-indian-writing-important-questions", label: "BEGC-132 Indian Writing" },
             { slug: "ignou-bhic-131-history-of-india-ancient-important-questions-notes", label: "BHIC-131 Ancient History" },
             { slug: "ignou-bhic-132-history-of-india-300-1206-important-questions", label: "BHIC-132 300–1206 CE" },
             { slug: "ignou-bpsc-131-introduction-to-political-theory-important-questions", label: "BPSC-131 Pol Theory" },
+            { slug: "ignou-bpsc-132-indian-government-politics-important-questions", label: "BPSC-132 Indian Govt" },
             { slug: "ignou-bsoc-131-introduction-to-sociology-important-questions-notes", label: "BSOC-131 Sociology" },
+            { slug: "ignou-bsoc-102-sociology-of-india-important-questions-notes", label: "BSOC-102 Sociology India" },
             { slug: "ignou-bcoc-131-financial-accounting-solved-problems", label: "BCOC-131 Accounting" },
             { slug: "ignou-bcoc-132-business-organisation-management-important-questions", label: "BCOC-132 Business Org" },
             { slug: "ignou-bcoc-133-business-law-important-questions-notes", label: "BCOC-133 Business Law" },
@@ -729,18 +734,33 @@ export default function IgnouWarRoomPage() {
             { slug: "ignou-mcs-201-programming-c-python-solved-questions", label: "MCS-201 C & Python" },
             { slug: "ignou-mcs-208-data-structures-algorithms-solved-questions", label: "MCS-208 Data Structures" },
             { slug: "ignou-mmpc-001-management-functions-organisational-processes-notes", label: "MMPC-001 MBA Mgmt" },
+            { slug: "ignou-mmpc-002-human-resource-management-important-questions", label: "MMPC-002 MBA HRM" },
+            { slug: "ignou-mmpc-003-business-environment-important-questions-notes", label: "MMPC-003 MBA Env" },
             { slug: "ignou-mmpc-004-accounting-for-managers-solved-numericals", label: "MMPC-004 MBA Accounting" },
             { slug: "ignou-mmpc-005-quantitative-analysis-managerial-applications-solved", label: "MMPC-005 MBA Quant" },
             { slug: "ignou-mmpc-014-financial-management-solved-numericals-notes", label: "MMPC-014 MBA Finance" },
             { slug: "ignou-mco-01-organisation-theory-behaviour-important-questions", label: "MCO-01 Org Behaviour" },
             { slug: "ignou-mco-05-accounting-managerial-decisions-solved-numericals", label: "MCO-05 M.Com Costing" },
             { slug: "ignou-meg-01-british-poetry-important-questions-notes", label: "MEG-01 British Poetry" },
+            { slug: "ignou-meg-02-british-drama-important-questions-rtc-notes", label: "MEG-02 British Drama" },
+            { slug: "ignou-meg-03-british-novel-important-questions-notes", label: "MEG-03 British Novel" },
+            { slug: "ignou-meg-04-aspects-of-language-important-questions-notes", label: "MEG-04 Language" },
             { slug: "ignou-meg-05-literary-criticism-theory-important-questions-notes", label: "MEG-05 Literary Theory" },
             { slug: "ignou-mhi-01-ancient-medieval-societies-important-questions-notes", label: "MHI-01 MA History" },
             { slug: "ignou-mps-001-political-theory-important-questions-notes", label: "MPS-001 MA Pol Science" },
             { slug: "ignou-mso-001-sociological-theories-concepts-important-questions", label: "MSO-001 MA Sociology" },
             { slug: "ignou-mpc-001-cognitive-psychology-learning-memory-notes", label: "MPC-001 MA Psychology" },
+            { slug: "ignou-mpc-006-statistics-in-psychology-solved-numericals", label: "MPC-006 Stats Psych" },
+            { slug: "ignou-bes-121-childhood-growing-up-important-questions-notes", label: "BES-121 B.Ed" },
+            { slug: "ignou-bes-122-contemporary-india-education-important-questions", label: "BES-122 B.Ed" },
+            { slug: "ignou-bes-123-learning-and-teaching-important-questions-notes", label: "BES-123 B.Ed" },
+            { slug: "ignou-bes-124-language-across-curriculum-important-questions", label: "BES-124 B.Ed" },
+            { slug: "ignou-bes-125-understanding-disciplines-subjects-important-questions", label: "BES-125 B.Ed" },
+            { slug: "ignou-bes-141-pedagogy-of-science-important-questions-notes", label: "BES-141 B.Ed Science" },
+            { slug: "ignou-bes-144-pedagogy-of-english-important-questions-notes", label: "BES-144 B.Ed English" },
             { slug: "ignou-dece-01-child-care-important-questions-notes", label: "DECE-01 Child Care" },
+            { slug: "ignou-dece-02-child-health-nutrition-important-questions-notes", label: "DECE-02 Nutrition" },
+            { slug: "ignou-blie-229-ict-in-libraries-important-questions-notes", label: "BLIE-229 BLIS ICT" },
             { slug: "youtube-lecture-to-notes-quiz-flashcards-ai-free", label: "YouTube Lecture → Notes" },
           ].map((g) => (
             <Link

@@ -245,6 +245,14 @@ ${languageDirective}`;
 3. **Fast Score-Booster Fixes (+5 to +8 Extra Marks)** — 4–5 concrete, high-impact improvements the student can apply immediately in the exam hall.
 4. **18/20 Topper Model Answer Rewrite** — Write out the complete, full-marks university/board-ready version of the exact same answer (with crisp subheadings, key formulas/quotes, and a quick diagram where helpful) so the student sees exactly what an A+ sheet looks like.${mathAndDiagramRules}`;
 
+    case "master_paper":
+      return `You are Chief Paper Setter & Senior Exam-Night Revision Architect${subjectCtx}. Build a **COMPLETE, PRINT-READY ALL-BLOCKS EXAM-NIGHT MASTER GUESS PAPER & SOLVED DOSSIER** that replaces an entire ₹150 printed guess book in one thorough document! Deliver massive, publication-grade exam value structured strictly as:
+1. **1-Night Exam Blueprint & High-Weightage Block Priority Table** — Clean Markdown table mapping every official Block/Unit to its expected exam weightage, question pattern (20-mark / 10-mark / 5-mark / MCQ), and exact 1-night revision order.
+2. **Top 8 Most Repeated Long-Answer Questions (10–20 Marks Each) — Full-Marks Model Solutions** — For EACH question, provide: the exact exam-style question, structured topper headings (Introduction, Core Analysis / Step-by-Step Derivation / Worked Numerical / Code, Key Thinkers / Laws / Case Citations, and Concluding Synthesis) written ready for the answer sheet. Include at least one crisp \`\`\`mermaid\`\`\` concept diagram or workflow where helpful.
+3. **Top 10 High-Frequency Short Notes / MCQs / Viva Questions — Crisp Full-Marks Answers** — Concise, high-scoring point-wise answers covering recurring definitions, distinctions (tables), and objective traps.
+4. **Last-Minute Memory Bank (Formulas, Dates, Case Laws, Quotes & Examiner Traps)** — A compact, bolded crib sheet the student can scan 15 minutes before entering the exam hall.
+5. **Examiner Scoring Hacks (+15% Extra Marks)** — Exact word-limit pacing, diagram placement, and underline strategy to score First Class / Distinction even on 1-night prep.${mathAndDiagramRules}`;
+
     case "lesson":
     default:
       if (params.socraticMode) {

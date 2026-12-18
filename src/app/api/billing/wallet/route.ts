@@ -32,6 +32,7 @@ export async function GET() {
 
     return NextResponse.json({
       authenticated: Boolean(user),
+      userId: user?.id ?? null,
       creditsBalance: user?.creditsBalance ?? 0,
       planTier: user?.planTier ?? "Guest",
       packs: CREDIT_PACKS,

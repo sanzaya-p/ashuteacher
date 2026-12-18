@@ -11,7 +11,6 @@ import { CREDIT_COSTS, refundCredits, spendCredits } from "@/lib/credits";
 import { handleApiError } from "@/lib/api-error";
 import { countAllTopicsInSubjects } from "@/app/api/academy/[id]/route";
 import { findShowcaseLecture } from "@/lib/showcase-lectures";
-import { isSeoFeaturedChapter } from "@/lib/seo-pages";
 import { isLikelyBotUserAgent } from "@/lib/bot-filter";
 
 function normalizeKeyPart(val: unknown): string {
@@ -170,15 +169,18 @@ export async function POST(req: NextRequest) {
     const effectiveTitle = (topic || "Untitled Session").slice(0, 140);
     const model = resolveModelName(requestedModel || user?.preferredModel);
     const cost =
-      mode === "solve" || mode === "evaluate"
-        ? CREDIT_COSTS.SOLVE_PAPER
-        : CREDIT_COSTS.LESSON;
+      mode === "master_paper"
+        ? CREDIT_COSTS.MASTER_PAPER
+        : mode === "solve" || mode === "evaluate"
+          ? CREDIT_COSTS.SOLVE_PAPER
+          : CREDIT_COSTS.LESSON;
 
     const isCacheable = Boolean(
       !attachment?.base64Data &&
         !String(sourceContent || "").trim() &&
         mode !== "solve" &&
         mode !== "evaluate" &&
+        mode !== "master_paper" &&
         effectiveTitle.trim().length >= 3 &&
         req.headers.get("x-no-cache") !== "1"
     );
@@ -207,25 +209,33 @@ export async function POST(req: NextRequest) {
       cachedEntry && cachedEntry.content && cachedEntry.content.trim().length >= 100
     );
 
-    // Instant Guest Preview for cold external visitors (Showcase + LessonCache + 1st-Click SEO Featured Chapters)
-    // Strictly block automated bots/crawlers from triggering uncached AI generation
+    // Instant Guest Preview for cold external visitors (Homepage Showcase + 1 Free Taste Lecture)
+    // Strictly block automated bots/crawlers & premium Master Guess Paper PDFs from unauthenticated abuse
     const isBotRequest = isLikelyBotUserAgent(req.headers.get("user-agent"));
+    const guestTrialUnused =
+      req.cookies.get("ashu_guest_trial_used")?.value !== "1";
     const isGuestFirstClickAllowed =
       !user &&
       !isBotRequest &&
+      mode !== "master_paper" &&
       isCacheable &&
-      (isSeoFeaturedChapter(effectiveTitle) ||
-        req.cookies.get("ashu_guest_trial_used")?.value !== "1");
+      guestTrialUnused;
 
     if (!user) {
+      if (mode === "master_paper") {
+        throw new Error(
+          "AUTH_REQUIRED: Sign in free in 10 seconds to claim 30 Free Credits and generate your Complete Master Guess Paper PDF!"
+        );
+      }
       const showcase = isCacheable
         ? findShowcaseLecture(effectiveTitle, language)
         : null;
       const guestPreviewText =
-        showcase?.content || (isCacheHit ? cachedEntry?.content : "");
+        showcase?.content ||
+        (isCacheHit && guestTrialUnused ? cachedEntry?.content : "");
 
       if (guestPreviewText) {
-        if (cachedEntry) {
+        if (cachedEntry && !showcase) {
           await prisma.lessonCache
             .update({
               where: { id: cachedEntry.id },
@@ -242,14 +252,18 @@ export async function POST(req: NextRequest) {
           },
         });
 
-        return new Response(guestStream, {
-          headers: {
-            "Content-Type": "text/plain; charset=utf-8",
-            "Cache-Control": "no-cache, no-transform",
-            "X-Guest-Preview": "1",
-            "X-Cache": "HIT",
-          },
-        });
+        const guestHeaders: Record<string, string> = {
+          "Content-Type": "text/plain; charset=utf-8",
+          "Cache-Control": "no-cache, no-transform",
+          "X-Guest-Preview": "1",
+          "X-Cache": "HIT",
+        };
+        if (!showcase) {
+          guestHeaders["Set-Cookie"] =
+            "ashu_guest_trial_used=1; Path=/; Max-Age=2592000; SameSite=Lax";
+        }
+
+        return new Response(guestStream, { headers: guestHeaders });
       }
 
       if (!isGuestFirstClickAllowed) {
@@ -272,11 +286,13 @@ export async function POST(req: NextRequest) {
         userId: user.id,
         cost,
         description: `${
-          mode === "solve"
-            ? "Solved Paper"
-            : mode === "evaluate"
-              ? "AI Examiner Grading"
-              : "Lesson"
+          mode === "master_paper"
+            ? "Master Guess Paper PDF"
+            : mode === "solve"
+              ? "Solved Paper"
+              : mode === "evaluate"
+                ? "AI Examiner Grading"
+                : "Lesson"
         }: ${effectiveTitle}`,
         metadata: { mode, model, cached: isCacheHit },
       });

@@ -10,6 +10,7 @@ import {
   Smartphone,
   Loader2,
   ShieldCheck,
+  Share2,
 } from "lucide-react";
 import {
   notifyWalletUpdated,
@@ -43,6 +44,8 @@ export function PaywallModal() {
     text: string;
   } | null>(null);
   const [razorpayReady, setRazorpayReady] = useState(false);
+  const [userId, setUserId] = useState<string | null>(null);
+  const [creditsBalance, setCreditsBalance] = useState<number | null>(null);
 
   useEffect(() => {
     return subscribePaywall(() => {
@@ -54,10 +57,28 @@ export function PaywallModal() {
           if (w?.gateways?.razorpayEnabled) {
             setRazorpayReady(true);
           }
+          if (w?.userId) setUserId(w.userId);
+          if (typeof w?.creditsBalance === "number") {
+            setCreditsBalance(w.creditsBalance);
+          }
         })
         .catch(() => null);
     });
   }, []);
+
+  function handleWhatsAppReferralUnlock() {
+    const base =
+      typeof window !== "undefined"
+        ? window.location.origin
+        : "https://ashuteacher.vercel.app";
+    const refUrl = userId ? `${base}/ignou?ref=${encodeURIComponent(userId)}` : `${base}/ignou`;
+    const msg = `🔥 Preparing for exams? Try AshuTeacher AI Voice Blackboard — type any IGNOU/Board course code or upload past question papers for instant voice-explained solutions & printable Master Guess Paper PDFs in English, Hindi, Odia & 95 languages. Sign up free with my link so we BOTH get bonus credits (40 total free!): ${refUrl}`;
+    window.open(
+      `https://wa.me/?text=${encodeURIComponent(msg)}`,
+      "_blank",
+      "noopener,noreferrer"
+    );
+  }
 
   if (!open) return null;
 
@@ -149,10 +170,15 @@ export function PaywallModal() {
           </div>
           <div>
             <h2 className="text-xl sm:text-2xl font-extrabold text-white">
-              Unlock More Study Credits Instantly
+              Unlock Your Complete Exam Pack Instantly
             </h2>
             <p className="text-xs sm:text-sm text-slate-400">
-              One-time UPI/Card packs from ₹49 — zero subscriptions &amp; credits never expire.
+              One-time UPI/Card packs from <strong className="text-amber-300">₹29</strong> — zero subscriptions &amp; credits never expire.
+              {creditsBalance !== null && (
+                <span className="ml-2 inline-flex items-center rounded-full bg-white/10 px-2 py-0.5 text-[11px] font-bold text-cyan-200">
+                  Your Balance: {creditsBalance} cr
+                </span>
+              )}
             </p>
           </div>
         </div>
@@ -257,6 +283,26 @@ export function PaywallModal() {
               </div>
             );
           })}
+        </div>
+
+        {/* Viral Zero-Cash Alternative: Share on WhatsApp to Unlock +10 Free Credits */}
+        <div className="mb-4 flex flex-col sm:flex-row sm:items-center justify-between gap-3 rounded-2xl border border-emerald-400/35 bg-gradient-to-r from-emerald-500/15 via-slate-950/80 to-cyan-500/10 px-4 py-3">
+          <div className="space-y-0.5">
+            <div className="text-xs font-extrabold text-emerald-300">
+              🎁 Short on cash? Unlock +10 Free Credits on WhatsApp!
+            </div>
+            <p className="text-[11px] text-slate-300 leading-snug">
+              Share your personal link in your class group — when <strong>1 classmate</strong> signs up free, you <strong>BOTH get +10 Credits</strong> automatically (enough to unlock a 35-Credit Master Guess Paper PDF free!).
+            </p>
+          </div>
+          <button
+            type="button"
+            onClick={handleWhatsAppReferralUnlock}
+            className="shrink-0 inline-flex items-center justify-center gap-1.5 rounded-xl bg-emerald-500 px-4 py-2 text-xs font-extrabold text-slate-950 hover:bg-emerald-400 transition"
+          >
+            <Share2 className="h-3.5 w-3.5" />
+            <span>Share on WhatsApp (+10 cr)</span>
+          </button>
         </div>
 
         <div className="flex flex-wrap items-center justify-between gap-3 border-t border-white/10 pt-4">

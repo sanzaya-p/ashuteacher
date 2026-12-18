@@ -50,6 +50,8 @@ import {
   Compass,
   Radio,
   Trash2,
+  Zap,
+  Smartphone,
 } from "lucide-react";
 import {
   AI_TTS_VOICES,
@@ -59,7 +61,12 @@ import {
   parseLanguageAndScript,
 } from "@/lib/constants";
 import { markdownToSpeechSegments } from "@/lib/speech";
-import { apiFetch, getStoredModel, promptAuthModal } from "@/lib/client-api";
+import {
+  apiFetch,
+  getStoredModel,
+  promptAuthModal,
+  promptPaywallModal,
+} from "@/lib/client-api";
 import { MarkdownRenderer } from "@/components/MarkdownRenderer";
 import { LanguageSelector } from "@/components/LanguageSelector";
 
@@ -1947,6 +1954,7 @@ function ClassroomInner() {
               {TEACHING_MODES.map((m) => {
                 const active = mode === m.id;
                 const isExaminer = m.id === "evaluate";
+                const isMasterPaper = m.id === "master_paper";
                 const Icon =
                   m.id === "story"
                     ? BookOpen
@@ -1956,7 +1964,9 @@ function ClassroomInner() {
                         ? ListChecks
                         : m.id === "evaluate"
                           ? ClipboardCheck
-                          : Sparkles;
+                          : m.id === "master_paper"
+                            ? Zap
+                            : Sparkles;
                 return (
                   <button
                     key={m.id}
@@ -1967,27 +1977,35 @@ function ClassroomInner() {
                       }
                     }}
                     className={`flex items-center justify-between gap-2 rounded-xl border p-2.5 text-left text-xs font-semibold transition ${
-                      isExaminer ? "col-span-2" : ""
+                      isExaminer || isMasterPaper ? "col-span-2" : ""
                     } ${
                       active
-                        ? isExaminer
-                          ? "border-rose-400 bg-rose-500/20 text-white shadow-sm"
-                          : "border-cyan-400 bg-cyan-500/15 text-white shadow-sm"
-                        : isExaminer
-                          ? "border-rose-400/30 bg-rose-500/10 text-rose-100 hover:border-rose-400/60"
-                          : "border-white/10 bg-slate-950/50 text-slate-400 hover:border-white/20 hover:text-slate-200"
+                        ? isMasterPaper
+                          ? "border-amber-400 bg-amber-500/20 text-white shadow-sm"
+                          : isExaminer
+                            ? "border-rose-400 bg-rose-500/20 text-white shadow-sm"
+                            : "border-cyan-400 bg-cyan-500/15 text-white shadow-sm"
+                        : isMasterPaper
+                          ? "border-amber-400/35 bg-amber-500/10 text-amber-100 hover:border-amber-400/60"
+                          : isExaminer
+                            ? "border-rose-400/30 bg-rose-500/10 text-rose-100 hover:border-rose-400/60"
+                            : "border-white/10 bg-slate-950/50 text-slate-400 hover:border-white/20 hover:text-slate-200"
                     }`}
                   >
                     <span className="flex items-center gap-2 min-w-0">
                       <Icon
                         className={`h-4 w-4 shrink-0 ${
                           active
-                            ? isExaminer
-                              ? "text-rose-300"
-                              : "text-cyan-400"
-                            : isExaminer
-                              ? "text-rose-400"
-                              : "text-slate-500"
+                            ? isMasterPaper
+                              ? "text-amber-300"
+                              : isExaminer
+                                ? "text-rose-300"
+                                : "text-cyan-400"
+                            : isMasterPaper
+                              ? "text-amber-400"
+                              : isExaminer
+                                ? "text-rose-400"
+                                : "text-slate-500"
                         }`}
                       />
                       <span className="truncate">{m.shortLabel}</span>
@@ -1997,6 +2015,11 @@ function ClassroomInner() {
                         AI Examiner
                       </span>
                     )}
+                    {isMasterPaper && (
+                      <span className="shrink-0 rounded-full bg-amber-400 px-1.5 py-0.5 text-[9px] font-extrabold text-slate-950 uppercase">
+                        PRO • 35 cr
+                      </span>
+                    )}
                   </button>
                 );
               })}
@@ -2004,6 +2027,11 @@ function ClassroomInner() {
             {mode === "evaluate" && (
               <p className="rounded-xl border border-rose-400/25 bg-rose-500/10 px-3 py-2 text-[11px] text-rose-100 leading-relaxed">
                 Snap &amp; upload a photo/PDF of your handwritten answer (or paste your draft) — AshuTeacher grades it strictly out of <strong>20 marks</strong>, shows missing rubric points &amp; writes an <strong>18/20 topper rewrite</strong>.
+              </p>
+            )}
+            {mode === "master_paper" && (
+              <p className="rounded-xl border border-amber-400/30 bg-amber-500/10 px-3 py-2 text-[11px] text-amber-100 leading-relaxed">
+                Builds a complete, print-ready <strong>All-Blocks Master Guess Paper PDF</strong>: Top 8 Long Answers (10–20 Marks) + Top 10 Short Notes/MCQs + Memory Bank (35 cr — unlock instantly via <strong>₹29 UPI</strong> or share with 1 classmate!).
               </p>
             )}
           </div>
@@ -2069,19 +2097,21 @@ function ClassroomInner() {
                 className="flex w-full items-center justify-center gap-2 rounded-xl bg-gradient-to-r from-cyan-500 to-blue-600 py-3.5 px-4 text-sm font-bold text-white shadow-lg shadow-cyan-500/25 hover:brightness-110 transition"
               >
                 <Play className="h-4 w-4 fill-current" />
-                {mode === "evaluate"
-                  ? "Grade My Answer Like an Examiner"
-                  : socraticMode
-                    ? mode === "solve"
-                      ? "Coach Me Step-by-Step (Hints)"
-                      : "Start Socratic Guided Lesson"
-                    : mode === "solve"
-                      ? "Solve Paper Step-by-Step"
-                      : mode === "story"
-                        ? "Tell Educational Story"
-                        : mode === "cheatsheet"
-                          ? "Build Formula Cheat Sheet"
-                          : "Start Interactive Lesson"}
+                {mode === "master_paper"
+                  ? "Generate Master Guess Paper PDF (35 cr)"
+                  : mode === "evaluate"
+                    ? "Grade My Answer Like an Examiner"
+                    : socraticMode
+                      ? mode === "solve"
+                        ? "Coach Me Step-by-Step (Hints)"
+                        : "Start Socratic Guided Lesson"
+                      : mode === "solve"
+                        ? "Solve Paper Step-by-Step"
+                        : mode === "story"
+                          ? "Tell Educational Story"
+                          : mode === "cheatsheet"
+                            ? "Build Formula Cheat Sheet"
+                            : "Start Interactive Lesson"}
               </button>
             )}
           </div>
@@ -2597,6 +2627,49 @@ function ClassroomInner() {
                   <div className="mt-4 inline-flex items-center gap-2 rounded-full bg-cyan-500/15 px-3 py-1 text-xs font-sans text-cyan-300">
                     <Loader2 className="h-3.5 w-3.5 animate-spin" />
                     Writing on blackboard...
+                  </div>
+                )}
+
+                {!isGuestPreview && boardMarkdown && !isGenerating && mode !== "master_paper" && (
+                  <div className="mt-8 rounded-2xl border border-amber-400/35 bg-gradient-to-br from-amber-500/15 via-slate-900/95 to-cyan-950/30 p-5 font-sans text-left shadow-xl print:hidden">
+                    <div className="flex flex-col sm:flex-row sm:items-center justify-between gap-4">
+                      <div className="space-y-1">
+                        <div className="inline-flex items-center gap-1.5 rounded-full bg-amber-400 px-2.5 py-0.5 text-[10px] font-extrabold text-slate-950 uppercase">
+                          <Zap className="h-3 w-3 fill-current" />
+                          <span>Exam Tomorrow? Upgrade This Topic</span>
+                        </div>
+                        <h3 className="text-base sm:text-lg font-extrabold text-white">
+                          Generate the Complete Master Guess Paper PDF for{" "}
+                          {subject.trim() || lessonTitle || topic || "This Course"}
+                        </h3>
+                        <p className="text-xs text-slate-300 max-w-xl">
+                          Get Top 8 Long Answers (10–20 Marks) + Top 10 Short Notes/MCQs + Last-Minute Formula/Quote Memory Bank in one printable PDF — unlock instantly with <strong className="text-amber-300">₹29 UPI</strong> or share with 1 classmate for +10 free credits.
+                        </p>
+                      </div>
+                      <div className="flex flex-wrap items-center gap-2 shrink-0">
+                        <button
+                          type="button"
+                          onClick={() =>
+                            startTeaching(
+                              "master_paper",
+                              `${subject.trim() || lessonTitle || topic || "Complete Course"} — Complete All-Blocks Master Guess Paper & Top 18 Solved Expected Questions`
+                            )
+                          }
+                          className="inline-flex items-center gap-1.5 rounded-xl bg-gradient-to-r from-amber-400 to-orange-500 px-4 py-2.5 text-xs font-extrabold text-slate-950 shadow-lg hover:brightness-110 transition"
+                        >
+                          <Zap className="h-3.5 w-3.5 fill-current" />
+                          <span>Master Guess Paper PDF</span>
+                        </button>
+                        <button
+                          type="button"
+                          onClick={promptPaywallModal}
+                          className="inline-flex items-center gap-1.5 rounded-xl border border-amber-400/40 bg-amber-500/15 px-3.5 py-2.5 text-xs font-extrabold text-amber-200 hover:bg-amber-500/25 transition"
+                        >
+                          <Smartphone className="h-3.5 w-3.5" />
+                          <span>₹29 UPI Top-Up</span>
+                        </button>
+                      </div>
+                    </div>
                   </div>
                 )}
 

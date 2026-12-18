@@ -15,6 +15,7 @@ import {
   SEO_LANDING_PAGES,
   getSeoLandingPageBySlug,
 } from "@/lib/seo-pages";
+import { ExploreConversionStrip } from "@/components/ExploreConversionStrip";
 
 export function generateStaticParams() {
   return SEO_LANDING_PAGES.map((p) => ({ slug: p.slug }));
@@ -194,6 +195,14 @@ export default async function ExploreLandingPage({
           </Link>
         </div>
       </header>
+
+      {/* High-Intent Exam-Night Master Guess Paper PDF & ₹29 UPI Conversion Strip */}
+      <ExploreConversionStrip
+        subjectLabel={page.subjectLabel}
+        defaultLanguage={page.defaultLanguage}
+        defaultLevel={page.defaultLevel}
+        slug={page.slug}
+      />
 
       {/* Featured Interactive Chapters */}
       <section className="space-y-4">

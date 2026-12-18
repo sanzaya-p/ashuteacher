@@ -383,6 +383,13 @@ export const TEACHING_MODES = [
     description: "Upload a photo of your handwritten answer for strict examiner marking & topper rewrite",
     gradient: "from-rose-500 to-pink-600",
   },
+  {
+    id: "master_paper",
+    label: "Complete Master Guess Paper PDF",
+    shortLabel: "Master Guess Paper PDF",
+    description: "All-Blocks Exam-Night Dossier: Top 15–20 Repeated Questions, Full-Marks Solved Answers, Diagrams & Printable PDF (35 cr)",
+    gradient: "from-amber-400 to-orange-600",
+  },
 ] as const;
 
 export const GEMINI_MODELS = [

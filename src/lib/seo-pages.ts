@@ -1945,6 +1945,706 @@ export const SEO_LANDING_PAGES: SeoLandingPage[] = [
       { q: "How is IGNOU MPC-001 paper structured?", a: "MPC-001 is a 50-mark paper (2 hours) split into 10-mark long answers, 6-mark medium answers, and 3-mark short notes. AshuTeacher formats answers to match exact IGNOU word limits." },
     ],
   },
+  {
+    slug: "ignou-bes-121-childhood-growing-up-important-questions-notes",
+    category: "IGNOU & Distance Learning",
+    title: "IGNOU B.Ed BES-121 Childhood and Growing Up Important Questions & Solved TEE Notes",
+    metaDescription:
+      "Crack IGNOU B.Ed BES-121 Childhood & Growing Up! Piaget, Vygotsky, Erikson, Kohlberg, adolescence challenges, socialization & inclusive childhood TEE answers in English, Hindi & Odia.",
+    heroBadge: "IGNOU B.Ed • BES-121 Core",
+    h1: "IGNOU B.Ed BES-121 Childhood & Growing Up: Important Questions & Notes",
+    subtitle:
+      "Master child development theories (Piaget, Vygotsky, Erikson, Kohlberg, Bronfenbrenner), growth vs development, and adolescent psychology in crisp B.Ed exam formats.",
+    defaultLanguage: "en-IN",
+    defaultLevel: "Advanced",
+    subjectLabel: "IGNOU BES-121",
+    featuredChapters: [
+      { title: "BES-121 Block 1: Concept of Childhood, Socialization Agencies & Growth vs Development", summary: "Heredity vs environment, cultural diversity of childhood, and developmental milestones." },
+      { title: "BES-121 Block 2: Cognitive, Moral & Psychosocial Theories (Piaget, Vygotsky, Kohlberg, Erikson)", summary: "ZPD, scaffolding, stages of cognitive & moral development with classroom implications." },
+      { title: "BES-121 Block 3 & 4: Growing Up in Adolescence — Identity Crisis, Peer Influence & Guidance", summary: "Adolescent stress, gender stereotypes, media impact, and teacher counseling role." },
+    ],
+    highlights: [
+      "Tailored for IGNOU B.Ed 500-word analytical & classroom-implication answers",
+      "Study seamlessly in Odia (ଓଡ଼ିଆ), Hindi (हिन्दी), Hinglish, or English",
+      "Generate a Complete BES-121 Master Guess Paper PDF with Top 18 Solved Qs",
+      "30 Free Study Credits on sign-in — no credit card required",
+    ],
+    faqs: [
+      { q: "What are the most repeated questions in IGNOU B.Ed BES-121?", a: "Piaget vs Vygotsky cognitive theories, Erikson's psychosocial stages, Kohlberg's moral development, socialization agencies, and adolescent identity & teacher's role." },
+    ],
+  },
+  {
+    slug: "ignou-bes-122-contemporary-india-education-important-questions",
+    category: "IGNOU & Distance Learning",
+    title: "IGNOU B.Ed BES-122 Contemporary India and Education Important Questions & Notes",
+    metaDescription:
+      "Master IGNOU B.Ed BES-122 Contemporary India & Education! NEP 2020, NCF 2005, Kothari Commission, RTE Act 2009, Constitutional Provisions, Gandhi, Tagore & Vivekananda notes.",
+    heroBadge: "IGNOU B.Ed • BES-122 Core",
+    h1: "IGNOU B.Ed BES-122 Contemporary India & Education: Commissions, NEP & Notes",
+    subtitle:
+      "Revise Indian constitutional articles on education, Kothari Commission, NPE 1986, RTE 2009, NEP 2020, and educational philosophies of Gandhi, Tagore, Dewey & Krishnamurti fast.",
+    defaultLanguage: "en-IN",
+    defaultLevel: "Advanced",
+    subjectLabel: "IGNOU BES-122",
+    featuredChapters: [
+      { title: "BES-122 Block 1: Constitutional Values, RTE Act 2009, Equality, Social Justice & Marginalized Groups", summary: "Articles 21A, 29, 30, 45, 46, gender equity, and universalization of elementary education." },
+      { title: "BES-122 Block 2: Educational Thinkers — Gandhi (Nai Talim), Tagore, Vivekananda, Dewey & Paulo Freire", summary: "Comparative thinker table for guaranteed 12-mark and 20-mark B.Ed essays." },
+      { title: "BES-122 Block 3 & 4: Education Commissions (Radhakrishnan, Mudaliar, Kothari), NCF 2005 & NEP 2020", summary: "Chronological recommendations, SSA/RMSA, privatization debates, and teacher autonomy." },
+    ],
+    highlights: [
+      "Ready-to-write tables comparing commissions, policies & educational philosophers",
+      "Voice narration in Odia, Hindi, English, and 95+ languages",
+      "1-Click Printable BES-122 Master Guess Paper PDF + AI Answer Grader (/20)",
+      "30 Free Study Credits on sign-in, no card needed",
+    ],
+    faqs: [
+      { q: "Is NEP 2020 and RTE 2009 important for IGNOU BES-122?", a: "Yes — Constitutional articles, RTE 2009, Kothari Commission, NCF 2005, NEP 2020, and Indian thinkers (Gandhi/Tagore) appear almost every TEE session." },
+    ],
+  },
+  {
+    slug: "ignou-bes-123-learning-and-teaching-important-questions-notes",
+    category: "IGNOU & Distance Learning",
+    title: "IGNOU B.Ed BES-123 Learning and Teaching Important Questions & Solved TEE Notes",
+    metaDescription:
+      "Score 70+ in IGNOU B.Ed BES-123 Learning & Teaching! Behaviourism (Skinner, Pavlov), Constructivism (Piaget, Vygotsky), Motivation, Transfer of Learning, Micro-Teaching & ICT notes.",
+    heroBadge: "IGNOU B.Ed • BES-123 Core",
+    h1: "IGNOU B.Ed BES-123 Learning & Teaching: Theories, Pedagogy & TEE Notes",
+    subtitle:
+      "Master learning theories, constructive classroom strategies, intrinsic vs extrinsic motivation, phases of teaching, reflective teaching, and ICT integration in one focused revision session.",
+    defaultLanguage: "en-IN",
+    defaultLevel: "Advanced",
+    subjectLabel: "IGNOU BES-123",
+    featuredChapters: [
+      { title: "BES-123 Block 1 & 2: Learning Theories — Behaviourism (Thorndike, Pavlov, Skinner), Cognitivism & Constructivism", summary: "Classroom applications, 5E instructional model, Bruner's discovery learning & Ausubel." },
+      { title: "BES-123 Block 3: Learner Diversity, Motivation, Learning Styles, Memory & Transfer of Learning", summary: "Maslow's hierarchy, Gardner's multiple intelligences, and inclusive classroom tactics." },
+      { title: "BES-123 Block 4: Teaching as a Profession — Phases/Levels of Teaching, Micro-Teaching & ICT Tools", summary: "Memory/Understanding/Reflective levels, Flanders interaction, and teacher as researcher." },
+    ],
+    highlights: [
+      "Clear theory-to-classroom-practice examples that IGNOU B.Ed examiners reward",
+      "Switch instantly between English, Odia, Hindi, and Hinglish narration",
+      "Complete BES-123 Master Guess Paper PDF + Mock Quiz ready in 1 click",
+      "30 Free Study Credits on sign-in, no card required",
+    ],
+    faqs: [
+      { q: "What are the highest-scoring topics in IGNOU BES-123?", a: "Constructivist classroom (5E model), Skinner vs Piaget vs Vygotsky, Levels & Phases of Teaching, Motivation strategies, and Role of Teacher as a Reflective Practitioner." },
+    ],
+  },
+  {
+    slug: "ignou-bes-124-language-across-curriculum-important-questions",
+    category: "IGNOU & Distance Learning",
+    title: "IGNOU B.Ed BES-124 Language Across the Curriculum Important Questions & Notes",
+    metaDescription:
+      "Pass IGNOU B.Ed BES-124 Language Across the Curriculum fast! Multilingualism, Three-Language Formula, LSRW skills, reading comprehension strategies, discourse & home vs school language.",
+    heroBadge: "IGNOU B.Ed • BES-124 Core",
+    h1: "IGNOU B.Ed BES-124 Language Across the Curriculum: Important Questions & Notes",
+    subtitle:
+      "Revise multilingualism as a classroom resource, home language vs school language, LSRW skills, schema theory of reading, and writing-to-learn across science/social science classrooms.",
+    defaultLanguage: "en-IN",
+    defaultLevel: "Advanced",
+    subjectLabel: "IGNOU BES-124",
+    featuredChapters: [
+      { title: "BES-124 Block 1: Nature of Language, Multilingualism in India & Three-Language Formula", summary: "Home language vs standard language, deficit theory critique, and dialect respect." },
+      { title: "BES-124 Block 2: Classroom Discourse, Questioning Techniques & LSRW Integration Across Subjects", summary: "Listening, Speaking, Reading (Skimming/Scanning/SQ3R), and Process Writing stages." },
+      { title: "BES-124 Block 3: Reading Comprehension in Science/Maths/Social Science & Assessing Language Skills", summary: "Expository vs narrative texts, graphic organizers, and rubric-based evaluation." },
+    ],
+    highlights: [
+      "Concise 500-word B.Ed answer blueprints tailored to BES-124 50-mark TEE pattern",
+      "Available in Odia, Hindi, English, Bengali & 95+ languages",
+      "Generate a Complete BES-124 Master Guess Paper PDF in seconds",
+      "Starts free with 30 Study Credits (no credit card required)",
+    ],
+    faqs: [
+      { q: "How is IGNOU B.Ed BES-124 evaluated?", a: "BES-124 is a 50-mark (2-hour) TEE paper focusing on multilingual classrooms, LSRW skills, classroom discourse, and reading/writing strategies across school subjects." },
+    ],
+  },
+  {
+    slug: "ignou-bes-125-understanding-disciplines-subjects-important-questions",
+    category: "IGNOU & Distance Learning",
+    title: "IGNOU B.Ed BES-125 Understanding Disciplines and Subjects Important Questions & Notes",
+    metaDescription:
+      "Master IGNOU B.Ed BES-125 Understanding Disciplines & Subjects! Nature of knowledge, interdisciplinary vs multidisciplinary curriculum, subject framing, textbooks & NCF 2005.",
+    heroBadge: "IGNOU B.Ed • BES-125 Core",
+    h1: "IGNOU B.Ed BES-125 Understanding Disciplines & Subjects: Important Questions",
+    subtitle:
+      "Clarify epistemological foundations of school subjects, disciplinary vs interdisciplinary approaches, paradigm shifts (Kuhn), and textbook selection criteria in clean exam-ready notes.",
+    defaultLanguage: "en-IN",
+    defaultLevel: "Advanced",
+    subjectLabel: "IGNOU BES-125",
+    featuredChapters: [
+      { title: "BES-125 Block 1: Nature of Knowledge, Academic Disciplines vs School Subjects & Paradigm Shifts", summary: "Paul Hirst's forms of knowledge, Thomas Kuhn, and socio-political framing of curricula." },
+      { title: "BES-125 Block 2: Interdisciplinary, Multidisciplinary & Transdisciplinary Approaches in Schooling", summary: "Clear distinction tables, STEM/Social Science integration, and NCF 2005 linkage." },
+      { title: "BES-125 Block 3: Curriculum Design, Textbook Evaluation Criteria & Learner-Centered Syllabus", summary: "Hidden curriculum, critical pedagogy, and textbook bias analysis for B.Ed TEE." },
+    ],
+    highlights: [
+      "Simplifies abstract epistemology into crisp, score-maximizing B.Ed diagrams & tables",
+      "Listen in Odia, Hindi, Hinglish, or English voice narration",
+      "1-Click BES-125 Master Guess Paper PDF + AI Answer Evaluation (/20)",
+      "30 Free Study Credits on sign-in — no card needed",
+    ],
+    faqs: [
+      { q: "What are the top repeated questions in IGNOU BES-125?", a: "Difference between Academic Discipline & School Subject, Interdisciplinary vs Multidisciplinary approaches, Socio-historical framing of school subjects, and Criteria for evaluating school textbooks." },
+    ],
+  },
+  {
+    slug: "ignou-bes-141-pedagogy-of-science-important-questions-notes",
+    category: "IGNOU & Distance Learning",
+    title: "IGNOU B.Ed BES-141 Pedagogy of Science Important Questions, Lesson Plans & Notes",
+    metaDescription:
+      "Ace IGNOU B.Ed BES-141 Pedagogy of Science! Nature of Science, Bloom's Taxonomy, Inquiry/5E/Heuristic methods, Science Lab management, Lesson Planning & CCE evaluation notes.",
+    heroBadge: "IGNOU B.Ed • BES-141 Science",
+    h1: "IGNOU B.Ed BES-141 Pedagogy of Science: Lesson Plans, Methods & TEE Notes",
+    subtitle:
+      "Master scientific temper, revised Bloom's taxonomy objectives, 5E constructivist lesson plans, improvised science apparatus, and formative/summative assessment in one streamlined guide.",
+    defaultLanguage: "en-IN",
+    defaultLevel: "Advanced",
+    subjectLabel: "IGNOU BES-141",
+    featuredChapters: [
+      { title: "BES-141 Block 1: Nature of Science, Scientific Method, Scientific Attitude & NCF 2005 Science Aims", summary: "Process vs product of science, validity criteria, and Bloom's cognitive objectives." },
+      { title: "BES-141 Block 2: Teaching Methods — Inquiry, Discovery, Heuristic, Project, Laboratory & 5E Lesson Plan", summary: "Ready-to-write 5E Constructivist Science Lesson Plan template for guaranteed 12-mark TEE Qs." },
+      { title: "BES-141 Block 3 & 4: Science Lab Organization, Improvised Apparatus, Science Clubs & CCE Assessment", summary: "Lab safety, rubrics, diagnostic testing, remedial teaching, and achievement test blueprints." },
+    ],
+    highlights: [
+      "Includes ready-to-adapt 5E & Herbartian Science Lesson Plan formats for full marks",
+      "Available in English, Odia, Hindi & 95+ languages",
+      "Generate a Complete BES-141 Master Guess Paper PDF instantly",
+      "30 Free Study Credits on signup — zero credit card required",
+    ],
+    faqs: [
+      { q: "Does IGNOU BES-141 always ask for a lesson plan or teaching method?", a: "Yes — almost every BES-141 paper asks you to design a 5E constructivist lesson plan on a Class 8–10 science topic or compare Inquiry, Heuristic, and Project methods." },
+    ],
+  },
+  {
+    slug: "ignou-bes-144-pedagogy-of-english-important-questions-notes",
+    category: "IGNOU & Distance Learning",
+    title: "IGNOU B.Ed BES-144 Pedagogy of English Important Questions, Lesson Plans & Notes",
+    metaDescription:
+      "Crack IGNOU B.Ed BES-144 Pedagogy of English! CLT, Direct/Bilingual/Grammar-Translation methods, Teaching Prose, Poetry & Grammar, LSRW skills, Lesson Plans & Language Testing.",
+    heroBadge: "IGNOU B.Ed • BES-144 English",
+    h1: "IGNOU B.Ed BES-144 Pedagogy of English: Methods, LSRW & Lesson Plan Notes",
+    subtitle:
+      "Prepare Communicative Language Teaching (CLT), teaching prose/poetry/grammar, developing LSRW skills, remedial English teaching, and Class 8–10 lesson plans with crisp B.Ed structures.",
+    defaultLanguage: "en-IN",
+    defaultLevel: "Advanced",
+    subjectLabel: "IGNOU BES-144",
+    featuredChapters: [
+      { title: "BES-144 Block 1: Role of English in India, Second Language Acquisition (Krashen) & Teaching Methods", summary: "Grammar-Translation, Direct, Audio-Lingual, Structural, and Communicative (CLT) compared." },
+      { title: "BES-144 Block 2: Developing Listening, Speaking, Reading (Intensive/Extensive) & Writing Skills", summary: "Phonetics/pronunciation drills, skimming vs scanning, and process writing activities." },
+      { title: "BES-144 Block 3 & 4: Teaching Prose, Poetry & Functional Grammar + Lesson Plans & Language Testing", summary: "Step-by-step Prose & Poetry lesson plan formats, rubrics, and diagnostic assessment." },
+    ],
+    highlights: [
+      "Ready-to-write Prose, Poetry & Grammar B.Ed lesson plan outlines",
+      "Explained clearly in English, Odia, Hindi, or Hinglish narration",
+      "1-Click Printable BES-144 Master Guess Paper PDF + AI Answer Grader (/20)",
+      "30 Free Study Credits on sign-in, no card needed",
+    ],
+    faqs: [
+      { q: "What are the most repeated questions in IGNOU BES-144?", a: "Communicative Language Teaching (CLT) vs Grammar-Translation, Krashen's Monitor Model, Teaching Poetry vs Prose, Developing Reading/Writing skills, and Designing an English Lesson Plan." },
+    ],
+  },
+  {
+    slug: "ignou-begae-182-english-communication-skills-important-questions",
+    category: "IGNOU & Distance Learning",
+    title: "IGNOU BEGAE-182 English Communication Skills Important Questions, Dialogues & Solved Notes",
+    metaDescription:
+      "Pass IGNOU Compulsory AECC BEGAE-182 English Communication Skills! Barriers to communication, verbal/non-verbal cues, group discussions, presentations, formal letters, reports & reading strategies.",
+    heroBadge: "IGNOU Compulsory AECC • BEGAE-182",
+    h1: "IGNOU BEGAE-182 English Communication Skills: Important Questions & Formats",
+    subtitle:
+      "One of IGNOU's highest-enrolled compulsory UG papers (BAG, BCOMG, BSCG). Revise communication models, barriers, formal letters, meeting minutes, presentations & reading skills in one night.",
+    defaultLanguage: "en-IN",
+    defaultLevel: "Intermediate",
+    subjectLabel: "IGNOU BEGAE-182",
+    featuredChapters: [
+      { title: "BEGAE-182 Block 1: Understanding Communication — Process, Verbal vs Non-Verbal, Barriers & Macro Functions", summary: "7 Cs of communication, kinesics/proxemics, and overcoming semantic/psychological barriers." },
+      { title: "BEGAE-182 Block 2: Listening, Speaking, Group Discussions (GD), Interviews & Effective Presentations", summary: "GD dos/don'ts, visual aids, body language, and formal conversation dialogues." },
+      { title: "BEGAE-182 Block 3: Reading Comprehension (SQ3R, Skimming/Scanning) & Formal Writing Formats", summary: "Official letters, job applications, CVs, memos, reports, and essay structure." },
+    ],
+    highlights: [
+      "Covers all 3 BEGAE-182 blocks with exact 50-mark TEE writing formats",
+      "Understand every concept effortlessly in Hindi, Hinglish, Odia, or English",
+      "Generate a Complete BEGAE-182 Master Guess Paper PDF in 1 click",
+      "30 Free Study Credits on sign-in, no credit card required",
+    ],
+    faqs: [
+      { q: "How many marks is IGNOU BEGAE-182 and what always comes in the exam?", a: "BEGAE-182 is a 50-mark (2-hour) paper. Barriers to communication, Non-verbal communication, Group Discussion/Presentation tips, Dialogue writing, and Formal Letter/Report writing appear almost every session." },
+    ],
+  },
+  {
+    slug: "ignou-bhdae-182-hindi-bhasha-sampreshan-important-questions",
+    category: "IGNOU & Distance Learning",
+    title: "IGNOU BHDAE-182 हिंदी भाषा और संप्रेषण (Hindi Bhasha aur Sampreshan) Important Questions & Notes",
+    metaDescription:
+      "IGNOU Compulsory AECC BHDAE-182 हिंदी भाषा और संप्रेषण के सबसे महत्वपूर्ण प्रश्न और नोट्स! संप्रेषण के प्रकार, मौखिक/लिखित संप्रेषण, भाषा के विविध रूप, पल्लवन, संक्षेपण और पत्र लेखन।",
+    heroBadge: "IGNOU Compulsory Hindi AECC • BHDAE-182",
+    h1: "IGNOU BHDAE-182 हिंदी भाषा और संप्रेषण: महत्वपूर्ण प्रश्न एवं 1-नाइट नोट्स",
+    subtitle:
+      "IGNOU BAG/BCOMG/BSCG के अनिवार्य हिंदी पेपर BHDAE-182 की पूरी तैयारी — संप्रेषण की अवधारणा, हिंदी ध्वनि/वाक्य रचना, संक्षेपण, पल्लवन और संवाद लेखन आसान हिंदी वॉइस ब्लैकबोर्ड पर।",
+    defaultLanguage: "hi-IN",
+    defaultLevel: "Intermediate",
+    subjectLabel: "IGNOU BHDAE-182",
+    featuredChapters: [
+      { title: "BHDAE-182 खंड 1: संप्रेषण की अवधारणा, प्रक्रिया, तत्व, प्रकार (मौखिक/लिखित/आंगिक) और बाधाएं", summary: "संप्रेषण के मॉडल, प्रभावी संप्रेषण के गुण और सामाजिक/सांस्कृतिक संदर्भ।" },
+      { title: "BHDAE-182 खंड 2: हिंदी भाषा का स्वरूप, वर्ण/ध्वनि व्यवस्था, शब्द-निर्माण और वाक्य रचना", summary: "स्वर-व्यंजन वर्गीकरण, संज्ञा-सर्वनाम, कारक, काल और शुद्ध वाक्य संरचना।" },
+      { title: "BHDAE-182 खंड 3: लेखन कौशल — संक्षेपण, पल्लवन, प्रतिवेदन, संवाद लेखन और औपचारिक पत्र", summary: "परीक्षा में पूरे अंक दिलाने वाले उदाहरण और प्रारूप (Templates)।" },
+    ],
+    highlights: [
+      "शुद्ध देवनागरी हिंदी में पॉइंट-वाइज मॉडल उत्तर और वॉइस लेक्चर",
+      "पिछले वर्षों के BHDAE-182 प्रश्न-पत्र PDF अपलोड कर तुरंत हल पाएं",
+      "1-क्लिक में संपूर्ण BHDAE-182 Master Guess Paper PDF तैयार करें",
+      "साइन-अप पर 30 Free Study Credits — कोई कार्ड नहीं",
+    ],
+    faqs: [
+      { q: "IGNOU BHDAE-182 में सबसे ज़्यादा कौन से प्रश्न पूछे जाते हैं?", a: "संप्रेषण की परिभाषा व तत्व, मौखिक बनाम लिखित संप्रेषण, संप्रेषण की बाधाएं, हिंदी ध्वनि व्यवस्था, संक्षेपण और पल्लवन के नियम लगभग हर परीक्षा में आते हैं।" },
+    ],
+  },
+  {
+    slug: "ignou-begla-136-english-at-the-workplace-important-questions",
+    category: "IGNOU & Distance Learning",
+    title: "IGNOU BEGLA-136 English at the Workplace Important Questions, CV, Emails & Solved Papers",
+    metaDescription:
+      "Score high in IGNOU BEGLA-136 English at the Workplace! Job applications, CVs, interview dialogues, workplace emails, presentations, meeting minutes & business grammar solved.",
+    heroBadge: "IGNOU UG English • BEGLA-136",
+    h1: "IGNOU BEGLA-136 English at the Workplace: CV, Emails, Presentations & Notes",
+    subtitle:
+      "Master professional CV & cover letter formats, workplace etiquette, job interview Q&A, business emails, meeting agendas, and workplace grammar drills for full IGNOU TEE marks.",
+    defaultLanguage: "en-IN",
+    defaultLevel: "Intermediate",
+    subjectLabel: "IGNOU BEGLA-136",
+    featuredChapters: [
+      { title: "BEGLA-136 Block 1 & 2: Exploring the Job Market — Resume/CV Writing, Cover Letters & Interview Dialogues", summary: "Full-marks resume layouts, STAR interview answers, and polite workplace requests." },
+      { title: "BEGLA-136 Block 3: Workplace Communication — Business Emails, Memos, Agendas & Minutes of Meeting", summary: "Ready-to-copy templates for 10-mark and 15-mark workplace writing tasks." },
+      { title: "BEGLA-136 Block 4: Business Presentations, Customer Handling & Workplace Grammar (Active/Passive, Modals)", summary: "Signposting phrases, polite tone transformations, and past TEE grammar exercises." },
+    ],
+    highlights: [
+      "Exact scoring templates for CVs, emails, memos, agendas & presentations",
+      "Clear voice explanations in English, Hindi, Hinglish, or Odia",
+      "Generate a Complete BEGLA-136 Master Guess Paper PDF in 1 click",
+      "30 Free Study Credits on signup — zero card required",
+    ],
+    faqs: [
+      { q: "What writing formats must I memorize for IGNOU BEGLA-136?", a: "CV/Resume, Job Application Cover Letter, Formal Workplace Email, Presentation Outline, and Job Interview Dialogue — all covered with solved samples on AshuTeacher." },
+    ],
+  },
+  {
+    slug: "ignou-meg-02-british-drama-important-questions-rtc-notes",
+    category: "IGNOU & Distance Learning",
+    title: "IGNOU MA English MEG-02 British Drama Important Questions, RTC & Critical Essays",
+    metaDescription:
+      "Master IGNOU MEG-02 British Drama! Doctor Faustus, Hamlet, A Midsummer Night's Dream, The Alchemist, Playboy of the Western World, Pygmalion, Murder in the Cathedral & Look Back in Anger.",
+    heroBadge: "IGNOU MA English • MEG-02 Core",
+    h1: "IGNOU MEG-02 British Drama: RTC Keys, Character Studies & 20-Mark Essays",
+    subtitle:
+      "Crack every MEG-02 compulsory Reference-to-Context (RTC) dialogue and 20-mark drama essay across Marlowe, Shakespeare, Jonson, Synge, Shaw, Eliot, Beckett, and Osborne.",
+    defaultLanguage: "en-IN",
+    defaultLevel: "Advanced",
+    subjectLabel: "IGNOU MEG-02",
+    featuredChapters: [
+      { title: "MEG-02 Renaissance Drama: Marlowe's Doctor Faustus, Shakespeare's Hamlet & Midsummer Night's Dream", summary: "Tragic flaw, Renaissance humanism, soliloquies, and guaranteed RTC cues." },
+      { title: "MEG-02 Comedy & Irish Revival: Ben Jonson's The Alchemist, Synge's Playboy & Shaw's Pygmalion", summary: "Comedy of humours, class critique, phonetic satire, and character arcs." },
+      { title: "MEG-02 Modern & Absurd Drama: Eliot's Murder in the Cathedral, Osborne's Look Back in Anger & Beckett's Godot", summary: "Theatre of the Absurd, Angry Young Man, verse drama, and 20-mark critical essays." },
+    ],
+    highlights: [
+      "Fast RTC dialogue identification sheet covering all 9 MEG-02 plays",
+      "Ready-to-write 20-mark essays with quotable lines & critical perspectives",
+      "Listen in English, Hindi, or Odia while revising late at night",
+      "30 Free Study Credits on sign-in, no card needed",
+    ],
+    faqs: [
+      { q: "Which plays are safest to focus on for IGNOU MEG-02?", a: "Doctor Faustus, Hamlet, The Alchemist, Pygmalion, Waiting for Godot, and Look Back in Anger give the highest coverage for both RTC and 20-mark essays." },
+    ],
+  },
+  {
+    slug: "ignou-meg-03-british-novel-important-questions-notes",
+    category: "IGNOU & Distance Learning",
+    title: "IGNOU MA English MEG-03 British Novel Important Questions, Themes & Critical Notes",
+    metaDescription:
+      "Ace IGNOU MA English MEG-03 British Novel! Tom Jones, Pride and Prejudice, Wuthering Heights, Great Expectations, Middlemarch, Heart of Darkness, A Portrait of the Artist & A Passage to India.",
+    heroBadge: "IGNOU MA English • MEG-03 Core",
+    h1: "IGNOU MEG-03 British Novel: Plot, Narrative Technique & 20-Mark TEE Essays",
+    subtitle:
+      "Master all 9 prescribed MEG-03 novels — Fielding, Jane Austen, Emily Brontë, Dickens, George Eliot, Conrad, Joyce, Forster & Spark — with crisp thematic frameworks and textual quotes.",
+    defaultLanguage: "en-IN",
+    defaultLevel: "Advanced",
+    subjectLabel: "IGNOU MEG-03",
+    featuredChapters: [
+      { title: "MEG-03 18th & Early 19th Century: Tom Jones, Pride and Prejudice & Wuthering Heights", summary: "Comic epic in prose, irony & marriage market, Gothic passion, and framed narration." },
+      { title: "MEG-03 Victorian Realism: Dickens' Great Expectations & George Eliot's Middlemarch", summary: "Bildungsroman, class guilt, provincial realism, and feminist critique." },
+      { title: "MEG-03 Modernist & Colonial Fiction: Heart of Darkness, Portrait of the Artist, Passage to India & Prime of Miss Jean Brodie", summary: "Stream of consciousness, colonial critique, epiphany, and unreliable perspectives." },
+    ],
+    highlights: [
+      "Structured 20-mark university essays with critical quotes & historical context",
+      "Understand dense modernist novels calmly in Hindi, Odia, or English",
+      "AI Examiner mode scores your handwritten MEG-03 essays out of /20",
+      "30 Free Study Credits on signup — no credit card required",
+    ],
+    faqs: [
+      { q: "How many novels should I prepare deeply for IGNOU MEG-03?", a: "Preparing 6 core novels deeply (Tom Jones, Pride and Prejudice, Wuthering Heights, Great Expectations, Heart of Darkness, A Passage to India) safely covers your 5 required TEE questions." },
+    ],
+  },
+  {
+    slug: "ignou-meg-04-aspects-of-language-important-questions-notes",
+    category: "IGNOU & Distance Learning",
+    title: "IGNOU MA English MEG-04 Aspects of Language Important Questions, Phonetics & Syntax Notes",
+    metaDescription:
+      "Crack IGNOU MA English MEG-04 Aspects of Language! Phonetics & IPA transcription, Morphology, Syntax/IC Analysis, Sociolinguistics, Indian English, Language Planning & Stylistics.",
+    heroBadge: "IGNOU MA English • MEG-04 Linguistics",
+    h1: "IGNOU MEG-04 Aspects of Language: Phonetics, Morphology, Syntax & TEE Notes",
+    subtitle:
+      "MEG-04 is one of the highest-scoring MA English papers once you master IPA phonetic symbols, morphemes, phrase-structure trees, bilingualism, and Indian English features.",
+    defaultLanguage: "en-IN",
+    defaultLevel: "Advanced",
+    subjectLabel: "IGNOU MEG-04",
+    featuredChapters: [
+      { title: "MEG-04 Phonetics & Phonology: Speech Organs, Consonants/Vowels, Stress, Intonation & IPA Transcription", summary: "Place/manner of articulation tables, syllable structure, and minimal pairs." },
+      { title: "MEG-04 Morphology & Syntax: Free/Bound Morphemes, Word Formation, IC Analysis & Transformational Grammar", summary: "Chomsky's deep vs surface structure, inflection vs derivation, and tree diagrams." },
+      { title: "MEG-04 Sociolinguistics & Varieties: Pidgins/Creoles, Bilingualism, Indian English & Language Planning", summary: "Code-switching, Standard English debate, Sapir-Whorf, and stylistics." },
+    ],
+    highlights: [
+      "Clean consonant/vowel articulation tables and syntax diagrams for top marks",
+      "Step-by-step IPA transcription & morphology practice on a voice blackboard",
+      "Generate a Complete MEG-04 Master Guess Paper PDF in 1 click",
+      "30 Free Study Credits on sign-in, no card needed",
+    ],
+    faqs: [
+      { q: "Is MEG-04 harder or more scoring than literature papers?", a: "MEG-04 is very scoring because linguistics answers (Phonetics tables, Morphology rules, Bilingualism, Indian English) are objective and diagram-rich." },
+    ],
+  },
+  {
+    slug: "ignou-bpsc-132-indian-government-politics-important-questions",
+    category: "IGNOU & Distance Learning",
+    title: "IGNOU BAG BPSC-132 Indian Government and Politics Important Questions & Notes",
+    metaDescription:
+      "Master IGNOU BAG BPSC-132 Indian Government & Politics! Fundamental Rights, DPSP, Parliament, Supreme Court, Federalism, Caste, Gender, Secularism, Party System & Social Movements.",
+    heroBadge: "IGNOU BAG Pol Science • BPSC-132",
+    h1: "IGNOU BPSC-132 Indian Government & Politics: Articles, Institutions & Notes",
+    subtitle:
+      "Revise the Indian Constitution, Fundamental Rights vs DPSP, Prime Minister & Parliament, Judicial Review, Centre-State relations, and caste/gender/secularism debates in Hindi, English, or Odia.",
+    defaultLanguage: "en-IN",
+    defaultLevel: "Intermediate",
+    subjectLabel: "IGNOU BPSC-132",
+    featuredChapters: [
+      { title: "BPSC-132 Constitutional Framework: Approaches to Indian Politics, Fundamental Rights & DPSP", summary: "Liberal vs Marxist vs Gandhian perspectives, Articles 12–51, and Basic Structure." },
+      { title: "BPSC-132 Institutions: Legislature (Parliament), Executive (President/PM), Judiciary & Federalism", summary: "Judicial activism, coalition politics, Sarkaria Commission, and Article 356." },
+      { title: "BPSC-132 Social Dynamics: Caste, Class, Gender, Religion/Secularism, Party System & Social Movements", summary: "Chipko, Narmada Bachao, Dalit & Women's movements, and regional parties." },
+    ],
+    highlights: [
+      "Article-backed 20-mark & 10-mark answers structured for IGNOU TEE",
+      "Study in Hindi (हिन्दी), Odia (ଓଡ଼ିଆ), English, or Hinglish",
+      "1-Click Printable BPSC-132 Master Guess Paper PDF + Mock Quiz",
+      "30 Free Study Credits on sign-in — no card required",
+    ],
+    faqs: [
+      { q: "Can I revise IGNOU BPSC-132 in Hindi or Odia?", a: "Yes! Switch the language selector to Hindi or Odia for full native-script constitutional notes and voice lessons." },
+    ],
+  },
+  {
+    slug: "ignou-bsoc-102-sociology-of-india-important-questions-notes",
+    category: "IGNOU & Distance Learning",
+    title: "IGNOU BSOC-102 Sociology of India-I Important Questions & Solved TEE Notes",
+    metaDescription:
+      "Ace IGNOU BSOC-102 Sociology of India! Colonial discourse, Caste & Varna (M.N. Srinivas, Dumont, Ambedkar), Tribes, Village Studies, Kinship, Family, Marriage & Agrarian Classes.",
+    heroBadge: "IGNOU BA Sociology • BSOC-102",
+    h1: "IGNOU BSOC-102 Sociology of India: Caste, Tribes, Village & Kinship Notes",
+    subtitle:
+      "Master M.N. Srinivas' Sanskritization & Dominant Caste, Louis Dumont's Homo Hierarchicus, Ambedkar's caste critique, tribal integration debates, and Indian family/kinship systems.",
+    defaultLanguage: "en-IN",
+    defaultLevel: "Intermediate",
+    subjectLabel: "IGNOU BSOC-102",
+    featuredChapters: [
+      { title: "BSOC-102 Block 1: India as an Object of Study — Colonial, Nationalist & Subaltern Perspectives", summary: "Orientalism, Indological view (Ghurye), fieldwork view (Srinivas), and Dalit critique." },
+      { title: "BSOC-102 Block 2: Social Institutions — Caste & Varna, Dominant Caste, Sanskritization & Tribes", summary: "Ambedkar vs Gandhi, Verrier Elwin vs Ghurye tribal debate, and agrarian classes." },
+      { title: "BSOC-102 Block 3: Village India, Joint vs Nuclear Family, Marriage & Kinship (North vs South India)", summary: "Irawati Karve's kinship zones, village self-sufficiency myth, and changing family forms." },
+    ],
+    highlights: [
+      "Must-cite Indian sociologists (Srinivas, Ghurye, Karve, Beteille, Dumont, Ambedkar)",
+      "Voice narration in English, Hindi, Odia & 95+ languages",
+      "Generate a Complete BSOC-102 Master Guess Paper PDF in 1 click",
+      "30 Free Study Credits on sign-in — no credit card required",
+    ],
+    faqs: [
+      { q: "What are the top repeated questions in IGNOU BSOC-102?", a: "Colonial discourse on Indian society, Varna vs Caste, M.N. Srinivas on Sanskritization & Village Studies, North vs South Indian Kinship (Irawati Karve), and Tribal integration." },
+    ],
+  },
+  {
+    slug: "ignou-mpc-006-statistics-in-psychology-solved-numericals",
+    category: "IGNOU & Distance Learning",
+    title: "IGNOU MAPC MPC-006 Statistics in Psychology Solved Numericals, Formulas & TEE Guide",
+    metaDescription:
+      "Clear IGNOU MA Psychology MPC-006 Statistics! Step-by-step solved numericals for Mean/SD, Pearson r, Spearman rho, t-test, One-Way ANOVA, Chi-Square, Mann-Whitney U & Kruskal-Wallis.",
+    heroBadge: "IGNOU MA Psychology • High-Backlog Stats",
+    h1: "IGNOU MPC-006 Statistics in Psychology: Step-by-Step Solved Numericals",
+    subtitle:
+      "MPC-006 is the #1 backlog paper for IGNOU MAPC learners. Watch every parametric & non-parametric test (t-test, ANOVA, Chi-Square, Mann-Whitney U, Wilcoxon, Spearman) solved line-by-line in LaTeX.",
+    defaultLanguage: "en-IN",
+    defaultLevel: "Advanced",
+    subjectLabel: "IGNOU MPC-006",
+    featuredChapters: [
+      { title: "MPC-006 Block 1: Parametric vs Non-Parametric Statistics, Normal Probability Curve & Correlation (Pearson r, Spearman rho)", summary: "Step-by-step rank-order and product-moment correlation tables with interpretation." },
+      { title: "MPC-006 Block 2: Hypothesis Testing — Independent/Paired t-test, One-Way & Two-Way ANOVA", summary: "Worked Sum of Squares (SSB, SSW), F-ratio tables, and degrees of freedom rules." },
+      { title: "MPC-006 Block 3 & 4: Non-Parametric Tests — Chi-Square, Mann-Whitney U, Kruskal-Wallis & Kendall's Tau", summary: "Guaranteed 10-mark non-parametric calculations solved cleanly for non-math learners." },
+    ],
+    highlights: [
+      "Designed for psychology students without a math background — zero skipped steps",
+      "Upload any previous-year MPC-006 question paper PDF for complete worked tables",
+      "1-Click Printable MPC-006 Complete Formula & Solved Guess Paper PDF",
+      "30 Free Study Credits on sign-in, no card needed",
+    ],
+    faqs: [
+      { q: "Which numericals almost always appear in IGNOU MPC-006?", a: "One-Way ANOVA, Pearson r / Spearman rho correlation, Independent t-test, Chi-Square test of independence, and Mann-Whitney U / Kruskal-Wallis test." },
+    ],
+  },
+  {
+    slug: "ignou-dece-02-child-health-nutrition-important-questions-notes",
+    category: "IGNOU & Distance Learning",
+    title: "IGNOU DECE-02 Child Health and Nutrition Important Questions & Notes (English/Hindi/Odia)",
+    metaDescription:
+      "Revise IGNOU DECE-02 Child Health & Nutrition fast! Balanced diet, macronutrients, vitamins/deficiency diseases (PEM, Anaemia, Vitamin A), Immunization schedule, ORS & ICDS notes.",
+    heroBadge: "IGNOU Diploma • DECE-02 Core",
+    h1: "IGNOU DECE-02 Child Health & Nutrition: Important Questions & Revision Notes",
+    subtitle:
+      "Master maternal & infant nutrition, breastfeeding & weaning, PEM (Kwashiorkor vs Marasmus), immunization schedules, growth monitoring charts, and common childhood illnesses in English, Hindi, or Odia.",
+    defaultLanguage: "en-IN",
+    defaultLevel: "Intermediate",
+    subjectLabel: "IGNOU DECE-02",
+    featuredChapters: [
+      { title: "DECE-02 Block 1 & 2: Concept of Health, Nutrients (Carbs, Proteins, Vitamins, Minerals) & Balanced Diet Planning", summary: "Food groups, meal planning for preschoolers, and pregnancy/lactation nutrition." },
+      { title: "DECE-02 Block 3 & 4: Malnutrition & Deficiency Diseases — PEM (Kwashiorkor/Marasmus), Anaemia, Vitamin A & Iodine", summary: "Symptoms, clinical signs, prevention, and ICDS supplementary nutrition." },
+      { title: "DECE-02 Block 5–7: National Immunization Schedule, Growth Charts, Diarrhoea/ORS & Common Childhood Infections", summary: "Exact vaccination timeline table and home-care management for full TEE marks." },
+    ],
+    highlights: [
+      "Clean nutrient, deficiency & vaccination tables easy to memorize before exams",
+      "Listen in clear Odia (ଓଡ଼ିଆ), Hindi (हिन्दी), or English on mobile",
+      "1-Click Printable DECE-02 Master Guess Paper PDF + MCQ Practice",
+      "30 Free Study Credits on signup — no card required",
+    ],
+    faqs: [
+      { q: "What are the most repeated questions in IGNOU DECE-02?", a: "Kwashiorkor vs Marasmus (PEM), Iron-deficiency Anaemia & Vitamin A deficiency, Importance of Breastfeeding & Complementary Feeding, Immunization Schedule, and Diarrhoea/ORS management." },
+    ],
+  },
+  {
+    slug: "ignou-blie-229-ict-in-libraries-important-questions-notes",
+    category: "IGNOU & Distance Learning",
+    title: "IGNOU BLIS BLIE-229 ICT in Libraries Important Questions, Koha, DSpace & TEE Notes",
+    metaDescription:
+      "Master IGNOU BLIS BLIE-229 ICT in Libraries! Library Automation (Koha, SOUL), Digital Libraries (DSpace, Greenstone), MARC 21, Dublin Core, Barcode/RFID & Web 2.0 Library Services.",
+    heroBadge: "IGNOU BLIS • BLIE-229 Core",
+    h1: "IGNOU BLIS BLIE-229 ICT in Libraries: Koha, DSpace, MARC 21 & TEE Notes",
+    subtitle:
+      "Revise library automation workflows, open-source ILS (Koha), institutional repositories (DSpace), bibliographic standards (MARC 21, ISO 2709, Dublin Core), and RFID/Web 2.0 services fast.",
+    defaultLanguage: "en-IN",
+    defaultLevel: "Advanced",
+    subjectLabel: "IGNOU BLIE-229",
+    featuredChapters: [
+      { title: "BLIE-229 Block 1: Library Automation — Planning, Acquisition, Cataloguing, Circulation & Serials Control", summary: "Housekeeping modules, retrospective conversion, and Barcode vs RFID technologies." },
+      { title: "BLIE-229 Block 2: Library Software (Koha, SOUL, NewGenLib) & Standards (MARC 21, Z39.50, Dublin Core)", summary: "Open-source vs proprietary ILS, metadata schemas, and interoperability protocols." },
+      { title: "BLIE-229 Block 3 & 4: Digital Libraries (DSpace, Greenstone), OAI-PMH, Library 2.0 & Institutional Repositories", summary: "Digitization workflow, copyright/open-access issues, and cloud library services." },
+    ],
+    highlights: [
+      "Covers both theory and practical Koha/DSpace/MARC 21 exam questions",
+      "Explained clearly in English, Hindi, Odia & 95+ languages",
+      "Generate a Complete BLIE-229 Master Guess Paper PDF in 1 click",
+      "30 Free Study Credits on sign-in, no credit card needed",
+    ],
+    faqs: [
+      { q: "What topics are repeated most in IGNOU BLIE-229?", a: "Library automation housekeeping modules, Koha ILS features, DSpace digital repository architecture, MARC 21 vs Dublin Core, Barcode/RFID, and Library 2.0 tools." },
+    ],
+  },
+  {
+    slug: "ignou-mmpc-002-human-resource-management-important-questions",
+    category: "IGNOU & Distance Learning",
+    title: "IGNOU MBA MMPC-002 Human Resource Management Important Questions & Case Notes",
+    metaDescription:
+      "Crack IGNOU MBA MMPC-002 Human Resource Management! HRP, Job Analysis, Recruitment & Selection, Training & Development, Performance Appraisal (360-degree, BARS), Compensation & Industrial Relations.",
+    heroBadge: "IGNOU MBA • MMPC-002 Sem 1 Core",
+    h1: "IGNOU MBA MMPC-002 Human Resource Management: Frameworks & TEE Notes",
+    subtitle:
+      "Master HR Planning, recruitment/selection funnels, Kirkpatrick training evaluation, performance appraisal methods, job evaluation, and collective bargaining with corporate case examples.",
+    defaultLanguage: "en-IN",
+    defaultLevel: "Advanced",
+    subjectLabel: "IGNOU MMPC-002",
+    featuredChapters: [
+      { title: "MMPC-002 Block 1 & 2: Strategic HRM, HR Planning, Job Analysis/Design, Recruitment & Selection", summary: "Job description vs specification, selection tests, interviews, and onboarding." },
+      { title: "MMPC-002 Block 3: Training & Development, Career Planning & Performance Appraisal (MBO, BARS, 360°)", summary: "Training needs analysis, appraisal biases, and talent retention frameworks." },
+      { title: "MMPC-002 Block 4: Compensation, Job Evaluation, Employee Welfare, Industrial Relations & Grievance Handling", summary: "Wage theories, collective bargaining, trade unions, and modern HR analytics." },
+    ],
+    highlights: [
+      "Executive MBA-level 20-mark essays with corporate diagrams & HR case studies",
+      "Listen in English, Hindi, or Odia while commuting or revising at night",
+      "1-Click Printable MMPC-002 Master Guess Paper PDF + Viva Practice",
+      "30 Free Study Credits on signup — zero credit card required",
+    ],
+    faqs: [
+      { q: "What are the most expected questions in IGNOU MMPC-002?", a: "HR Planning process, Job Analysis vs Job Evaluation, Recruitment & Selection methods, Performance Appraisal techniques (360-degree, BARS, MBO), Training evaluation, and Collective Bargaining." },
+    ],
+  },
+  {
+    slug: "ignou-mmpc-003-business-environment-important-questions-notes",
+    category: "IGNOU & Distance Learning",
+    title: "IGNOU MBA MMPC-003 Business Environment Important Questions & Solved TEE Notes",
+    metaDescription:
+      "Ace IGNOU MBA MMPC-003 Business Environment! PESTLE/SWOT scanning, Fiscal & Monetary Policy (RBI), Economic Reforms (LPG 1991), SEBI, Competition Act, WTO, FDI & Balance of Payments.",
+    heroBadge: "IGNOU MBA • MMPC-003 Sem 1 Core",
+    h1: "IGNOU MBA MMPC-003 Business Environment: Policy, Economy & TEE Notes",
+    subtitle:
+      "Revise macro-environmental scanning, Indian economic reforms, RBI monetary policy tools, SEBI & capital markets, CSR, FDI, and WTO global trade frameworks in crisp MBA structures.",
+    defaultLanguage: "en-IN",
+    defaultLevel: "Advanced",
+    subjectLabel: "IGNOU MMPC-003",
+    featuredChapters: [
+      { title: "MMPC-003 Block 1: Environmental Scanning (PESTLE/ETOP), Socio-Cultural Factors & Corporate Social Responsibility", summary: "Internal vs external business environment, business ethics, and corporate governance." },
+      { title: "MMPC-003 Block 2 & 3: Economic Reforms (1991 LPG), Fiscal Policy, RBI Monetary Policy & Financial Markets (SEBI)", summary: "Repo/CRR/SLR tools, GST, Competition Act 2002, and MSME/Startup policy." },
+      { title: "MMPC-003 Block 4: Global Environment — Balance of Payments (BoP), FDI/FPI, EXIM Policy & WTO Agreements", summary: "TRIPS/TRIMS/GATS, multinational corporations, and India's global trade trends." },
+    ],
+    highlights: [
+      "Structured MBA frameworks linking theory with current Indian economic policies",
+      "Available in English, Hindi, Hinglish, and Odia narration",
+      "Generate a Complete MMPC-003 Master Guess Paper PDF in 1 click",
+      "30 Free Study Credits on sign-in, no card needed",
+    ],
+    faqs: [
+      { q: "Which chapters carry the most marks in IGNOU MMPC-003?", a: "Environmental scanning (PESTLE), Economic Reforms & Industrial Policy, Fiscal vs Monetary Policy (RBI), Financial Markets/SEBI, Balance of Payments & FDI, and WTO." },
+    ],
+  },
+  {
+    slug: "cbse-class-12-physics-important-derivations-numericals-board-exam",
+    category: "School & Boards",
+    title: "CBSE Class 12 Physics Important Derivations, Formulas & Solved Board Numericals (2027)",
+    metaDescription:
+      "Score 95+ in CBSE Class 12 Physics Board Exam! All 14 NCERT chapters — Gauss Law, Kirchhoff, Moving Coil Galvanometer, AC Circuits, Ray/Wave Optics, Dual Nature & Semiconductors solved in LaTeX.",
+    heroBadge: "CBSE Class 12 Boards • Physics Solver",
+    h1: "CBSE Class 12 Physics: Top Derivations, Numericals & 1-Night Board Revision",
+    subtitle:
+      "Master every guaranteed 3-mark and 5-mark CBSE Class 12 Physics derivation, ray diagram, and NCERT numerical step-by-step on an interactive LaTeX Voice Blackboard in English, Hindi, or Hinglish.",
+    defaultLanguage: "en-IN",
+    defaultLevel: "Intermediate",
+    subjectLabel: "CBSE 12 Physics",
+    featuredChapters: [
+      { title: "Class 12 Electrostatics & Current Electricity: Gauss's Law, Dipole Torque, Kirchhoff's Laws & Wheatstone Bridge", summary: "Guaranteed board derivations + capacitor & circuit numericals in crisp LaTeX." },
+      { title: "Class 12 Magnetism, EMI & AC Circuits: Biot-Savart, Moving Coil Galvanometer, Transformer & LCR Resonance", summary: "Phasor diagrams, impedance triangles, and step-by-step 5-mark proofs." },
+      { title: "Class 12 Optics & Modern Physics: Lens Maker's Formula, YDSE, Bohr Model & P-N Junction Rectifier", summary: "High-weightage ray/wave optics derivations and semiconductor circuit diagrams." },
+    ],
+    highlights: [
+      "Every CBSE Class 12 derivation written step-by-step in clean LaTeX equations",
+      "Upload any pre-board or sample paper photo/PDF for instant step-by-step marking-scheme solutions",
+      "Generate a Complete Class 12 Physics Master Guess Paper & All-Formulas PDF",
+      "Starts free with 30 Study Credits (no credit card required)",
+    ],
+    faqs: [
+      { q: "Does AshuTeacher cover all 5-mark CBSE Class 12 Physics derivations?", a: "Yes — Gauss's Law applications, Moving Coil Galvanometer, Transformer, LCR Circuit, Lens Maker's Formula, Prism Formula, Compound Microscope/Telescope, YDSE, and Full-Wave Rectifier." },
+    ],
+  },
+  {
+    slug: "cbse-class-12-chemistry-organic-named-reactions-important-questions",
+    category: "School & Boards",
+    title: "CBSE Class 12 Chemistry Named Reactions, Conversions & Important Board Questions (2027)",
+    metaDescription:
+      "Ace CBSE Class 12 Chemistry Board Exam! All Organic Named Reactions (Aldol, Cannizzaro, Reimer-Tiemann, Gabriel, Hoffmann), Conversions, Electrochemistry (Nernst), Kinetics & Coordination Compounds.",
+    heroBadge: "CBSE Class 12 Boards • Chemistry Hub",
+    h1: "CBSE Class 12 Chemistry: Named Reactions, Organic Conversions & Numericals",
+    subtitle:
+      "Conquer Organic Chemistry conversions, chemical distinction tests (Tollens, Fehling, Hinsberg, Iodoform), Nernst equation numericals, and CFT/VBT coordination compounds on a live Voice Blackboard.",
+    defaultLanguage: "en-IN",
+    defaultLevel: "Intermediate",
+    subjectLabel: "CBSE 12 Chemistry",
+    featuredChapters: [
+      { title: "Class 12 Physical Chemistry: Solutions (Colligative), Electrochemistry (Nernst) & First-Order Chemical Kinetics", summary: "Formula sheet + guaranteed 3-mark board numericals solved step-by-step." },
+      { title: "Class 12 Inorganic Chemistry: d & f Block Reasoning Questions + Coordination Compounds (IUPAC, VBT, CFT)", summary: "Lanthanoid contraction, KMnO4/K2Cr2O7 reactions, hybridization & crystal field splitting." },
+      { title: "Class 12 Organic Chemistry: All 25 NCERT Named Reactions, Distinguishing Tests & Multi-Step Conversions", summary: "Aldol, Cannizzaro, Kolbe, Reimer-Tiemann, HVZ, Gabriel Phthalimide, and Carbylamine." },
+    ],
+    highlights: [
+      "Complete 1-page NCERT Named Reactions & Distinction Tests Cheat Sheet",
+      "Snap a photo of any tough organic conversion or pre-board question for instant solution",
+      "Switch explanations to Hinglish, Hindi, Odia, or English voice narration",
+      "30 Free Study Credits on sign-in, no card needed",
+    ],
+    faqs: [
+      { q: "How can I revise Class 12 Organic Chemistry in 2 days before boards?", a: "Use AshuTeacher to generate a Master Named-Reactions & Distinction-Tests PDF, then drill 15 high-frequency multi-step NCERT conversions interactively." },
+    ],
+  },
+  {
+    slug: "cbse-class-12-accountancy-solved-questions-ratios-cash-flow-board",
+    category: "School & Boards",
+    title: "CBSE Class 12 Accountancy Solved Questions: Partnership, Shares, Ratios & Cash Flow (2027)",
+    metaDescription:
+      "Score 95+ in CBSE Class 12 Accountancy Board Exam! Partnership Admission/Retirement/Dissolution, Issue & Forfeiture of Shares, Accounting Ratios & Cash Flow Statement (AS-3) solved step-by-step.",
+    heroBadge: "CBSE Class 12 Commerce • Accountancy",
+    h1: "CBSE Class 12 Accountancy: Journal Entries, Shares, Ratios & Cash Flow Solved",
+    subtitle:
+      "Master Revaluation & Partner Capital Accounts, Pro-Rata Share Allotment & Forfeiture journal entries, Comparative/Common-Size statements, and AS-3 Cash Flow working notes clearly.",
+    defaultLanguage: "en-IN",
+    defaultLevel: "Intermediate",
+    subjectLabel: "CBSE 12 Accountancy",
+    featuredChapters: [
+      { title: "Class 12 Partnership Accounting: Goodwill, Admission, Retirement/Death & Dissolution of Firm", summary: "Sacrificing/gaining ratio, hidden goodwill, Revaluation A/c, and Realisation A/c." },
+      { title: "Class 12 Company Accounts: Issue of Shares (Pro-Rata), Forfeiture & Reissue + Issue of Debentures", summary: "Step-by-step Calls-in-Arrears, Capital Reserve working notes, and collateral security." },
+      { title: "Class 12 Financial Statement Analysis: Accounting Ratios & Cash Flow Statement (Operating/Investing/Financing)", summary: "Provision for Tax & Fixed Asset working notes formatted for full CBSE 6-mark questions." },
+    ],
+    highlights: [
+      "Neatly formatted Journal Entries, Ledger Tables & CBSE Marking-Scheme Working Notes",
+      "Upload any pre-board Accountancy paper photo/PDF for complete worked solutions",
+      "Voice explanations in Hinglish, Hindi, English, or Odia",
+      "30 Free Study Credits on signup — zero credit card required",
+    ],
+    faqs: [
+      { q: "Does AshuTeacher show step-by-step Capital Reserve and Cash Flow working notes?", a: "Yes — every pro-rata share forfeiture and AS-3 Cash Flow question includes full working notes so you never lose step-marking in CBSE Boards." },
+    ],
+  },
+  {
+    slug: "cbse-class-10-maths-standard-important-questions-formula-sheet",
+    category: "School & Boards",
+    title: "CBSE Class 10 Maths (Standard & Basic) Important Questions, Formulas & Solved Proofs (2027)",
+    metaDescription:
+      "Crack CBSE Class 10 Maths Board Exam! Real Numbers, Polynomials, Quadratic Equations, AP, Triangles (BPT), Trigonometry Identities, Heights & Distances, Surface Areas, Statistics & Probability.",
+    heroBadge: "CBSE Class 10 Boards • Maths Solver",
+    h1: "CBSE Class 10 Maths: Important Questions, Theorems & All-Chapter Formulas",
+    subtitle:
+      "Watch BPT (Thales Theorem), Trigonometric Identity proofs, Quadratic word problems, AP sums, Median/Mode tables, and Case-Study questions solved clearly in LaTeX with voice narration.",
+    defaultLanguage: "en-IN",
+    defaultLevel: "Intermediate",
+    subjectLabel: "CBSE 10 Maths",
+    featuredChapters: [
+      { title: "Class 10 Algebra: Irrationality Proofs, Linear Equations, Quadratic Word Problems & Arithmetic Progressions", summary: "Guaranteed 3-mark and 5-mark board word problems solved step-by-step." },
+      { title: "Class 10 Geometry & Trigonometry: BPT Theorem, Circles Tangents, Trig Identities & Heights & Distances", summary: "Exact NCERT board theorem proofs + angle-of-elevation diagram walkthroughs." },
+      { title: "Class 10 Mensuration, Statistics & Probability: Combination of Solids, Missing Frequency Median & Dice/Cards", summary: "Zero-mistake calculation tables and CBSE case-study practice questions." },
+    ],
+    highlights: [
+      "Every single algebra step and proof rendered in crystal-clear LaTeX math",
+      "Snap a photo of any tough NCERT Exemplar or pre-board question for step-by-step hints or solutions",
+      "1-Click Printable Class 10 Maths Master Guess Paper & Formula Sheet PDF",
+      "30 Free Study Credits on sign-in, no card required",
+    ],
+    faqs: [
+      { q: "Can students use Socratic Mode to practice Class 10 Maths without spoiling answers?", a: "Yes! Turn on Socratic 'Guide Me' Mode so AshuTeacher gives progressive hints and lets the student solve each equation step themselves." },
+    ],
+  },
+  {
+    slug: "cbse-class-10-science-important-questions-diagrams-notes",
+    category: "School & Boards",
+    title: "CBSE Class 10 Science Important Questions, Reactions, Ray Diagrams & NCERT Notes (2027)",
+    metaDescription:
+      "Score 95+ in CBSE Class 10 Science Board Exam! Chemical Equations, Acids-Bases-Salts, Carbon Compounds, Life Processes, Control & Coordination, Heredity, Light Ray Diagrams & Electricity.",
+    heroBadge: "CBSE Class 10 Boards • Science Hub",
+    h1: "CBSE Class 10 Science: Balanced Reactions, Ray Diagrams & NCERT Board Notes",
+    subtitle:
+      "Revise all 13 NCERT Class 10 Science chapters — balanced chemical equations, Carbon IUPAC & soap micelles, Human Heart/Nephron processes, Mirror/Lens ray diagrams, and Ohm's Law circuits.",
+    defaultLanguage: "en-IN",
+    defaultLevel: "Intermediate",
+    subjectLabel: "CBSE 10 Science",
+    featuredChapters: [
+      { title: "Class 10 Chemistry: Balancing Equations, Chlor-Alkali/Plaster of Paris, Metals Extraction & Carbon Compounds", summary: "Esterification, saponification, homologous series, and NCERT activity questions." },
+      { title: "Class 10 Biology: Life Processes (Heart, Nephron, Photosynthesis), Hormones, Reproduction & Mendel's Crosses", summary: "Monohybrid/dihybrid Punnett squares, reflex arc, and board keyword checklists." },
+      { title: "Class 10 Physics: Light (Mirror/Lens Numericals & Ray Diagrams), Human Eye, Electricity & Magnetic Effects", summary: "Sign conventions, series/parallel circuit numericals, solenoid & Fleming's rules." },
+    ],
+    highlights: [
+      "Covers NCERT activities, assertion-reason MCQs, and 5-mark board case studies",
+      "Understand tricky concepts calmly in Hinglish, Hindi, Odia, or English voice",
+      "Generate a Complete Class 10 Science Master Guess Paper PDF + Mock Quiz",
+      "Starts free with 30 Study Credits (no credit card required)",
+    ],
+    faqs: [
+      { q: "Does AshuTeacher cover CBSE Class 10 Assertion-Reason and Case-Based questions?", a: "Yes — generate timed Class 10 Science MCQ/Assertion-Reason quizzes in the Practice Arena or build a complete Master Guess Paper PDF in 1 click." },
+    ],
+  },
 ];
 
 export function getSeoLandingPageBySlug(slug: string): SeoLandingPage | undefined {
