@@ -16,6 +16,8 @@ import {
   getSeoLandingPageBySlug,
 } from "@/lib/seo-pages";
 import { ExploreConversionStrip } from "@/components/ExploreConversionStrip";
+import { getExamBySeoSlug } from "@/lib/global-exam-radar";
+import { ExamReadinessDrill } from "@/components/ExamReadinessDrill";
 
 export function generateStaticParams() {
   return SEO_LANDING_PAGES.map((p) => ({ slug: p.slug }));
@@ -62,6 +64,7 @@ export default async function ExploreLandingPage({
   const { slug } = await params;
   const page = getSeoLandingPageBySlug(slug);
   if (!page) notFound();
+  const matchedRadarExam = getExamBySeoSlug(page.slug);
 
   const currentIdx = Math.max(
     0,
@@ -196,13 +199,17 @@ export default async function ExploreLandingPage({
         </div>
       </header>
 
-      {/* High-Intent Exam-Night Master Guess Paper PDF & ₹29 UPI Conversion Strip */}
+      {/* High-Intent Exam-Night Master Guess Paper PDF & Localized Conversion Strip */}
       <ExploreConversionStrip
         subjectLabel={page.subjectLabel}
         defaultLanguage={page.defaultLanguage}
         defaultLevel={page.defaultLevel}
         slug={page.slug}
+        preferredCurrency={matchedRadarExam?.currencyCode}
       />
+
+      {/* Zero-Login Interactive 5-Question Exam Readiness Drill (When Matched on Global Exam Radar) */}
+      {matchedRadarExam && <ExamReadinessDrill exam={matchedRadarExam} />}
 
       {/* Featured Interactive Chapters */}
       <section className="space-y-4">

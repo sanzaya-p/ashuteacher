@@ -2645,6 +2645,588 @@ export const SEO_LANDING_PAGES: SeoLandingPage[] = [
       { q: "Does AshuTeacher cover CBSE Class 10 Assertion-Reason and Case-Based questions?", a: "Yes — generate timed Class 10 Science MCQ/Assertion-Reason quizzes in the Practice Arena or build a complete Master Guess Paper PDF in 1 click." },
     ],
   },
+  {
+    slug: "bangladesh-ssc-2027-physics-higher-math-suggestion-solved-bengali",
+    category: "World National Exams (Localized)",
+    htmlLang: "bn",
+    title: "বাংলাদেশ SSC 2027 পদার্থবিজ্ঞান, উচ্চতর গণিত ও রসায়ন সাজেশন ও সৃজনশীল সমাধান (AI টিউটর)",
+    metaDescription:
+      "SSC 2027 পরীক্ষার শেষ মুহূর্তের প্রস্তুতি! পদার্থবিজ্ঞান, উচ্চতর গণিত, রসায়ন ও হিসাববিজ্ঞানের সৃজনশীল (CQ) ও বহুনির্বাচনি (MCQ) প্রশ্ন ধাপে ধাপে বাংলায় শিখুন লাইভ AI ভয়েস ব্ল্যাকবোর্ডে।",
+    heroBadge: "🇧🇩 বাংলাদেশ SSC 2027 • বাংলা AI ব্ল্যাকবোর্ড",
+    h1: "SSC 2027 সাজেশন ও সৃজনশীল সমাধান: পদার্থবিজ্ঞান, উচ্চতর গণিত ও রসায়ন",
+    subtitle:
+      "জানুয়ারি ২০২৭ SSC পরীক্ষার আগে গতি, চলবিদ্যুৎ, ত্রিকোণমিতি, অসীম ধারা, মোলের ধারণা ও জৈব যৌগের কঠিন সৃজনশীল প্রশ্ন ধাপে ধাপে বাংলায় বুঝুন এবং প্রিন্টেবল Master Guess Paper PDF তৈরি করুন।",
+    defaultLanguage: "bn-BD",
+    defaultLevel: "Intermediate",
+    subjectLabel: "BD SSC 2027 (বাংলা)",
+    featuredChapters: [
+      { title: "SSC পদার্থবিজ্ঞান ২০২৭: গতি, বল, কাজ-ক্ষমতা-শক্তি, আলোর প্রতিফলন ও চলবিদ্যুৎ সৃজনশীল", summary: "বোর্ড পরীক্ষার নিশ্চিত গাণিতিক সমস্যা ও সূত্রের ব্যাখ্যা।" },
+      { title: "SSC উচ্চতর গণিত ২০২৭: অসীম ধারা, দ্বিপদী বিস্তৃতি, ত্রিকোণমিতি ও স্থানাঙ্ক জ্যামিতি", summary: "ধাপে ধাপে LaTeX গাণিতিক প্রমাণ ও সৃজনশীল সমাধান।" },
+      { title: "SSC রসায়ন ও হিসাববিজ্ঞান ২০২৭: মোলের ধারণা, জৈব যৌগ, জাবেদা ও আর্থিক বিবরণী", summary: "রাসায়নিক বিক্রিয়া, গাণিতিক ছক ও বহুনির্বাচনি অনুশীলন।" },
+    ],
+    highlights: [
+      "সম্পূর্ণ বাংলায় (বাংলা লিপি) ধাপে ধাপে সৃজনশীল ও গাণিতিক সমাধান",
+      "যেকোনো বোর্ড প্রশ্ন বা টেস্ট পেপারের ছবি/PDF আপলোড করলেই তাৎক্ষণিক উত্তর",
+      "নিজের প্রস্তুতি যাচাই করতে ফ্রি ৫-প্রশ্নের SSC 2027 স্পিড কুইজ (লগইন ছাড়াই)",
+      "সাইন-আপে ৩০টি ফ্রি স্টাডি ক্রেডিট — কোনো কার্ড লাগবে না",
+    ],
+    faqs: [
+      { q: "SSC 2027 এর সৃজনশীল (CQ) ও গাণিতিক সমস্যা কি বাংলায় সমাধান করা যাবে?", a: "হ্যাঁ! AshuTeacher-এ বাংলা (Bangladesh) সিলেক্ট করে যেকোনো অধ্যায় বা টেস্ট পেপারের ছবি দিলে ধাপে ধাপে বাংলায় ব্যাখ্যা ও প্রিন্টেবল PDF পাওয়া যায়।" },
+    ],
+  },
+  {
+    slug: "bangladesh-hsc-2027-calculus-organic-chemistry-physics-bengali",
+    category: "World National Exams (Localized)",
+    htmlLang: "bn",
+    title: "বাংলাদেশ HSC 2027 ও BUET/DU ভর্তি: ক্যালকুলাস, পদার্থবিজ্ঞান ও জৈব রসায়ন AI টিউটর",
+    metaDescription:
+      "HSC 2027 বিজ্ঞান ও ব্যবসায় শিক্ষা শিক্ষার্থীদের জন্য উচ্চতর গণিত (অন্তরীকরণ, যোগজীকরণ, ম্যাট্রিক্স), ভেক্টর, তড়িৎ, জৈব রসায়ন ও ICT প্রোগ্রামিং (C/HTML) লাইভ বাংলা ভয়েস ব্ল্যাকবোর্ডে শিখুন।",
+    heroBadge: "🇧🇩 বাংলাদেশ HSC 2027 & BUET/DU",
+    h1: "HSC 2027 উচ্চতর গণিত, পদার্থবিজ্ঞান, জৈব রসায়ন ও ICT — বাংলা AI ব্ল্যাকবোর্ড",
+    subtitle:
+      "অন্তরীকরণ-যোগজীকরণ, ভেক্টর, স্থির/চল তড়িৎ, জৈব রসায়নের নামীয় বিক্রিয়া (অ্যালডল, ক্যানিজারো) এবং HSC ICT-এর C প্রোগ্রামিং ও লজিক গেট বাংলায় সহজভাবে আয়ত্ত করুন।",
+    defaultLanguage: "bn-BD",
+    defaultLevel: "Advanced",
+    subjectLabel: "BD HSC 2027 (বাংলা)",
+    featuredChapters: [
+      { title: "HSC উচ্চতর গণিত: ম্যাট্রিক্স ও নির্ণায়ক, অন্তরীকরণ (Differentiation) ও যোগজীকরণ (Integration)", summary: "বোর্ড ও BUET/DU ভর্তি পরীক্ষার উচ্চ-মানের ক্যালকুলাস সমাধান।" },
+      { title: "HSC পদার্থবিজ্ঞান ও জৈব রসায়ন: ভেক্টর, তাপগতিবিদ্যা, তড়িৎ ও অ্যারোমেটিক বিক্রিয়া", summary: "ক্রিয়া-কৌশল (Mechanism), সূত্র ও গাণিতিক সৃজনশীল ব্যাখ্যা।" },
+      { title: "HSC ICT সম্পূর্ণ: সংখ্যা পদ্ধতি, লজিক গেট, HTML টেবিল ও C প্রোগ্রামিং (লুপ ও অ্যারে)", summary: "কোড ও সার্কিট ডায়াগ্রামসহ পরীক্ষায় নিশ্চিত কমন টপিক।" },
+    ],
+    highlights: [
+      "উচ্চমাধ্যমিক ও ভর্তি পরীক্ষার কঠিন STEM টপিক বাংলায় লাইভ ভয়েসসহ",
+      "যেকোনো বোর্ড প্রশ্নপত্রের ছবি তুলে ধাপে ধাপে সমাধান দেখুন",
+      "১ ক্লিকে প্রিন্টেবল HSC 2027 Master Guess Paper PDF তৈরি করুন",
+      "শুরু করুন ৩০টি ফ্রি ক্রেডিট নিয়ে (কোনো কার্ডের প্রয়োজন নেই)",
+    ],
+    faqs: [
+      { q: "HSC ICT-এর C প্রোগ্রামিং ও লজিক গেট কি এখানে শেখা যাবে?", a: "অবশ্যই — AshuTeacher বাংলায় সংখ্যা রূপান্তর, সত্যক সারণি, HTML ও C প্রোগ্রাম লাইন-বাই-লাইন বুঝিয়ে দেয়।" },
+    ],
+  },
+  {
+    slug: "odisha-chse-plus-2-bse-matric-2027-physics-maths-odia-notes",
+    category: "Regional Languages",
+    htmlLang: "or",
+    title: "ଓଡ଼ିଶା CHSE +2 ଓ BSE ମାଟ୍ରିକ୍ 2027 ପଦାର୍ଥ ବିଜ୍ଞାନ, ଗଣିତ ଓ ରସାୟନ ଗୁରୁତ୍ୱପୂର୍ଣ୍ଣ ପ୍ରଶ୍ନ (Odia AI)",
+    metaDescription:
+      "ଓଡ଼ିଶା CHSE +2 (Science/Commerce/Arts) ଓ BSE 10th Matric 2027 ପରୀକ୍ଷା ପାଇଁ ପଦାର୍ଥ ବିଜ୍ଞାନ, ଗଣିତ, ରସାୟନ ଓ ଆକାଉଣ୍ଟାନ୍ସିର ସମ୍ପୂର୍ଣ୍ଣ ନୋଟ୍ସ ଓ ସମାଧାନ ଓଡ଼ିଆ ଓ ସମ୍ବଲପୁରୀରେ ପାଆନ୍ତୁ।",
+    heroBadge: "🇮🇳 ଓଡ଼ିଶା CHSE +2 & BSE Matric 2027",
+    h1: "ଓଡ଼ିଶା CHSE +2 ଓ ମାଟ୍ରିକ୍ 2027: ଓଡ଼ିଆ AI ଭଏସ୍ ବ୍ଲାକବୋର୍ଡ ଓ ଗେସ୍ ପେପର୍ PDF",
+    subtitle:
+      "ଫେବୃଆରୀ-ମାର୍ଚ୍ଚ ୨୦୨୭ ଓଡ଼ିଶା ବୋର୍ଡ ପରୀକ୍ଷା ପୂର୍ବରୁ Gauss Law, Kirchhoff, Matrices, Calculus, Organic Chemistry ଏବଂ ମାଟ୍ରିକ୍ ଗଣିତ/ବିଜ୍ଞାନ ଓଡ଼ିଆ ଓ ସମ୍ବଲପୁରୀରେ ସହଜରେ ପଢ଼ନ୍ତୁ।",
+    defaultLanguage: "or-IN",
+    defaultLevel: "Intermediate",
+    subjectLabel: "Odisha CHSE +2 (ଓଡ଼ିଆ)",
+    featuredChapters: [
+      { title: "CHSE +2 Physics (ଓଡ଼ିଆରେ): Gauss Law, Kirchhoff Rules, Transformer, Optics ଓ Semiconductors", summary: "୭-ମାର୍କ ଲଙ୍ଗ୍ କ୍ୱେଶ୍ଚିନ୍ ଡେରିଭେସନ୍ ଓ ନ୍ୟୁମେରିକାଲ୍ ସମାଧାନ।" },
+      { title: "CHSE +2 Mathematics (ଓଡ଼ିଆରେ): Matrices, Continuity, Integration, Vectors ଓ Linear Programming", summary: "ପ୍ରତିଟି ଗଣିତ ସୋପାନ ସ୍ପଷ୍ଟ LaTeX ଓ ଓଡ଼ିଆ ବ୍ୟାଖ୍ୟା ସହିତ।" },
+      { title: "BSE ଓଡ଼ିଶା ମାଟ୍ରିକ୍ (10th) 2027: ଦ୍ୱିଘାତ ସମୀକରଣ, ତ୍ରିକୋଣମିତି, ଜ୍ୟାମିତି ଓ ରାସାୟନିକ ପ୍ରତିକ୍ରିୟା", summary: "ଓଡ଼ିଶା ମାଧ୍ୟମିକ ବୋର୍ଡ ପାଇଁ ସର୍ବାଧିକ ସମ୍ଭାବ୍ୟ ପ୍ରଶ୍ନ ଓ ଉତ୍ତର।" },
+    ],
+    highlights: [
+      "ଓଡ଼ିଆ (ଓଡ଼ିଆ ଲିପି) ଏବଂ ସମ୍ବଲପୁରୀରେ ଉଚ୍ଚତର ବିଜ୍ଞାନ ଓ ଗଣିତର ପ୍ରଥମ AI ବ୍ଲାକବୋର୍ଡ",
+      "ପୁରୁଣା CHSE/BSE ପ୍ରଶ୍ନପତ୍ରର ଫଟୋ ଅପଲୋଡ୍ କରି ତୁରନ୍ତ ସମ୍ପୂର୍ଣ୍ଣ ଉତ୍ତର ପାଆନ୍ତୁ",
+      "₹29 UPI (GPay / PhonePe / Paytm) ରେ ସମ୍ପୂର୍ଣ୍ଣ Master Guess Paper PDF",
+      "ସାଇନ୍-ଅପ୍‌ରେ ୩୦ଟି ମାଗଣା କ୍ରେଡିଟ୍ — କୌଣସି କାର୍ଡ ଦରକାର ନାହିଁ",
+    ],
+    faqs: [
+      { q: "CHSE +2 Science ର କଠିନ Physics ଓ Calculus କ'ଣ ଓଡ଼ିଆରେ ବୁଝିହେବ?", a: "ହଁ! AshuTeacher ପ୍ରତ୍ୟେକ ଇଂରାଜୀ ଫର୍ମୁଲା ଓ LaTeX ସମୀକରଣକୁ ଅତି ସରଳ ଓଡ଼ିଆ କିମ୍ବା ସମ୍ବଲପୁରୀ ଭାଷାରେ ବୁଝାଇଦିଏ।" },
+    ],
+  },
+  {
+    slug: "west-bengal-wbchse-hs-madhyamik-2027-science-maths-bengali",
+    category: "Regional Languages",
+    htmlLang: "bn",
+    title: "পশ্চিমবঙ্গ WBCHSE উচ্চ মাধ্যমিক ও মাধ্যমিক 2027 সাজেশন — পদার্থবিদ্যা, গণিত ও রসায়ন (বাংলা AI)",
+    metaDescription:
+      "পশ্চিমবঙ্গ উচ্চ মাধ্যমিক (HS) ও মাধ্যমিক (WBBSE) 2027 পরীক্ষার জন্য পদার্থবিদ্যা, গণিত (ক্যালকুলাস, ভেক্টর), জৈব রসায়ন ও অ্যাকাউন্ট্যান্সির সম্পূর্ণ নোটস ও সাজেশন বাংলায়।",
+    heroBadge: "🇮🇳 West Bengal WBCHSE HS & Madhyamik 2027",
+    h1: "WBCHSE উচ্চ মাধ্যমিক ও মাধ্যমিক 2027: বাংলা AI ভয়েস ব্ল্যাকবোর্ড ও সাজেশন PDF",
+    subtitle:
+      "ফেব্রুয়ারি-মার্চ ২০২৭ পরীক্ষার আগে স্থির তড়িৎ, আলোকবিজ্ঞান, ক্যালকুলাস, অর্গানিক রিঅ্যাকশন এবং মাধ্যমিকের উপপাদ্য ও ত্রিকোণমিতি ধাপে ধাপে বাংলায় আয়ত্ত করুন।",
+    defaultLanguage: "bn-IN",
+    defaultLevel: "Intermediate",
+    subjectLabel: "WBCHSE HS 2027 (বাংলা)",
+    featuredChapters: [
+      { title: "WBCHSE HS Physics & Chemistry: স্থির তড়িৎ, তড়িৎচুম্বকীয় আবেশ, জৈব নামীয় বিক্রিয়া ও রাসায়নিক গতিবিদ্যা", summary: "উচ্চ মাধ্যমিকের ৫-নম্বরের নিশ্চিত প্রমাণ ও রূপান্তর।" },
+      { title: "WBCHSE HS Mathematics: ম্যাট্রিক্স, অবকলন, সমাকলন, অবকল সমীকরণ ও ভেক্টর", summary: "ধাপে ধাপে LaTeX সমাধান এবং বোর্ডের সম্ভাব্য অঙ্ক।" },
+      { title: "WBBSE মাধ্যমিক 2027: জ্যামিতি উপপাদ্য, দ্বিঘাত সমীকরণ, ত্রিকোণমিতি ও ভৌতবিজ্ঞান", summary: "মাধ্যমিক পরীক্ষার্থীদের জন্য ১-রাতের সম্পূর্ণ রিভিশন।" },
+    ],
+    highlights: [
+      "WBCHSE ও WBBSE সিলেবাস অনুযায়ী বাংলায় নিখুঁত ব্যাখ্যা ও নোটস",
+      "অ্যান্ড্রয়েড ফোনে প্রশ্নপত্রের ছবি তুলে সরাসরি সমাধান দেখুন",
+      "₹29 UPI (GPay / PhonePe) এর মাধ্যমে সম্পূর্ণ Master Guess Paper PDF",
+      "৩০টি ফ্রি স্টাডি ক্রেডিট — কোনো কার্ড লাগবে না",
+    ],
+    faqs: [
+      { q: "WBCHSE উচ্চ মাধ্যমিকের জৈব রসায়ন ও ক্যালকুলাস কি বাংলায় শেখা যাবে?", a: "হ্যাঁ, বাংলা (India) সিলেক্ট করে প্রতিটি সমীকরণ ও বিক্রিয়া ধাপে ধাপে বাংলায় বুঝুন এবং PDF প্রিন্ট করুন।" },
+    ],
+  },
+  {
+    slug: "maharashtra-hsc-ssc-2027-physics-maths-chemistry-marathi-notes",
+    category: "Regional Languages",
+    htmlLang: "mr",
+    title: "महाराष्ट्र बोर्ड HSC (12वी) व SSC (10वी) 2027 महत्त्वाचे प्रश्न व नोट्स — भौतिकशास्त्र, गणित (मराठी AI)",
+    metaDescription:
+      "महाराष्ट्र राज्य मंडळ HSC 12वी व SSC 10वी 2027 बोर्ड परीक्षेसाठी Rotational Dynamics, Thermodynamics, Calculus, Organic Chemistry आणि बीजगणित-भूमिती मराठीत शिका AI व्हॉइस ब्लॅकबोर्डवर।",
+    heroBadge: "🇮🇳 महाराष्ट्र HSC & SSC 2027 • मराठी AI",
+    h1: "महाराष्ट्र HSC (12वी) व SSC (10वी) 2027: मराठी AI व्हॉइस ब्लॅकबोर्ड व गेस पेपर PDF",
+    subtitle:
+      "फेब्रुवारी-मार्च २०२७ बोर्ड परीक्षेसाठी भौतिकशास्त्र, गणित, रसायनशास्त्र, अकाउंटन्सी आणि MHT-CET चे कठीण प्रकरणे सोप्या मराठीत समजावून घ्या व Master Guess Paper PDF डाउनलोड करा.",
+    defaultLanguage: "mr-IN",
+    defaultLevel: "Intermediate",
+    subjectLabel: "Maharashtra HSC 2027 (मराठी)",
+    featuredChapters: [
+      { title: "HSC 12वी Physics (मराठीत): Rotational Dynamics, Thermodynamics, Wave Optics व AC Circuits", summary: "बोर्डाचे ३ व ४ मार्कांचे हमखास डेरिव्हेशन्स आणि न्यूमेरिकल्स." },
+      { title: "HSC 12वी Maths & Chemistry: Logic, Matrices, Integration, Ionic Equilibria व Named Reactions", summary: "LaTeX समीकरणे आणि MHT-CET शॉर्टकट्ससह सोपे स्पष्टीकरण." },
+      { title: "SSC 10वी (मराठीत): वर्गसमीकरणे, भूमिती प्रमेये (Pythagoras/BPT) व विज्ञान भाग १-२", summary: "१०वी बोर्डातील वारंवार विचारले जाणारे प्रश्न व आकृत्या." },
+    ],
+    highlights: [
+      "महाराष्ट्र बोर्ड HSC, SSC व MHT-CET साठी मराठीतील प्रगत STEM AI शिक्षक",
+      "कोणत्याही मागील बोर्ड पेपरचा फोटो अपलोड करून पूर्ण पायरी-पायरीने उत्तर मिळवा",
+      "फक्त ₹29 UPI मध्ये संपूर्ण Master Guess Paper PDF अनलॉक करा",
+      "मोफत ३० स्टडी क्रेडिट्स — कार्डची गरज नाही",
+    ],
+    faqs: [
+      { q: "महाराष्ट्र HSC 12वी चे इंग्रजी माध्यम विज्ञान मराठीत समजू शकते का?", a: "होय! AshuTeacher सर्व इंग्रजी वैज्ञानिक संज्ञा आणि LaTeX सूत्रे अचूक ठेवून संपूर्ण संकल्पना सोप्या मराठीत समजावून सांगते." },
+    ],
+  },
+  {
+    slug: "gujarat-gseb-std-12-10-2027-science-maths-gujarati-notes",
+    category: "Regional Languages",
+    htmlLang: "gu",
+    title: "ગુજરાત GSEB ધોરણ 12 અને 10 બોર્ડ 2027 IMP પ્રશ્નો — ભૌતિકવિજ્ઞાન, ગણિત, રસાયણવિજ્ઞાન (Gujarati AI)",
+    metaDescription:
+      "GSEB Std 12 Science/Commerce અને Std 10 (SSC) 2027 બોર્ડ પરીક્ષા માટે IMP દાખલા, થીયરી, ઓર્ગેનિક પ્રક્રિયાઓ, એકાઉન્ટ્સ અને GUJCET તૈયારી ગુજરાતી AI વોઇસ બ્લેકબોર્ડ પર કરો.",
+    heroBadge: "🇮🇳 ગુજરાત GSEB Std 12 & 10 (2027)",
+    h1: "GSEB ધોરણ 12 અને 10 બોર્ડ 2027: ગુજરાતી AI વોઇસ બ્લેકબોર્ડ અને IMP પેપર PDF",
+    subtitle:
+      "ફેબ્રુઆરી-માર્ચ ૨૦૨૭ GSEB બોર્ડ અને GUJCET પહેલાં Electrostatics, Optics, Calculus, Organic Chemistry અને Accounts ના બધા જ IMP પ્રશ્નો શુદ્ધ ગુજરાતીમાં સમજો.",
+    defaultLanguage: "gu-IN",
+    defaultLevel: "Intermediate",
+    subjectLabel: "Gujarat GSEB 2027 (ગુજરાતી)",
+    featuredChapters: [
+      { title: "GSEB ધોરણ 12 ભૌતિકવિજ્ઞાન અને રસાયણવિજ્ઞાન: ગાઉસનો નિયમ, કિર્ચોફ, નર્ન્સ્ટ સમીકરણ અને ઓર્ગેનિક પ્રક્રિયાઓ", summary: "બોર્ડના 3 અને 4 ગુણના મોસ્ટ IMP દાખલા અને થીયરી." },
+      { title: "GSEB ધોરણ 12 ગણિત અને નામાના મૂળતત્વો (Accounts): સંકલન, શ્રેણિક, શેરમૂડી અને રોકડ પ્રવાહ પત્રક", summary: "સ્ટેપ-બાય-સ્ટેપ LaTeX ગણતરી અને એકાઉન્ટ્સના કોષ્ટકો." },
+      { title: "GSEB ધોરણ 10 બોર્ડ 2027: ત્રિકોણમિતિ, પાયથાગોરસ/થેલ્સ પ્રમેય, કાર્બન સંયોજનો અને વિદ્યુત", summary: "ધોરણ 10 બોર્ડમાં 90+ લાવવા માટેનું 1-રાતનું રિવિઝન." },
+    ],
+    highlights: [
+      "ગુજરાતી લિપિમાં ધોરણ 10, 12 Science/Commerce અને GUJCET નો પ્રથમ AI બ્લેકબોર્ડ",
+      "કોઈપણ જૂના GSEB પેપરનો ફોટો અપલોડ કરી તરત જ સંપૂર્ણ ઉકેલ મેળવો",
+      "₹29 UPI (GPay / PhonePe) દ્વારા સંપૂર્ણ IMP Master Guess Paper PDF",
+      "સાઇન-અપ પર 30 ફ્રી સ્ટડી ક્રેડિટ્સ — કોઈ કાર્ડ જરૂરી નથી",
+    ],
+    faqs: [
+      { q: "શું GSEB બોર્ડના દાખલા અને પ્રમેય ગુજરાતીમાં સ્ટેપ-બાય-સ્ટેપ સમજાવશે?", a: "હા! AshuTeacher ગુજરાતીમાં દરેક સૂત્ર અને ગણતરી સ્પષ્ટ રીતે બ્લેકબોર્ડ પર લખીને વોઇસ સાથે સમજાવે છે." },
+    ],
+  },
+  {
+    slug: "tamil-nadu-12th-10th-samacheer-2027-physics-maths-tamil-notes",
+    category: "Regional Languages",
+    htmlLang: "ta",
+    title: "தமிழ்நாடு 12th (+2) & 10th Samacheer 2027 முக்கிய வினாக்கள் — இயற்பியல், கணிதம், வேதியியல் (Tamil AI)",
+    metaDescription:
+      "தமிழ்நாடு சமச்சீர் கல்வி +2 & 10ம் வகுப்பு 2027 பொதுத்தேர்வுக்கு இயற்பியல், கணிதம் (Matrices, Calculus, Complex Numbers), வேதியியல் & கணக்குப்பதிவியல் தமிழில் AI குரல் கரும்பலகையில் படியுங்கள்.",
+    heroBadge: "🇮🇳 தமிழ்நாடு +2 & 10th Samacheer 2027",
+    h1: "தமிழ்நாடு +2 & 10ம் வகுப்பு 2027: தமிழ் AI குரல் கரும்பலகை & முக்கிய வினா PDF",
+    subtitle:
+      "மார்ச் 2027 பொதுத்தேர்வுக்கு 5-மதிப்பெண் இயற்பியல் நிரூபணங்கள், கணிதத் தொகுப்பு, கரிம வேதியியல் வினைகள் மற்றும் 10ம் வகுப்பு கணிதத்தைத் தமிழில் தெளிவாகக் கற்றுக்கொள்ளுங்கள்.",
+    defaultLanguage: "ta-IN",
+    defaultLevel: "Intermediate",
+    subjectLabel: "Tamil Nadu +2 2027 (தமிழ்)",
+    featuredChapters: [
+      { title: "TN +2 இயற்பியல் (தமிழில்): நிலைமின்னியல், மின்னோட்டவியல், காந்தவியல் & ஒளியியல் 5-மதிப்பெண் வினாக்கள்", summary: "பொதுத்தேர்வில் அடிக்கடி கேட்கப்படும் நிரூபணங்கள் & கணக்குகள்." },
+      { title: "TN +2 கணிதம் & வேதியியல்: அணிகள், கலப்பெண்கள், தொகை நுண்கணிதம் & கரிம வினைகள்", summary: "தெளிவான LaTeX சமன்பாடுகள் மற்றும் படிப்படியான தீர்வுகள்." },
+      { title: "TN 10th சமச்சீர் 2027: உறவுகளும் சார்புகளும், முக்கோணவியல், வடிவியல் & அறிவியல் கணக்குகள்", summary: "100/100 எடுக்க உதவும் முழுமையான மாதிரி வினா-விடை PDF." },
+    ],
+    highlights: [
+      "தமிழ்நாடு சமச்சீர் கல்வி பாடத்திட்டத்திற்கு ஏற்ப சுத்தமான தமிழில் AI விளக்கம்",
+      "கடந்த ஆண்டு வினாத்தாள் PDF/புகைப்படம் பதிவேற்றினால் உடனடி தீர்வு",
+      "₹29 UPI மூலம் முழுமையான Master Guess Paper PDF உடனே பெறுங்கள்",
+      "இலவசமாக 30 Study Credits — கிரெடிட் கார்டு தேவையில்லை",
+    ],
+    faqs: [
+      { q: "தமிழ்நாடு +2 பொதுத்தேர்வு 5-மதிப்பெண் கணக்குகள் தமிழில் கிடைக்குமா?", a: "ஆம்! AshuTeacher-இல் தமிழ் தேர்ந்தெடுத்து எந்தப் பாடத்தையும் படிப்படியாகக் கற்று, அச்சிடக்கூடிய PDF ஆகப் பெறலாம்." },
+    ],
+  },
+  {
+    slug: "ap-telangana-inter-2nd-year-2027-maths-physics-chemistry-telugu",
+    category: "Regional Languages",
+    htmlLang: "te",
+    title: "AP & Telangana Inter 2nd Year & SSC 2027 Important Questions — Maths 2A/2B, Physics, Chemistry (Telugu AI)",
+    metaDescription:
+      "AP (BIEAP) మరియు Telangana (TSBIE) Inter 2nd Year 2027 పరీక్షలకు Maths 2A/2B, Physics (8-Mark LAQs), Chemistry & EAMCET/EAPCET తెలుగులో AI వాయిస్ బ్లాక్‌బోర్డ్‌పై నేర్చుకోండి.",
+    heroBadge: "🇮🇳 AP & TS Inter 2nd Year 2027 (తెలుగు)",
+    h1: "AP & TS Inter 2027 (Maths 2A/2B, Physics, Chemistry): తెలుగు AI వాయిస్ బ్లాక్‌బోర్డ్",
+    subtitle:
+      "మార్చి 2027 BIEAP/TSBIE పరీక్షల కోసం 8-మార్కుల Physics LAQs, Maths 2A/2B (De Moivre's, Circles, Integration), Organic Chemistry మరియు EAPCET షార్ట్‌కట్స్ తెలుగులో సులభంగా చదవండి.",
+    defaultLanguage: "te-IN",
+    defaultLevel: "Intermediate",
+    subjectLabel: "AP/TS Inter 2027 (తెలుగు)",
+    featuredChapters: [
+      { title: "Inter Maths 2A & 2B (తెలుగులో): De Moivre's Theorem, Quadratic Equations, Circles & Definite Integration", summary: "ఖచ్చితంగా వచ్చే 7-మార్కుల LAQలు మరియు 4-మార్కుల SAQల పూర్తి పరిష్కారం." },
+      { title: "Inter Physics & Chemistry (తెలుగులో): Waves, Current Electricity, Nuclei, p-Block & Organic Conversions", summary: "8-మార్కుల డెరివేషన్లు, రియాక్షన్లు మరియు ఫార్ములా చీట్ షీట్." },
+      { title: "AP/TS 10th SSC 2027: Trigonometry, Coordinate Geometry, Chemical Equations & Electricity", summary: "10/10 GPA కోసం ముఖ్యమైన ప్రశ్నలు మరియు మాక్ క్విజ్." },
+    ],
+    highlights: [
+      "BIEAP & TSBIE పరీక్షా పద్ధతిలో 8-మార్కుల & 7-మార్కుల స్టెప్-బై-స్టెప్ సమాధానాలు",
+      "తెలుగు లేదా ఇంగ్లీష్ వాయిస్‌లో కష్టమైన గణితం & ఫిజిక్స్ సులభంగా అర్థం చేసుకోండి",
+      "₹29 UPI తో పూర్తి Inter Master Guess Paper PDF డౌన్‌లోడ్ చేసుకోండి",
+      "సైన్-అప్ చేస్తే 30 ఫ్రీ స్టడీ క్రెడిట్స్ — కార్డ్ అవసరం లేదు",
+    ],
+    faqs: [
+      { q: "Inter Maths 2A/2B మరియు Physics 8-మార్కుల ప్రశ్నలు తెలుగులో వివరిస్తుందా?", a: "అవును! ప్రతి సమీకరణాన్ని LaTeX లో స్పష్టంగా చూపిస్తూ, పూర్తి వివరణను తెలుగులో వాయిస్‌తో అందిస్తుంది." },
+    ],
+  },
+  {
+    slug: "karnataka-2nd-puc-sslc-2027-physics-maths-chemistry-kannada",
+    category: "Regional Languages",
+    htmlLang: "kn",
+    title: "ಕರ್ನಾಟಕ 2nd PUC & SSLC 2027 ಪ್ರಮುಖ ಪ್ರಶ್ನೆಗಳು — ಭೌತಶಾಸ್ತ್ರ, ಗಣಿತ, ರಸಾಯನಶಾಸ್ತ್ರ (Kannada AI)",
+    metaDescription:
+      "Karnataka KSEAB 2nd PUC ಮತ್ತು SSLC 2027 ಬೋರ್ಡ್ ಪರೀಕ್ಷೆಗಳಿಗೆ Physics 5-Mark Derivations, Matrices, Calculus, Organic Chemistry & KCET ಶಾರ್ಟ್‌ಕಟ್ಸ್ ಕನ್ನಡದಲ್ಲಿ AI ಬ್ಲ್ಯಾಕ್‌ಬೋರ್ಡ್ ಮೇಲೆ ಕಲಿಯಿರಿ.",
+    heroBadge: "🇮🇳 ಕರ್ನಾಟಕ 2nd PUC & SSLC 2027 (ಕನ್ನಡ)",
+    h1: "ಕರ್ನಾಟಕ 2nd PUC & SSLC 2027: ಕನ್ನಡ AI ವಾಯ್ಸ್ ಬ್ಲ್ಯಾಕ್‌ಬೋರ್ಡ್ & ಮಾದರಿ ಪತ್ರಿಕೆ PDF",
+    subtitle:
+      "ಮಾರ್ಚ್ 2027 KSEAB ಬೋರ್ಡ್ ಪರೀಕ್ಷೆ ಮತ್ತು KCET ಗಾಗಿ ಭೌತಶಾಸ್ತ್ರದ 5-ಅಂಕದ ನಿರೂಪಣೆಗಳು, ಕಲನಶಾಸ್ತ್ರ (Calculus), ಸಾವಯವ ರಸಾಯನಶಾಸ್ತ್ರ ಮತ್ತು SSLC ಗಣಿತವನ್ನು ಸರಳ ಕನ್ನಡದಲ್ಲಿ ಅಭ್ಯಸಿಸಿ.",
+    defaultLanguage: "kn-IN",
+    defaultLevel: "Intermediate",
+    subjectLabel: "Karnataka 2nd PUC (ಕನ್ನಡ)",
+    featuredChapters: [
+      { title: "2nd PUC Physics (ಕನ್ನಡದಲ್ಲಿ): Electrostatics, Moving Charges, AC Generator, Ray Optics & Semiconductors", summary: "ಖಚಿತ 5-ಅಂಕದ ನಿರೂಪಣೆಗಳು ಮತ್ತು ಲೆಕ್ಕಗಳ ಹಂತ-ಹಂತದ ಬಿಡಿಸುವಿಕೆ." },
+      { title: "2nd PUC Maths & Chemistry: Matrices, Integration, Differential Equations, Electrochemistry & Named Reactions", summary: "KSEAB ಅಂಕಗಳ ವಿತರಣೆ ಮತ್ತು KCET ತಂತ್ರಗಳೊಂದಿಗೆ." },
+      { title: "Karnataka SSLC (10th) 2027: Arithmetic Progressions, Triangles Theorems, Trigonometry & Science Diagrams", summary: "SSLC ಪರೀಕ್ಷೆಯಲ್ಲಿ 95+ ಗಳಿಸಲು ಸಂಪೂರ್ಣ ಪುನರಾವರ್ತನೆ." },
+    ],
+    highlights: [
+      "KSEAB 2nd PUC, SSLC ಮತ್ತು KCET ವಿದ್ಯಾರ್ಥಿಗಳಿಗಾಗಿ ಕನ್ನಡದಲ್ಲೇ ಪ್ರಗತ STEM AI ಶಿಕ್ಷಕ",
+      "ಹಳೆಯ ಪ್ರಶ್ನೆಪತ್ರಿಕೆಯ ಫೋಟೋ ಅಪ್‌ಲೋಡ್ ಮಾಡಿ ತಕ್ಷಣ ಸಂಪೂರ್ಣ ಉತ್ತರ ಪಡೆಯಿರಿ",
+      "₹29 UPI ನಲ್ಲಿ ಸಂಪೂರ್ಣ Master Guess Paper PDF ಅನ್‌ಲಾಕ್ ಮಾಡಿ",
+      "ಉಚಿತ 30 ಸ್ಟಡಿ ಕ್ರೆಡಿಟ್‌ಗಳು — ಯಾವುದೇ ಕಾರ್ಡ್ ಅಗತ್ಯವಿಲ್ಲ",
+    ],
+    faqs: [
+      { q: "2nd PUC Physics ಮತ್ತು Maths ಪ್ರಶ್ನೆಗಳನ್ನು ಕನ್ನಡದಲ್ಲಿ ಕಲಿಯಬಹುದೇ?", a: "ಹೌದು, ಕನ್ನಡ ಆಯ್ಕೆ ಮಾಡಿಕೊಂಡು ಎಲ್ಲಾ ಸೂತ್ರಗಳು ಮತ್ತು ಹಂತಗಳನ್ನು ಸ್ಪಷ್ಟ ಕನ್ನಡ ವಾಯ್ಸ್‌ನೊಂದಿಗೆ ಕಲಿಯಬಹುದು." },
+    ],
+  },
+  {
+    slug: "assam-ahsec-hs-seba-hslc-2027-science-maths-assamese-notes",
+    category: "Regional Languages",
+    htmlLang: "as",
+    title: "অসম AHSEC HS (দ্বাদশ) আৰু SEBA HSLC (মেট্ৰিক) 2027 গুৰুত্বপূৰ্ণ প্ৰশ্ন — বিজ্ঞান, গণিত (Assamese AI)",
+    metaDescription:
+      "অসম AHSEC উচ্চতৰ মাধ্যমিক (HS) আৰু SEBA HSLC মেট্ৰিক 2027 পৰীক্ষাৰ বাবে পদাৰ্থ বিজ্ঞান, গণিত (Calculus, Matrices), ৰসায়ন বিজ্ঞান আৰু ইংৰাজীৰ নোটছ অসমীয়াত AI ভইচ ব্লেকবৰ্ডত শিকক।",
+    heroBadge: "🇮🇳 অসম AHSEC HS & SEBA HSLC 2027",
+    h1: "অসম AHSEC HS আৰু SEBA মেট্ৰিক 2027: অসমীয়া AI ভইচ ব্লেকবৰ্ড আৰু গেছ পেপাৰ PDF",
+    subtitle:
+      "ফেব্ৰুৱাৰী-মাৰ্চ ২০২৭ পৰীক্ষাৰ বাবে পদাৰ্থ বিজ্ঞান, উচ্চতৰ গণিত, জৈৱ ৰসায়ন আৰু মেট্ৰিকৰ জ্যামিতি-ত্ৰিকোণমিতি অতি সহজ অসমীয়া ভাষাত বুজক আৰু Master Guess Paper PDF প্ৰিণ্ট কৰক।",
+    defaultLanguage: "as-IN",
+    defaultLevel: "Intermediate",
+    subjectLabel: "Assam AHSEC 2027 (অসমীয়া)",
+    featuredChapters: [
+      { title: "AHSEC HS Physics & Chemistry (অসমীয়াত): স্থিৰ বিদ্যুৎ, আলোক বিজ্ঞান, ৰাসায়নিক গতিবিদ্যা আৰু জৈৱ বিক্ৰিয়া", summary: "বৰ্ড পৰীক্ষাৰ নিশ্চিত ৫ নম্বৰৰ প্ৰশ্ন আৰু গাণিতিক সমস্যা।" },
+      { title: "AHSEC HS Mathematics (অসমীয়াত): মেট্ৰিক্স, অৱকলন, সমাকলন, ভেক্টৰ আৰু সম্ভাৱিতা", summary: "প্ৰতিটো অংকৰ ধাপে ধাপে LaTeX আৰু অসমীয়া ব্যাখ্যা।" },
+      { title: "SEBA HSLC মেট্ৰিক 2027: দ্বিঘাত সমীকৰণ, ত্ৰিকোণমিতি, উপপাদ্য আৰু সাধাৰণ বিজ্ঞান", summary: "মেট্ৰিকত ষ্টাৰ মাৰ্ক পাবলৈ সম্পূৰ্ণ ১-ৰাতিৰ ৰিভিজন।" },
+    ],
+    highlights: [
+      "অসমীয়া লিপিত উচ্চতৰ বিজ্ঞান আৰু গণিতৰ বাবে প্ৰথম AI ব্লেকবৰ্ড",
+      "যিকোনো পুৰণি প্ৰশ্নকাকতৰ ফটো আপলোড কৰি তৎক্ষণাত উত্তৰ পাওক",
+      "₹29 UPI ৰে সম্পূৰ্ণ Master Guess Paper PDF ডাউনলোড কৰক",
+      "চাইন-আপত ৩০টা ফ্ৰী ক্ৰেডিট — কোনো কাৰ্ডৰ প্ৰয়োজন নাই",
+    ],
+    faqs: [
+      { q: "AHSEC HS আৰু SEBA HSLC ৰ বিজ্ঞান-গণিত অসমীয়াত বুজিব পাৰিনে?", a: "নিশ্চয়! AshuTeacher-ত অসমীয়া বাছনি কৰি যিকোনো অধ্যায় ভইচসহ অসমীয়াত শিকক।" },
+    ],
+  },
+  {
+    slug: "nigeria-jamb-utme-2027-physics-chemistry-maths-past-questions-ai",
+    category: "World National Exams (Localized)",
+    htmlLang: "en",
+    title: "Nigeria JAMB UTME 2027 Past Questions & AI Voice Tutor (English, Naija Pidgin, Yoruba, Hausa, Igbo)",
+    metaDescription:
+      "Score 300+ in JAMB UTME 2027 (Mock Feb 20, Main Mar 15–25)! Practice JAMB Physics, Chemistry, Mathematics, Biology & Use of English with live step-by-step explanations in English, Nigerian Pidgin, Yoruba, Hausa or Igbo.",
+    heroBadge: "🇳🇬 Nigeria JAMB UTME 2027 • Mock Feb 20 • Main Mar 15",
+    h1: "JAMB UTME 2027 CBT Tutor: Score 300+ in Physics, Chemistry & Maths",
+    subtitle:
+      "Struggling with JAMB Physics projectiles, Organic Chemistry stoichiometry, or Calculus? Watch every past question solved step-by-step on a live Voice Blackboard in English, Nigerian Pidgin, Yoruba, Hausa, or Igbo — plus take our zero-login 5-question CBT speed drill below.",
+    defaultLanguage: "pcm-NG",
+    defaultLevel: "Advanced",
+    subjectLabel: "Nigeria JAMB 2027",
+    featuredChapters: [
+      { title: "JAMB 2027 Physics High-Yield: Projectiles, Gas Laws, Current Electricity, Lenses & Radioactivity", summary: "Fast 45-second CBT calculation shortcuts and repeated JAMB formula traps." },
+      { title: "JAMB 2027 Chemistry: Stoichiometry, Electrolysis, Acids/Bases, Equilibrium & Organic Reactions", summary: "Step-by-step balancing, Faraday's laws, and IUPAC naming drills." },
+      { title: "JAMB 2027 Mathematics & Use of English: Calculus, Matrices, Permutations, Concord & Lexis", summary: "Guaranteed high-scoring UTME question templates explained clearly." },
+    ],
+    highlights: [
+      "First AI Blackboard that breaks down tough JAMB STEM concepts in Naija Pidgin, Yoruba, Hausa, Igbo & English",
+      "Free zero-login 5-question JAMB 2027 Speed Drill with WhatsApp & Facebook scorecard",
+      "Snap a photo of any Remix/Lamlad/past JAMB question for instant step-by-step solution",
+      "30 Free Study Credits on sign-up — no credit card needed",
+    ],
+    faqs: [
+      { q: "When is JAMB UTME 2027 and can AshuTeacher explain Physics in Pidgin, Yoruba, Hausa or Igbo?", a: "JAMB UTME 2027 Mock is Feb 20 and Main UTME runs March 15–25, 2027. Pick English, Nigerian Pidgin, Yoruba, Hausa, or Igbo in the language picker to understand every formula calmly." },
+    ],
+  },
+  {
+    slug: "west-africa-waec-wassce-2027-further-maths-physics-chemistry-solved",
+    category: "World National Exams (Localized)",
+    htmlLang: "en",
+    title: "WAEC WASSCE 2027 Theory & Practical Solver: Maths, Further Maths, Physics & Chemistry AI",
+    metaDescription:
+      "Clear WAEC WASSCE 2027 (May 11 – June 18) with A1! Step-by-step theory derivations, worked numericals & past-paper solutions for Mathematics, Further Maths, Physics, Chemistry, Biology & Economics.",
+    heroBadge: "🇳🇬🇬🇭🇸🇱 WAEC WASSCE 2027 • May 11 – Jun 18",
+    h1: "WAEC WASSCE 2027 A1 Revision Hub: Theory, Further Maths & Practical Solver",
+    subtitle:
+      "Prepare for West Africa's May–June 2027 WASSCE exams with full marking-scheme theory steps, Further Maths calculus & mechanics, Organic Chemistry, and Financial Accounting explained in English, Pidgin, Yoruba, Hausa, or Igbo.",
+    defaultLanguage: "en-GB",
+    defaultLevel: "Intermediate",
+    subjectLabel: "WAEC WASSCE 2027",
+    featuredChapters: [
+      { title: "WAEC 2027 Mathematics & Further Maths: Circle Theorems, Trigonometry, Calculus, Vectors & Mechanics", summary: "Full step-by-step WAEC Paper 2 theory proofs to earn every method mark." },
+      { title: "WAEC 2027 Physics & Chemistry: Waves, Electricity, Volumetric Titration & Organic Synthesis", summary: "Alternative-to-practical calculations, graph slopes, and balanced equations." },
+      { title: "WAEC 2027 Biology & Economics: Genetics Crosses, Ecology, Elasticity & National Income", summary: "Clean labeled concepts and essay structures examiners reward." },
+    ],
+    highlights: [
+      "Written strictly to WAEC Paper 2 theory marking-scheme standards (M-marks & A-marks)",
+      "Upload photos of past WAEC question papers for instant full worked solutions",
+      "Switch explanations to English, Nigerian Pidgin, Yoruba, Hausa, or Igbo",
+      "30 Free Study Credits on signup + Printable Master Guess Paper PDF",
+    ],
+    faqs: [
+      { q: "Does AshuTeacher cover WAEC Paper 2 Theory and Alternative-to-Practical questions?", a: "Yes — upload a photo of any WAEC theory or practical question paper in Solver mode to get step-by-step calculations, diagrams, and full marking-scheme explanations." },
+    ],
+  },
+  {
+    slug: "philippines-prc-let-2027-profed-gened-reviewer-taglish-ai",
+    category: "World National Exams (Localized)",
+    htmlLang: "tl",
+    title: "PRC LET (LEPT) March 2027 Free AI Reviewer — ProfEd, GenEd & Majorship (Taglish / English)",
+    metaDescription:
+      "Pass the March 21, 2027 PRC LET (LEPT) on your first take! Interactive ProfEd (Assessment, Theories, RA 7836), GenEd (Math, English, Rizal) & Majorship drills with clear Taglish/English rationalizations.",
+    heroBadge: "🇵🇭 Philippines PRC LET • March 21, 2027",
+    h1: "PRC LET (LEPT) March 2027 Reviewer: ProfEd, GenEd & Majorship AI Coach",
+    subtitle:
+      "Review smarter than ₱10,000 review centers! Practice Board-style ProfEd, GenEd, and Majorship questions with crystal-clear Taglish or English rationalizations, take our zero-login 5-Q drill below, and print your Master Reviewer PDF.",
+    defaultLanguage: "fil-PH",
+    defaultLevel: "Advanced",
+    subjectLabel: "PH PRC LET 2027",
+    featuredChapters: [
+      { title: "LET 2027 ProfEd Core: Piaget/Vygotsky/Erikson, Assessment (Item Analysis), Curriculum & RA 7836/4670", summary: "High-frequency situational board scenarios with exact PRC rationalization keys." },
+      { title: "LET 2027 GenEd Mastery: Mathematics in the Modern World, Purposive Communication, Science & Rizal (RA 1425)", summary: "Fast computation tricks, grammar rules, and Philippine Constitution essentials." },
+      { title: "LET 2027 Majorship Focus: English, Mathematics, Biological/Physical Sciences, Social Studies & TLE", summary: "Deep-dive conceptual lessons and active-recall 3D flashcards." },
+    ],
+    highlights: [
+      "Clear Taglish & English rationalizations explaining WHY each option is right or wrong",
+      "Zero-login 5-question PRC LET Speed Drill below — share your score in LET Facebook groups!",
+      "Upload photos of printed LET review books/drills for instant AI rationalizations",
+      "30 Free Study Credits on sign-up + affordable one-time Peso passes (zero subscriptions)",
+    ],
+    faqs: [
+      { q: "When is the 2027 PRC LET and does AshuTeacher explain rationalizations in Taglish?", a: "Batch 1 of the 2027 PRC LET is on March 21, 2027 (Batch 2 on Sept 19, 2027). Select Filipino/Tagalog to get natural Taglish explanations for ProfEd, GenEd, and Majorship." },
+    ],
+  },
+  {
+    slug: "philippines-prc-nle-nursing-2027-np1-np5-reviewer-taglish-ai",
+    category: "World National Exams (Localized)",
+    htmlLang: "tl",
+    title: "PNLE Nursing Board Exam May 2027 AI Reviewer — NP1–NP5 Med-Surg, OB, Pedia & Pharma (Taglish)",
+    metaDescription:
+      "Top the May 17–18, 2027 Philippine Nurse Licensure Exam (PNLE)! Master NP1–NP5: ABG analysis, Fluid & Electrolytes, Maternal/Child, Pharmacology, Psychiatric Nursing & RA 9173 in Taglish or English.",
+    heroBadge: "🇵🇭 Philippines PNLE Nursing • May 17–18, 2027",
+    h1: "PNLE May 2027 Nursing Board AI Reviewer: NP1–NP5 Rationalizations (Taglish)",
+    subtitle:
+      "Master Nursing Priority (ABC / Maslow), ABG interpretation, MgSO4 & Digoxin antidotes, OB/Pedia stages, and Med-Surg pathophysiology on a live Voice Blackboard in Taglish or English.",
+    defaultLanguage: "fil-PH",
+    defaultLevel: "Advanced",
+    subjectLabel: "PH PNLE Nursing 2027",
+    featuredChapters: [
+      { title: "PNLE NP3 & NP4 Med-Surg: ABG Analysis, Fluid & Electrolytes, Cardiac/ECG & Respiratory Priorities", summary: "NCLEX/PNLE-style prioritization frameworks and lethal lab-value red flags." },
+      { title: "PNLE NP2 Maternal & Child Health: Stages of Labor, Preeclampsia, APGAR & Pediatric Communicable Diseases", summary: "High-yield OB/Pedia tables and drug toxicity antidotes." },
+      { title: "PNLE NP1 & NP5: Community Health (DOH Programs), Psychiatric Nursing Communication & Jurisprudence (RA 9173)", summary: "Therapeutic communication rules, defense mechanisms, and nursing ethics." },
+    ],
+    highlights: [
+      "Built for Future RNs — explains tough pathophysiology & pharmacology in crisp Taglish/English",
+      "Free zero-login 5-question PNLE Nursing Board Drill right on this page",
+      "1-Click Printable NP1–NP5 Master Reviewer PDF + 3D Drug/Lab Flashcards",
+      "30 Free Study Credits on sign-in, no credit card required",
+    ],
+    faqs: [
+      { q: "Does AshuTeacher cover all 5 PNLE Nursing Practice areas (NP1 to NP5)?", a: "Yes — type any NP1–NP5 topic or upload a nursing practice test photo to get step-by-step rationalizations, priority rules, and printable cheat sheets." },
+    ],
+  },
+  {
+    slug: "nepal-see-2083-neb-class-12-optional-maths-science-nepali-notes",
+    category: "World National Exams (Localized)",
+    htmlLang: "ne",
+    title: "नेपाल SEE २०८३ र कक्षा १२ (NEB) — Optional Maths, Science, Calculus र Accountancy (नेपाली AI)",
+    metaDescription:
+      "नेपाल SEE २०८३ (चैत) र कक्षा १२ NEB (वैशाख) परीक्षाको लागि Compulsory/Optional Maths, Science, Physics, Organic Chemistry र Accountancy नेपाली AI भ्वाइस ब्ल्याकबोर्डमा सिक्नुहोस्।",
+    heroBadge: "🇳🇵 नेपाल SEE २०८३ & NEB कक्षा १२",
+    h1: "नेपाल SEE २०८३ र NEB कक्षा १२: नेपाली AI भ्वाइस ब्ल्याकबोर्ड र मोडल प्रश्न PDF",
+    subtitle:
+      "SEE को Optional Maths (Matrices, Trigonometry, Vectors), Compulsory Maths, Science र कक्षा १२ NEB को Calculus, Mechanics र Accountancy सरल नेपाली भाषामा बुझ्नुहोस् र Master Guess Paper PDF बनाउनुहोस्।",
+    defaultLanguage: "ne-IN",
+    defaultLevel: "Intermediate",
+    subjectLabel: "Nepal SEE & NEB (नेपाली)",
+    featuredChapters: [
+      { title: "SEE २०८३ Optional & Compulsory Maths (नेपालीमा): Trigonometry Proofs, Matrices, Vectors & Compound Interest", summary: "बोर्ड परीक्षामा सधैं सोधिने ४ र ५ अंकका गणित प्रश्नहरूको स्पष्ट समाधान।" },
+      { title: "SEE २०८३ Science: गुरुत्वाकर्षण, चाप, प्रकाश (Lens), विद्युत, आनुवंशिकी (Genetics) र रसायनशास्त्र", summary: "सूत्र, कारण दिनुहोस् र संख्यात्मक समस्याहरूको नेपाली व्याख्या।" },
+      { title: "NEB कक्षा १२ (Science & Management): Calculus, Modern Physics, Organic Chemistry & Financial Accounting", summary: "NEB र IOE Pulchowk इन्जिनियरिङ प्रवेश परीक्षाको आधारभूत तयारी।" },
+    ],
+    highlights: [
+      "नेपाली लिपिमा SEE, NEB र IOE को लागि उच्चस्तरीय गणित र विज्ञान सिकाउने AI ब्ल्याकबोर्ड",
+      "लगइन बिना नै तलको ५-प्रश्नको निःशुल्क SEE/NEB तयारी क्विज खेल्नुहोस्",
+      "जुनसुकै प्रश्नपत्रको फोटो अपलोड गरी तुरुन्तै चरणबद्ध समाधान पाउनुहोस्",
+      "साइन-अपमा ३० निःशुल्क स्टडी क्रेडिट — कुनै कार्ड चाहिँदैन",
+    ],
+    faqs: [
+      { q: "के SEE Optional Maths र NEB Class 12 Calculus नेपालीमा बुझ्न सकिन्छ?", a: "हो! AshuTeacher ले हरेक LaTeX गणितीय चरण र वैज्ञानिक नियमलाई सरल नेपाली भाषामा बुझाउँछ।" },
+    ],
+  },
+  {
+    slug: "indonesia-utbk-snbt-2027-penalaran-matematika-tps-soal-pembahasan",
+    category: "World National Exams (Localized)",
+    htmlLang: "id",
+    title: "UTBK-SNBT 2027: Penalaran Matematika, TPS Kuantitatif & Literasi — Tutor AI Bahasa Indonesia",
+    metaDescription:
+      "Lolos PTN impian di UTBK-SNBT 2027 (20–29 April 2027)! Latihan soal Penalaran Matematika, Pengetahuan Kuantitatif (TPS), Logika Deduktif & Literasi lengkap dengan papan tulis suara AI Bahasa Indonesia.",
+    heroBadge: "🇮🇩 Indonesia UTBK-SNBT 2027 • 20–29 April",
+    h1: "UTBK-SNBT 2027: Penalaran Matematika, TPS & Pembahasan Cepat AI (Bahasa Indonesia)",
+    subtitle:
+      "Kuasai soal HOTS Penalaran Matematika, Peluang, Statistika, Aljabar TPS, dan Literasi dalam Bahasa Indonesia bersama papan tulis suara AI — coba Tryout Kilat 5 soal gratis di bawah tanpa login!",
+    defaultLanguage: "id-ID",
+    defaultLevel: "Advanced",
+    subjectLabel: "Indonesia UTBK 2027",
+    featuredChapters: [
+      { title: "UTBK 2027 Penalaran Matematika: Peluang, Kombinatorika, Statistika, Fungsi & Pertidaksamaan", summary: "Trik pengerjaan cepat soal cerita HOTS dalam 60 detik." },
+      { title: "UTBK 2027 TPS Pengetahuan Kuantitatif & Penalaran Umum: Logika Silogisme, Geometri & Matriks", summary: "Strategi menaklukkan soal kecukupan data (P vs Q) dan ekuivalensi logika." },
+      { title: "UTBK 2027 Literasi Bahasa Indonesia & Inggris: Gagasan Pokok, Inferensi & Sikap Penulis", summary: "Teknik skimming cepat untuk teks panjang UTBK." },
+    ],
+    highlights: [
+      "Pembahasan langkah demi langkah dengan rumus LaTeX rapi dalam Bahasa Indonesia",
+      "Tryout Kilat 5 soal UTBK-SNBT 2027 gratis tanpa login + kartu skor siap bagikan",
+      "Foto soal tryout atau PDF latihan untuk langsung dibahas AI Tutor",
+      "30 Kredit Belajar Gratis saat daftar — tanpa kartu kredit",
+    ],
+    faqs: [
+      { q: "Kapan jadwal UTBK-SNBT 2027 dan apakah AshuTeacher mendukung soal TPS?", a: "UTBK-SNBT 2027 dijadwalkan pada 20–29 April 2027. Anda bisa mengetik topik TPS/Penalaran Matematika atau mengunggah foto soal untuk pembahasan lengkap dalam Bahasa Indonesia." },
+    ],
+  },
+  {
+    slug: "morocco-2eme-bac-2027-maths-physique-pc-svt-sm-darija-arabic",
+    category: "World National Exams (Localized)",
+    htmlLang: "ar",
+    isRtl: true,
+    title: "الباكالوريا المغرب 2027 (2ème Bac PC / SVT / SM) — دروس وتمارين الرياضيات والفيزياء بالدارجة والعربية",
+    metaDescription:
+      "استعد للامتحان الوطني للباكالوريا 2027 (2ème Bac PC, SVT, Sciences Maths)! شرح الدوال اللوغاريتمية والأسية، الأعداد العقدية، المتتاليات، الكهرباء RC/RL/RLC والميكانيك بالدارجة المغربية والعربية والفرنسية.",
+    heroBadge: "🇲🇦 المغرب 2ème Bac 2027 • PC / SVT / SM",
+    h1: "الباكالوريا المغرب 2027 (2ème Bac): الرياضيات والفيزياء بالدارجة والعربية والفرنسية",
+    subtitle:
+      "فهم دروس 2ème Bac (الدوال ln/exp، الأعداد العقدية، التكامل، الموجات، النووي، RC/RLC والميكانيك) بشرح واضح بالدارجة المغربية أو العربية مع مصطلحات فرنسية ورموز LaTeX — جرب اختبار الـ 5 أسئلة المجاني أسفله!",
+    defaultLanguage: "ary-MA",
+    defaultLevel: "Advanced",
+    subjectLabel: "Morocco 2ème Bac 2027",
+    featuredChapters: [
+      { title: "2ème Bac Maths: Limites, Fonctions ln/exp, Suites Numériques, Nombres Complexes & Calcul Intégral", summary: "تمارين الامتحانات الوطنية السابقة خطوة بخطوة مع شرح بالدارجة أو العربية." },
+      { title: "2ème Bac Physique: Ondes Mécaniques/Lumineuses, Décroissance Radioactive, RC/RL/RLC & Lois de Newton", summary: "جميع العلاقات الأساسية ومنهجية الإجابة في الامتحان الوطني." },
+      { title: "2ème Bac Chimie: Suivi Temporel, Acide-Base (pH, pKa), Piles & Estérification-Hydrolyse", summary: "جدول التقدم (Tableau d'avancement) والتمارين المتكررة في الوطني." },
+    ],
+    highlights: [
+      "أول سبورة ذكية بالصوت تشرح دروس 2ème Bac PC/SVT/SM بالدارجة المغربية والعربية والفرنسية",
+      "صوّر أي تمرين من الامتحانات الوطنية السابقة واحصل على الحل الكامل فوراً",
+      "اختبار سريع مجاني من 5 أسئلة بدون تسجيل لمعرفة مستواك قبل الامتحان",
+      "30 رصيداً مجانياً عند التسجيل بدون بطاقة بنكية",
+    ],
+    faqs: [
+      { q: "هل يشرح AshuTeacher دروس الباكالوريا المغربية (خيار فرنسي) بالدارجة المغربية؟", a: "نعم! يحافظ على المصطلحات العلمية والرموز بالفرنسية وLaTeX مع شرح الفكرة والخطوات بالدارجة المغربية أو العربية الفصحى." },
+    ],
+  },
+  {
+    slug: "saudi-uae-qudurat-tahsili-2027-quantitative-physics-math-arabic",
+    category: "World National Exams (Localized)",
+    htmlLang: "ar",
+    isRtl: true,
+    title: "اختبار القدرات الكمي والتحصيلي 2027 — شرح رياضيات وفيزياء وكيمياء بالسبورة الصوتية الذكية",
+    metaDescription:
+      "حقق +95 في اختبار القدرات (كمي) والتحصيلي 2027 (السعودية والخليج)! شرح سريع للنسب، الهندسة، التفاضل والتكامل، الفيزياء، الكيمياء والأحياء على سبورة ذكية بالصوت العربي.",
+    heroBadge: "🇸🇦🇦🇪 قدرات وتحصيلي 2027 • السعودية والخليج",
+    h1: "القدرات الكمي والتحصيلي 2027: سبورة ذكية بالصوت العربي لحل التجميعات خطوة بخطوة",
+    subtitle:
+      "اتقن استراتيجيات الحل السريع في القدرات الكمي وأهم تجميعات التحصيلي (رياضيات، فيزياء، كيمياء، أحياء) بشرح عربي واضح ومعادلات LaTeX — اختبر جاهزيتك الآن في 5 أسئلة مجانية بدون تسجيل!",
+    defaultLanguage: "ar-SA",
+    defaultLevel: "Advanced",
+    subjectLabel: "Gulf Qudurat/Tahsili",
+    featuredChapters: [
+      { title: "القدرات الكمي: اختصارات النسب المئوية، الهندسة السريعة، الجذور، الأسس والمسائل الكلامية", summary: "طرق الحل في أقل من 40 ثانية مع أمثلة من أهم التجميعات." },
+      { title: "التحصيلي رياضيات: التفاضل والتكامل، النهايات، المصفوفات، المتجهات والاحتمالات", summary: "شرح القوانين الأساسية وحل مسائل التحصيلي المتكررة." },
+      { title: "التحصيلي فيزياء وكيمياء: قوانين نيوتن، الكهرباء، البصريات، الاتزان الكيميائي والعضوية", summary: "ملخصات ذهبية قابلة للطباعة PDF لليلة الاختبار." },
+    ],
+    highlights: [
+      "شرح عربي فصيح وواضح لمعادلات القدرات والتحصيلي بالصوت والكتابة",
+      "ارفع صورة أي سؤال من التجميعات لتحصل على الحل المختصر فوراً",
+      "اختبار جاهزية مجاني من 5 أسئلة مع بطاقة نتيجة للمشاركة",
+      "30 رصيداً مجانياً عند التسجيل + باقات فورية بدون اشتراك شهري",
+    ],
+    faqs: [
+      { q: "هل يناسب AshuTeacher طلاب القدرات والتحصيلي في السعودية والإمارات؟", a: "نعم، يغطي الكمي والتحصيلي (رياضيات وفيزياء وكيمياء وأحياء) ويدعم العملات المحلية (ريال سعودي ودرهم إماراتي) مع 30 رصيداً مجانياً للبدء." },
+    ],
+  },
+  {
+    slug: "east-africa-swahili-amharic-kcse-necta-esslce-2027-stem-ai-tutor",
+    category: "World National Exams (Localized)",
+    htmlLang: "sw",
+    title: "East Africa AI STEM Tutor in Swahili (Kiswahili) & Amharic (አማርኛ) — KCSE, NECTA & Ethiopia ESSLCE 2027",
+    metaDescription:
+      "First AI Voice Blackboard teaching Calculus, Physics, Organic Chemistry, Biology & Programming in Kiswahili (Kenya KCSE / Tanzania NECTA) and Amharic (አማርኛ — Ethiopia ESSLCE 2027). Free zero-login drill + 30 Free Credits.",
+    heroBadge: "🇰🇪🇹🇿🇪🇹 Kiswahili & አማርኛ • KCSE / NECTA / ESSLCE 2027",
+    h1: "Master KCSE, NECTA & Ethiopia ESSLCE STEM in Kiswahili, Amharic (አማርኛ) & English",
+    subtitle:
+      "Most AI tutors ignore African languages for advanced math and science. Watch Calculus, Mechanics, Electrochemistry, Genetics, and Python explained clearly on a live Voice Blackboard in Kiswahili, Amharic (አማርኛ), Somali, or English.",
+    defaultLanguage: "sw-KE",
+    defaultLevel: "Advanced",
+    subjectLabel: "Swahili/Amharic STEM",
+    featuredChapters: [
+      { title: "Advanced Maths (Kiswahili / አማርኛ / English): Calculus, Matrices, Vectors, Trigonometry & Probability", summary: "Full step-by-step KCSE, NECTA Form 4/6 & ESSLCE Grade 12 proofs." },
+      { title: "Physics Mastery: Newton's Laws, Electricity, Waves, Optics & Radioactivity", summary: "Worked numerical derivations with clear LaTeX equations." },
+      { title: "Chemistry & Biology: Mole Concept, Organic Chemistry, Electrochemistry & Genetics", summary: "High-yield exam equations, pathways, and 1-night printable PDFs." },
+    ],
+    highlights: [
+      "Breaks the English-only barrier with native Kiswahili & Amharic (አማርኛ) STEM explanations",
+      "Free zero-login 5-question East Africa STEM Readiness Drill below",
+      "Snap a photo of any KCSE, NECTA, or ESSLCE past paper for step-by-step worked answers",
+      "30 Free Study Credits on sign-in — no credit card required",
+    ],
+    faqs: [
+      { q: "Can Ethiopian students study ESSLCE Grade 12 Physics and Calculus in Amharic (አማርኛ)?", a: "Yes! Select Amharic (አማርኛ) or Swahili (Kiswahili) in AshuTeacher to keep scientific symbols accurate while explaining every step clearly in your mother tongue." },
+    ],
+  },
+  {
+    slug: "sri-lanka-sinhala-gce-al-uzbekistan-dtm-2027-maths-physics-ai",
+    category: "World National Exams (Localized)",
+    htmlLang: "si",
+    title: "Sri Lanka GCE A/L (සිංහල / தமிழ்) & Uzbekistan DTM (Oʻzbek) 2027 — Combined Maths, Physics & Chemistry AI",
+    metaDescription:
+      "Ultra-rare native AI Voice Blackboard for Sri Lanka GCE A/L Combined Mathematics, Physics & Chemistry in Sinhala (සිංහල) & Tamil, plus Uzbekistan DTM Mathematics, Physics & Coding in Uzbek (Oʻzbekcha).",
+    heroBadge: "🇱🇰🇺🇿 සිංහල GCE A/L (Aug 2027) & Oʻzbek DTM",
+    h1: "GCE A/L (සිංහල) & Uzbekistan DTM (Oʻzbekcha) Advanced Maths & Physics AI Blackboard",
+    subtitle:
+      "Master Sri Lanka G.C.E. A/L Combined Maths (Pure & Applied), Physics Mechanics/Fields, Organic Chemistry in Sinhala (සිංහල) or Tamil — and Uzbekistan DTM Higher Maths, Physics & Python in Uzbek (Oʻzbekcha).",
+    defaultLanguage: "si-LK",
+    defaultLevel: "Advanced",
+    subjectLabel: "Sinhala A/L & Uzbek DTM",
+    featuredChapters: [
+      { title: "GCE A/L Combined Mathematics (සිංහල / English): Calculus, Complex Numbers, Statics, Dynamics & Probability", summary: "Full past-paper structured & essay problem derivations in crisp LaTeX." },
+      { title: "GCE A/L Physics & Chemistry (සිංහල): Mechanics, Fields, Electronics, Energetics & Organic Conversions", summary: "Step-by-step island-rank problem-solving techniques and formula sheets." },
+      { title: "Uzbekistan DTM 2027 (Oʻzbek tilida): Matematika (Integrallar, Geometriya), Fizika va Dasturlash", summary: "DTM milliy sertifikat va kirish imtihonlari uchun tezkor yechimlar." },
+    ],
+    highlights: [
+      "One of the world's only AI Voice Blackboards solving A/L & DTM STEM in Sinhala (සිංහල) and Uzbek (Oʻzbek)",
+      "Zero-login 5-question STEM Readiness Drill below + instant shareable scorecard",
+      "Upload any GCE A/L or DTM past paper photo/PDF for complete worked solutions",
+      "30 Free Study Credits on sign-in — zero credit card required",
+    ],
+    faqs: [
+      { q: "Does AshuTeacher support Sri Lanka GCE A/L Combined Maths in Sinhala script (සිංහල)?", a: "Yes! Choose Sinhala (සිංහල), Tamil (தமிழ்), or Uzbek (Oʻzbek) in the language selector to study every derivation in authentic native script." },
+    ],
+  },
 ];
 
 export function getSeoLandingPageBySlug(slug: string): SeoLandingPage | undefined {

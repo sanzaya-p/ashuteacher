@@ -178,11 +178,8 @@ export default function DashboardPage() {
         </div>
       )}
 
-      {/* Live IGNOU Term-End Exam (TEE) War Room Ribbon */}
-      <Link
-        href="/ignou"
-        className="flex flex-col sm:flex-row items-start sm:items-center justify-between gap-3 rounded-2xl border border-amber-400/40 bg-gradient-to-r from-amber-500/20 via-orange-500/15 to-cyan-500/10 px-5 py-3.5 shadow-lg hover:border-amber-300/60 transition group"
-      >
+      {/* Live 2027 Global Exam Radar & IGNOU War Room Ribbon */}
+      <div className="flex flex-col lg:flex-row items-start lg:items-center justify-between gap-3 rounded-2xl border border-amber-400/40 bg-gradient-to-r from-amber-500/20 via-orange-500/15 to-cyan-500/15 px-5 py-3.5 shadow-lg">
         <div className="flex items-center gap-3">
           <div className="flex h-9 w-9 shrink-0 items-center justify-center rounded-xl bg-amber-400/20 text-amber-300">
             <Flame className="h-5 w-5" />
@@ -190,22 +187,33 @@ export default function DashboardPage() {
           <div>
             <div className="flex flex-wrap items-center gap-2">
               <span className="rounded-full bg-amber-400 px-2 py-0.5 text-[10px] font-extrabold text-slate-950 uppercase">
-                LIVE EXAM SEASON
+                LIVE 2027 EXAM RADAR
               </span>
-              <span className="text-xs sm:text-sm font-extrabold text-white group-hover:text-amber-200 transition">
-                IGNOU Term-End Exam (TEE) War Room — 1-Night Revision &amp; Past Paper Solver
+              <span className="text-xs sm:text-sm font-extrabold text-white">
+                Upcoming National &amp; Board Exams Worldwide — Taught in 100 Native Languages
               </span>
             </div>
             <p className="text-[11px] sm:text-xs text-slate-300 mt-0.5">
-              Type any IGNOU course code (MCS-201, BCS-012, MMPC-004, BEVAE-181, BCOC-131, MEG-01...) or upload a TEE PDF • Exam Night UPI Pass from ₹49.
+              Bangladesh SSC • India JEE &amp; State Boards • IGNOU TEE • Nigeria JAMB • Philippines LET/NLE • Nepal SEE • Indonesia UTBK • Morocco Bac • Swahili/Amharic/Sinhala STEM — Quick Pass from ₹29 / $0.99.
             </p>
           </div>
         </div>
-        <span className="shrink-0 inline-flex items-center gap-1 rounded-xl bg-amber-400 px-3.5 py-2 text-xs font-extrabold text-slate-950 group-hover:bg-amber-300 transition">
-          Open IGNOU Hub
-          <ArrowRight className="h-3.5 w-3.5" />
-        </span>
-      </Link>
+        <div className="flex flex-wrap items-center gap-2 shrink-0">
+          <Link
+            href="/exams"
+            className="inline-flex items-center gap-1 rounded-xl bg-gradient-to-r from-emerald-400 to-cyan-400 px-3.5 py-2 text-xs font-extrabold text-slate-950 hover:brightness-110 transition"
+          >
+            Open 2027 Exam Radar
+            <ArrowRight className="h-3.5 w-3.5" />
+          </Link>
+          <Link
+            href="/ignou"
+            className="inline-flex items-center gap-1 rounded-xl bg-amber-400 px-3.5 py-2 text-xs font-extrabold text-slate-950 hover:bg-amber-300 transition"
+          >
+            IGNOU Hub
+          </Link>
+        </div>
+      </div>
 
       {/* New Visitor Welcome Offer Strip */}
       {isNewVisitor && (

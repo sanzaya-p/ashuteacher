@@ -40,6 +40,7 @@ import { InstallAppButton } from "./InstallAppButton";
 
 const NAV_ITEMS = [
   { href: "/", label: "Dashboard", icon: LayoutDashboard },
+  { href: "/exams", label: "2027 Exam Radar", icon: Flame },
   { href: "/academy", label: "Syllabus Academy", icon: Compass },
   { href: "/classroom", label: "Classroom", icon: Presentation },
   { href: "/research", label: "Research & Projects", icon: FlaskConical },
@@ -490,6 +491,7 @@ export function AppShell({ children }: { children: React.ReactNode }) {
             </div>
             <nav className="flex flex-wrap gap-3 text-slate-400">
               <Link href="/" className="hover:text-cyan-300">Dashboard</Link>
+              <Link href="/exams" className="text-emerald-300 hover:text-emerald-200 font-semibold">2027 Global Exam Radar</Link>
               <Link href="/ignou" className="text-amber-300 hover:text-amber-200 font-semibold">IGNOU TEE Hub</Link>
               <Link href="/explore" className="hover:text-cyan-300">Global Study Hubs</Link>
               <Link href="/academy" className="hover:text-cyan-300">Syllabus Academy</Link>

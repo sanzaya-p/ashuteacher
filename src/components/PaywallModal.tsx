@@ -17,7 +17,11 @@ import {
   promptAuthModal,
   subscribePaywall,
 } from "@/lib/client-api";
-import { CREDIT_PACKS } from "@/lib/credit-packs";
+import {
+  CREDIT_PACKS,
+  detectDefaultCurrencyCode,
+  getPackPriceForCurrency,
+} from "@/lib/credit-packs";
 
 function loadRazorpayCheckout(): Promise<boolean> {
   return new Promise((resolve) => {
@@ -46,8 +50,15 @@ export function PaywallModal() {
   const [razorpayReady, setRazorpayReady] = useState(false);
   const [userId, setUserId] = useState<string | null>(null);
   const [creditsBalance, setCreditsBalance] = useState<number | null>(null);
+  const [currencyCode, setCurrencyCode] = useState<string>("INR");
 
   useEffect(() => {
+    try {
+      const tz = Intl.DateTimeFormat().resolvedOptions().timeZone || "";
+      setCurrencyCode(detectDefaultCurrencyCode(tz));
+    } catch {
+      // keep INR fallback
+    }
     return subscribePaywall(() => {
       setStatusMsg(null);
       setOpen(true);
@@ -97,7 +108,7 @@ export function PaywallModal() {
       const orderRes = await fetch("/api/billing/razorpay/create-order", {
         method: "POST",
         headers: { "Content-Type": "application/json" },
-        body: JSON.stringify({ packId, currency: "INR" }),
+        body: JSON.stringify({ packId, currency: currencyCode }),
       });
       const orderData = await orderRes.json();
       if (orderRes.status === 403) {
@@ -173,7 +184,11 @@ export function PaywallModal() {
               Unlock Your Complete Exam Pack Instantly
             </h2>
             <p className="text-xs sm:text-sm text-slate-400">
-              One-time UPI/Card packs from <strong className="text-amber-300">₹29</strong> — zero subscriptions &amp; credits never expire.
+              One-time {currencyCode === "INR" ? "UPI/Card" : "Card"} packs from{" "}
+              <strong className="text-amber-300">
+                {getPackPriceForCurrency("night", currencyCode).display}
+              </strong>{" "}
+              — zero subscriptions &amp; credits never expire.
               {creditsBalance !== null && (
                 <span className="ml-2 inline-flex items-center rounded-full bg-white/10 px-2 py-0.5 text-[11px] font-bold text-cyan-200">
                   Your Balance: {creditsBalance} cr
@@ -208,6 +223,7 @@ export function PaywallModal() {
         <div className="my-5 grid grid-cols-1 gap-3 sm:grid-cols-2 lg:grid-cols-4">
           {CREDIT_PACKS.map((pack) => {
             const isLoading = buyingPackId === pack.id;
+            const localQuote = getPackPriceForCurrency(pack.id, currencyCode);
             return (
               <div
                 key={pack.id}
@@ -234,10 +250,10 @@ export function PaywallModal() {
                   <h3 className="text-sm font-bold text-white">{pack.name}</h3>
                   <div className="mt-1 flex items-baseline gap-1.5">
                     <span className="text-2xl font-extrabold text-white">
-                      ₹{pack.priceInr}
+                      {localQuote.display}
                     </span>
                     <span className="text-xs text-slate-400">
-                      / ${pack.priceUsd}
+                      {currencyCode === "INR" ? `/ $${pack.priceUsd}` : `/ ₹${pack.priceInr}`}
                     </span>
                   </div>
                   <div className="mt-1 text-xs font-semibold text-cyan-300">
@@ -269,7 +285,9 @@ export function PaywallModal() {
                     ) : (
                       <Smartphone className="h-3.5 w-3.5" />
                     )}
-                    <span>Pay ₹{pack.priceInr} UPI</span>
+                    <span>
+                      Pay {localQuote.display} {currencyCode === "INR" ? "UPI" : "Now"}
+                    </span>
                   </button>
                 ) : (
                   <Link
@@ -277,7 +295,7 @@ export function PaywallModal() {
                     onClick={() => setOpen(false)}
                     className="mt-4 inline-flex w-full items-center justify-center gap-1 rounded-xl border border-white/15 bg-white/5 py-2 text-xs font-bold text-white hover:bg-white/10 transition"
                   >
-                    <span>Buy ₹{pack.priceInr} →</span>
+                    <span>Buy {localQuote.display} →</span>
                   </Link>
                 )}
               </div>
