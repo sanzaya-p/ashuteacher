@@ -16,6 +16,7 @@ export default function sitemap(): MetadataRoute.Sitemap {
     "/courses",
     "/practice",
     "/pricing",
+    "/partners",
     "/library",
     "/legal",
   ];

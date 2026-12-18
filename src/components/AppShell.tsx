@@ -500,6 +500,7 @@ export function AppShell({ children }: { children: React.ReactNode }) {
               <Link href="/courses" className="hover:text-cyan-300">Course Builder</Link>
               <Link href="/practice" className="hover:text-cyan-300">Quizzes &amp; 3D Cards</Link>
               <Link href="/pricing" className="hover:text-cyan-300">Pricing &amp; Credits</Link>
+              <Link href="/partners" className="text-emerald-300 hover:text-emerald-200 font-semibold">Earn 30% (Partners)</Link>
               <Link href="/legal" className="hover:text-cyan-300">Legal &amp; Privacy</Link>
             </nav>
           </div>
